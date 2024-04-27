@@ -17,7 +17,6 @@ def match_identifier(input: str):
     return False
 
 ### Aufgabe 1b ###
-
 def match_float_literal(input: str):
   if re.fullmatch(r"^((([1-9][0-9]*)|0)\.)(([0-9]*[1-9]$)|0$)", input) is not None:
     return True
@@ -39,5 +38,5 @@ def match_comment(input: str):
     return False
 
 if __name__ == "__main__":
-    print(match_float_literal("3240.00"))
+    print(match_float_literal("3240.0"))
     print(match_comment("/**/*/"))
