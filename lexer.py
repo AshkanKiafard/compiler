@@ -86,6 +86,18 @@ class Lexer:
 
         return Token(num_type, value)
 
+    def mult(self):
+        """ Lookahead of 1 to decide whether to lex a MULT or a POW token """
+        token_type = Tokens.MULT
+        
+        if self.pos < len(self.tape) - 1:
+            next_symbol = self.tape[self.pos + 1]
+            if next_symbol == "*":
+                token_type = Tokens.POW
+                self.move()
+
+        return Token(token_type)
+
     ###############################
     ## Lexer control
     ###############################
@@ -108,7 +120,7 @@ class Lexer:
                     token_list.append(Token(Tokens.USUB))
                     self.move()
                 case '*':
-                    token_list.append(Token(Tokens.MULT))
+                    token_list.append(self.mult())
                     self.move()
                 case '(':
                     token_list.append(Token(Tokens.LPAR))
@@ -126,6 +138,6 @@ class Lexer:
 
 if __name__ == "__main__":
     try:
-        print(Lexer('(-23+16)*d-452.5').lex())
+        print(Lexer('33**2').lex())
     except LexerError as e:
         print(e)

@@ -1,0 +1,26 @@
+?start: exp
+
+?exp: sum -> exp
+
+?sum: sum "+" prod -> add
+    | sum "-" prod -> sub
+    | prod
+
+?prod: prod "*" pow -> mult
+    | prod "/" pow  -> div
+    | pow 
+
+?pow: pow "**" exponent -> power
+    | atom
+
+?exponent: atom -> exponent
+
+?atom: NUMBER -> num
+    | "-" atom -> usub
+    | "(" exp ")"
+
+NUMBER: /0|[1-9][0-9]*/
+
+// ignore whitespace
+%import common (INT, WS)
+%ignore WS           

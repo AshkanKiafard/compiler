@@ -6,6 +6,12 @@ class ErrorType(Enum):
     FloatIntException = 1
     UnexpectedToken = 2
     UnhandledException = 3
+    ParserExprException = 4
+    ParserTermException = 5
+    ParserPowerException = 6
+    ParserFactorException = 7
+    ParserUSubtException = 8
+    ParserEOFException = 9
 
 
 class Tokens(Enum):
@@ -17,6 +23,7 @@ class Tokens(Enum):
     EOF = 'EOF'
     LPAR = 'LPAR'
     RPAR = 'RPAR'
+    POW = 'POW'
 
 
 class Token:
