@@ -69,7 +69,7 @@ class Parser:
         if self.current_token.tt.value == tt:
             self.read_tok()
             return True
-        raise ParserError(self.input, self.current_pos, self.current_token)
+        return False 
 
     ###############################
     ## Grammer
@@ -187,7 +187,7 @@ class Parser:
         exp = self.expr()
         if exp and self.current_token.tt.value == "EOF":
             return AstTree(exp)
-        return None
+        raise ParserError(self.input, self.current_pos, self.current_token)
 
 if __name__ == '__main__':
     # (2*2 + -(3(5 + -4)**10)*11)*10**2 +- 2
