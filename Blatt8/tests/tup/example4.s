@@ -39,9 +39,10 @@ block_769:
     movq -360(%r15), %rbx
     movq %rbx, -368(%r15)
     movq free_ptr(%rip), %rbx
-    addq $16, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $16, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_767
     jmp block_768
 
@@ -64,9 +65,10 @@ block_771:
     movq %rax, -384(%r15)
     movq $42, %rbx
     movq free_ptr(%rip), %rcx
-    addq $24, %rcx
-    movq fromspace_end(%rip), %rdx
-    cmpq %rdx, %rcx
+    movq %rcx, %rdx
+    addq $24, %rdx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rdx
     jl block_769
     jmp block_770
 
@@ -81,10 +83,9 @@ block_772:
 start:
     movq $7, %r12
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $16, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $16, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_771
     jmp block_772
 
@@ -94,10 +95,10 @@ main:
     pushq %rbp
     movq %rsp, %rbp
     subq $1904, %rsp
-    movq %r13, -1880(%rbp)
-    movq %r12, -1888(%rbp)
+    movq %r12, -1880(%rbp)
+    movq %r14, -1888(%rbp)
     movq %rbx, -1896(%rbp)
-    movq %r14, -1904(%rbp)
+    movq %r13, -1904(%rbp)
     movq $16384, %rdi
     movq $16384, %rsi
     callq initialize
@@ -155,10 +156,10 @@ main:
 
 	.align 16
 conclusion:
-    movq -1880(%rbp), %r13
-    movq -1888(%rbp), %r12
+    movq -1880(%rbp), %r12
+    movq -1888(%rbp), %r14
     movq -1896(%rbp), %rbx
-    movq -1904(%rbp), %r14
+    movq -1904(%rbp), %r13
     addq $1904, %rsp
     subq $384, %r15
     popq %rbp

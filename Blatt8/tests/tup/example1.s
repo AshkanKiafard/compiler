@@ -25,9 +25,10 @@ block_710:
 start:
     movq $42, %r12
     movq free_ptr(%rip), %rbx
-    addq $16, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $16, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_709
     jmp block_710
 
@@ -37,10 +38,10 @@ main:
     pushq %rbp
     movq %rsp, %rbp
     subq $1904, %rsp
-    movq %r13, -1880(%rbp)
-    movq %r12, -1888(%rbp)
+    movq %r12, -1880(%rbp)
+    movq %r14, -1888(%rbp)
     movq %rbx, -1896(%rbp)
-    movq %r14, -1904(%rbp)
+    movq %r13, -1904(%rbp)
     movq $16384, %rdi
     movq $16384, %rsi
     callq initialize
@@ -81,10 +82,10 @@ main:
 
 	.align 16
 conclusion:
-    movq -1880(%rbp), %r13
-    movq -1888(%rbp), %r12
+    movq -1880(%rbp), %r12
+    movq -1888(%rbp), %r14
     movq -1896(%rbp), %rbx
-    movq -1904(%rbp), %r14
+    movq -1904(%rbp), %r13
     addq $1904, %rsp
     subq $248, %r15
     popq %rbp

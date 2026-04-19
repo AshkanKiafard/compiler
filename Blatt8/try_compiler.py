@@ -4,9 +4,18 @@ from compiler_tup import Compiler
 compiler = Compiler()
 
 prog="""
-a = (40,)
-b = input_int()
-print(a[0] + b)
+t = (3,4,5,6,6,6,6,6,6,6,6,6,6,6,)
+x = len(t)
+
+print(x)
+
+print(len(t))
+
+x = len(t)
+
+print(x)
+
+print(len(t))
 """
 
 ast = parse(prog)

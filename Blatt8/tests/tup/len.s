@@ -7,10 +7,10 @@ block_4152:
     movq -1368(%r15), %r11
     movq %r12, 8(%r11)
     movq -1368(%r15), %r11
-    movq -1360(%r15), %rax
+    movq -1352(%r15), %rax
     movq %rax, 16(%r11)
     movq -1368(%r15), %r11
-    movq -1352(%r15), %rax
+    movq -1360(%r15), %rax
     movq %rax, 24(%r11)
     movq -1368(%r15), %rbx
     movq %rbx, %r11
@@ -42,12 +42,13 @@ block_4154:
     movq %rax, 16(%r11)
     movq -1384(%r15), %rbx
     movq $1, %r12
-    movq %r13, -1360(%r15)
-    movq %rbx, -1352(%r15)
+    movq %r13, -1352(%r15)
+    movq %rbx, -1360(%r15)
     movq free_ptr(%rip), %rbx
-    addq $32, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $32, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4152
     jmp block_4153
 
@@ -96,10 +97,10 @@ main:
     pushq %rbp
     movq %rsp, %rbp
     subq $24464, %rsp
-    movq %r13, -24440(%rbp)
-    movq %r12, -24448(%rbp)
+    movq %r12, -24440(%rbp)
+    movq %r14, -24448(%rbp)
     movq %rbx, -24456(%rbp)
-    movq %r14, -24464(%rbp)
+    movq %r13, -24464(%rbp)
     movq $16384, %rdi
     movq $16384, %rsi
     callq initialize
@@ -283,10 +284,10 @@ main:
 
 	.align 16
 conclusion:
-    movq -24440(%rbp), %r13
-    movq -24448(%rbp), %r12
+    movq -24440(%rbp), %r12
+    movq -24448(%rbp), %r14
     movq -24456(%rbp), %rbx
-    movq -24464(%rbp), %r14
+    movq -24464(%rbp), %r13
     addq $24464, %rsp
     subq $1392, %r15
     popq %rbp

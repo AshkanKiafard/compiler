@@ -62,10 +62,10 @@ block_4014:
     movq -2024(%rbp), %rax
     movq %rax, 152(%r11)
     movq -392(%r15), %r11
-    movq -2032(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %r14, 160(%r11)
     movq -392(%r15), %r11
-    movq %r14, 168(%r11)
+    movq -2032(%rbp), %rax
+    movq %rax, 168(%r11)
     movq -392(%r15), %r11
     movq -2040(%rbp), %rax
     movq %rax, 176(%r11)
@@ -88,57 +88,57 @@ block_4014:
     movq -2088(%rbp), %rax
     movq %rax, 224(%r11)
     movq -392(%r15), %r11
-    movq -2096(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %r13, 232(%r11)
     movq -392(%r15), %r11
-    movq -2104(%rbp), %rax
+    movq -2096(%rbp), %rax
     movq %rax, 240(%r11)
     movq -392(%r15), %r11
-    movq -2112(%rbp), %rax
+    movq -2104(%rbp), %rax
     movq %rax, 248(%r11)
     movq -392(%r15), %r11
-    movq -2120(%rbp), %rax
+    movq -2112(%rbp), %rax
     movq %rax, 256(%r11)
     movq -392(%r15), %r11
-    movq -2128(%rbp), %rax
+    movq -2120(%rbp), %rax
     movq %rax, 264(%r11)
     movq -392(%r15), %r11
-    movq -2136(%rbp), %rax
+    movq -2128(%rbp), %rax
     movq %rax, 272(%r11)
     movq -392(%r15), %r11
-    movq -2144(%rbp), %rax
+    movq -2136(%rbp), %rax
     movq %rax, 280(%r11)
     movq -392(%r15), %r11
-    movq -2152(%rbp), %rax
+    movq -2144(%rbp), %rax
     movq %rax, 288(%r11)
     movq -392(%r15), %r11
-    movq -2160(%rbp), %rax
+    movq -2152(%rbp), %rax
     movq %rax, 296(%r11)
     movq -392(%r15), %r11
-    movq -2168(%rbp), %rax
+    movq -2160(%rbp), %rax
     movq %rax, 304(%r11)
     movq -392(%r15), %r11
-    movq -2176(%rbp), %rax
+    movq -2168(%rbp), %rax
     movq %rax, 312(%r11)
     movq -392(%r15), %r11
-    movq -2184(%rbp), %rax
+    movq -2176(%rbp), %rax
     movq %rax, 320(%r11)
     movq -392(%r15), %r11
-    movq -2192(%rbp), %rax
+    movq -2184(%rbp), %rax
     movq %rax, 328(%r11)
     movq -392(%r15), %r11
-    movq -2200(%rbp), %rax
+    movq -2192(%rbp), %rax
     movq %rax, 336(%r11)
     movq -392(%r15), %r11
-    movq %r13, 344(%r11)
+    movq -2200(%rbp), %rax
+    movq %rax, 344(%r11)
+    movq -392(%r15), %r11
+    movq %r12, 352(%r11)
     movq -392(%r15), %r11
     movq -2208(%rbp), %rax
-    movq %rax, 352(%r11)
-    movq -392(%r15), %r11
-    movq -2216(%rbp), %rax
     movq %rax, 360(%r11)
     movq -392(%r15), %r11
-    movq %r12, 368(%r11)
+    movq -2216(%rbp), %rax
+    movq %rax, 368(%r11)
     movq -392(%r15), %r11
     movq -2224(%rbp), %rax
     movq %rax, 376(%r11)
@@ -177,13 +177,13 @@ block_4016:
     movq -2256(%rbp), %rax
     movq %rax, 8(%r11)
     movq -400(%r15), %r11
-    movq %r13, 16(%r11)
-    movq -400(%r15), %r11
     movq -2264(%rbp), %rax
-    movq %rax, 24(%r11)
+    movq %rax, 16(%r11)
     movq -400(%r15), %r11
     movq -2272(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
+    movq -400(%r15), %r11
+    movq %r13, 32(%r11)
     movq -400(%r15), %r11
     movq -2280(%rbp), %rax
     movq %rax, 40(%r11)
@@ -191,45 +191,45 @@ block_4016:
     movq -2288(%rbp), %rax
     movq %rax, 48(%r11)
     movq -400(%r15), %r11
-    movq -2296(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %r12, 56(%r11)
     movq -400(%r15), %r11
-    movq -2304(%rbp), %rax
+    movq -2296(%rbp), %rax
     movq %rax, 64(%r11)
     movq -400(%r15), %r11
-    movq -2312(%rbp), %rax
+    movq -2304(%rbp), %rax
     movq %rax, 72(%r11)
     movq -400(%r15), %r11
-    movq -2320(%rbp), %rax
+    movq -2312(%rbp), %rax
     movq %rax, 80(%r11)
     movq -400(%r15), %r11
-    movq -2328(%rbp), %rax
+    movq -2320(%rbp), %rax
     movq %rax, 88(%r11)
     movq -400(%r15), %r11
-    movq -2336(%rbp), %rax
+    movq -2328(%rbp), %rax
     movq %rax, 96(%r11)
     movq -400(%r15), %r11
-    movq -2344(%rbp), %rax
+    movq -2336(%rbp), %rax
     movq %rax, 104(%r11)
     movq -400(%r15), %r11
     movq %r14, 112(%r11)
     movq -400(%r15), %r11
-    movq -2352(%rbp), %rax
+    movq -2344(%rbp), %rax
     movq %rax, 120(%r11)
     movq -400(%r15), %r11
-    movq -2360(%rbp), %rax
+    movq -2352(%rbp), %rax
     movq %rax, 128(%r11)
     movq -400(%r15), %r11
-    movq -2368(%rbp), %rax
+    movq -2360(%rbp), %rax
     movq %rax, 136(%r11)
     movq -400(%r15), %r11
-    movq -2376(%rbp), %rax
+    movq -2368(%rbp), %rax
     movq %rax, 144(%r11)
     movq -400(%r15), %r11
-    movq -2384(%rbp), %rax
+    movq -2376(%rbp), %rax
     movq %rax, 152(%r11)
     movq -400(%r15), %r11
-    movq %r12, 160(%r11)
+    movq -2384(%rbp), %rax
+    movq %rax, 160(%r11)
     movq -400(%r15), %r11
     movq -2392(%rbp), %rax
     movq %rax, 168(%r11)
@@ -341,8 +341,8 @@ block_4016:
     movq $1, -2008(%rbp)
     movq $1, -2016(%rbp)
     movq $1, -2024(%rbp)
-    movq $1, -2032(%rbp)
     movq $1, %r14
+    movq $1, -2032(%rbp)
     movq $1, -2040(%rbp)
     movq $1, -2048(%rbp)
     movq $1, -2056(%rbp)
@@ -350,6 +350,7 @@ block_4016:
     movq $1, -2072(%rbp)
     movq $1, -2080(%rbp)
     movq $1, -2088(%rbp)
+    movq $1, %r13
     movq $1, -2096(%rbp)
     movq $1, -2104(%rbp)
     movq $1, -2112(%rbp)
@@ -364,10 +365,9 @@ block_4016:
     movq $1, -2184(%rbp)
     movq $1, -2192(%rbp)
     movq $1, -2200(%rbp)
-    movq $1, %r13
+    movq $1, %r12
     movq $1, -2208(%rbp)
     movq $1, -2216(%rbp)
-    movq $1, %r12
     movq $1, -2224(%rbp)
     movq $1, -2232(%rbp)
     movq $1, -2240(%rbp)
@@ -464,10 +464,10 @@ block_4018:
     movq -2808(%rbp), %rax
     movq %rax, 192(%r11)
     movq -408(%r15), %r11
-    movq %r12, 200(%r11)
-    movq -408(%r15), %r11
     movq -2816(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
+    movq -408(%r15), %r11
+    movq %r12, 208(%r11)
     movq -408(%r15), %r11
     movq -2824(%rbp), %rax
     movq %rax, 216(%r11)
@@ -490,13 +490,13 @@ block_4018:
     movq -2872(%rbp), %rax
     movq %rax, 264(%r11)
     movq -408(%r15), %r11
-    movq %r14, 272(%r11)
-    movq -408(%r15), %r11
     movq -2880(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -408(%r15), %r11
     movq -2888(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
+    movq -408(%r15), %r11
+    movq %r14, 288(%r11)
     movq -408(%r15), %r11
     movq -2896(%rbp), %rax
     movq %rax, 296(%r11)
@@ -542,25 +542,25 @@ block_4018:
     movq -408(%r15), %rax
     movq %rax, -1328(%r15)
     movq $1, -2256(%rbp)
-    movq $1, %r13
     movq $1, -2264(%rbp)
     movq $1, -2272(%rbp)
+    movq $1, %r13
     movq $1, -2280(%rbp)
     movq $1, -2288(%rbp)
+    movq $1, %r12
     movq $1, -2296(%rbp)
     movq $1, -2304(%rbp)
     movq $1, -2312(%rbp)
     movq $1, -2320(%rbp)
     movq $1, -2328(%rbp)
     movq $1, -2336(%rbp)
-    movq $1, -2344(%rbp)
     movq $1, %r14
+    movq $1, -2344(%rbp)
     movq $1, -2352(%rbp)
     movq $1, -2360(%rbp)
     movq $1, -2368(%rbp)
     movq $1, -2376(%rbp)
     movq $1, -2384(%rbp)
-    movq $1, %r12
     movq $1, -2392(%rbp)
     movq $1, -2400(%rbp)
     movq $1, -2408(%rbp)
@@ -592,10 +592,9 @@ block_4018:
     movq $1, -2616(%rbp)
     movq $1, -2624(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4016
     jmp block_4017
 
@@ -613,69 +612,69 @@ block_4020:
     movq $101, 0(%r11)
     movq %r11, -416(%r15)
     movq -416(%r15), %r11
-    movq -3008(%rbp), %rax
-    movq %rax, 8(%r11)
+    movq %r13, 8(%r11)
     movq -416(%r15), %r11
-    movq -3016(%rbp), %rax
+    movq -3008(%rbp), %rax
     movq %rax, 16(%r11)
     movq -416(%r15), %r11
-    movq -3024(%rbp), %rax
+    movq -3016(%rbp), %rax
     movq %rax, 24(%r11)
     movq -416(%r15), %r11
-    movq -3032(%rbp), %rax
+    movq -3024(%rbp), %rax
     movq %rax, 32(%r11)
     movq -416(%r15), %r11
-    movq -3040(%rbp), %rax
+    movq -3032(%rbp), %rax
     movq %rax, 40(%r11)
     movq -416(%r15), %r11
-    movq -3048(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %r14, 48(%r11)
     movq -416(%r15), %r11
-    movq -3056(%rbp), %rax
+    movq -3040(%rbp), %rax
     movq %rax, 56(%r11)
     movq -416(%r15), %r11
-    movq -3064(%rbp), %rax
+    movq -3048(%rbp), %rax
     movq %rax, 64(%r11)
     movq -416(%r15), %r11
-    movq -3072(%rbp), %rax
+    movq -3056(%rbp), %rax
     movq %rax, 72(%r11)
     movq -416(%r15), %r11
-    movq -3080(%rbp), %rax
+    movq -3064(%rbp), %rax
     movq %rax, 80(%r11)
     movq -416(%r15), %r11
-    movq %r13, 88(%r11)
+    movq -3072(%rbp), %rax
+    movq %rax, 88(%r11)
     movq -416(%r15), %r11
-    movq -3088(%rbp), %rax
+    movq -3080(%rbp), %rax
     movq %rax, 96(%r11)
     movq -416(%r15), %r11
-    movq -3096(%rbp), %rax
+    movq -3088(%rbp), %rax
     movq %rax, 104(%r11)
     movq -416(%r15), %r11
-    movq -3104(%rbp), %rax
+    movq -3096(%rbp), %rax
     movq %rax, 112(%r11)
     movq -416(%r15), %r11
-    movq -3112(%rbp), %rax
+    movq -3104(%rbp), %rax
     movq %rax, 120(%r11)
     movq -416(%r15), %r11
-    movq -3120(%rbp), %rax
+    movq -3112(%rbp), %rax
     movq %rax, 128(%r11)
     movq -416(%r15), %r11
-    movq -3128(%rbp), %rax
+    movq -3120(%rbp), %rax
     movq %rax, 136(%r11)
     movq -416(%r15), %r11
-    movq -3136(%rbp), %rax
+    movq -3128(%rbp), %rax
     movq %rax, 144(%r11)
     movq -416(%r15), %r11
-    movq -3144(%rbp), %rax
+    movq -3136(%rbp), %rax
     movq %rax, 152(%r11)
     movq -416(%r15), %r11
-    movq -3152(%rbp), %rax
+    movq -3144(%rbp), %rax
     movq %rax, 160(%r11)
     movq -416(%r15), %r11
-    movq -3160(%rbp), %rax
+    movq -3152(%rbp), %rax
     movq %rax, 168(%r11)
     movq -416(%r15), %r11
-    movq %r12, 176(%r11)
+    movq -3160(%rbp), %rax
+    movq %rax, 176(%r11)
     movq -416(%r15), %r11
     movq -3168(%rbp), %rax
     movq %rax, 184(%r11)
@@ -695,37 +694,37 @@ block_4020:
     movq -3208(%rbp), %rax
     movq %rax, 224(%r11)
     movq -416(%r15), %r11
-    movq %r14, 232(%r11)
-    movq -416(%r15), %r11
     movq -3216(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 232(%r11)
     movq -416(%r15), %r11
     movq -3224(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 240(%r11)
     movq -416(%r15), %r11
     movq -3232(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 248(%r11)
     movq -416(%r15), %r11
     movq -3240(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 256(%r11)
     movq -416(%r15), %r11
     movq -3248(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -416(%r15), %r11
     movq -3256(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -416(%r15), %r11
     movq -3264(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -416(%r15), %r11
     movq -3272(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -416(%r15), %r11
     movq -3280(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -416(%r15), %r11
     movq -3288(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
+    movq -416(%r15), %r11
+    movq %r12, 312(%r11)
     movq -416(%r15), %r11
     movq -3296(%rbp), %rax
     movq %rax, 320(%r11)
@@ -785,8 +784,8 @@ block_4020:
     movq $1, -2792(%rbp)
     movq $1, -2800(%rbp)
     movq $1, -2808(%rbp)
-    movq $1, %r12
     movq $1, -2816(%rbp)
+    movq $1, %r12
     movq $1, -2824(%rbp)
     movq $1, -2832(%rbp)
     movq $1, -2840(%rbp)
@@ -794,9 +793,9 @@ block_4020:
     movq $1, -2856(%rbp)
     movq $1, -2864(%rbp)
     movq $1, -2872(%rbp)
-    movq $1, %r14
     movq $1, -2880(%rbp)
     movq $1, -2888(%rbp)
+    movq $1, %r14
     movq $1, -2896(%rbp)
     movq $1, -2904(%rbp)
     movq $1, -2912(%rbp)
@@ -812,9 +811,10 @@ block_4020:
     movq $1, -2992(%rbp)
     movq $1, -3000(%rbp)
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4018
     jmp block_4019
 
@@ -850,19 +850,19 @@ block_4022:
     movq -3424(%rbp), %rax
     movq %rax, 48(%r11)
     movq -424(%r15), %r11
-    movq -3432(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %r14, 56(%r11)
     movq -424(%r15), %r11
-    movq -3440(%rbp), %rax
+    movq -3432(%rbp), %rax
     movq %rax, 64(%r11)
     movq -424(%r15), %r11
-    movq -3448(%rbp), %rax
+    movq -3440(%rbp), %rax
     movq %rax, 72(%r11)
     movq -424(%r15), %r11
-    movq -3456(%rbp), %rax
+    movq -3448(%rbp), %rax
     movq %rax, 80(%r11)
     movq -424(%r15), %r11
-    movq %r13, 88(%r11)
+    movq -3456(%rbp), %rax
+    movq %rax, 88(%r11)
     movq -424(%r15), %r11
     movq -3464(%rbp), %rax
     movq %rax, 96(%r11)
@@ -882,22 +882,22 @@ block_4022:
     movq -3504(%rbp), %rax
     movq %rax, 136(%r11)
     movq -424(%r15), %r11
-    movq -3512(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %r13, 144(%r11)
     movq -424(%r15), %r11
-    movq -3520(%rbp), %rax
+    movq -3512(%rbp), %rax
     movq %rax, 152(%r11)
     movq -424(%r15), %r11
-    movq -3528(%rbp), %rax
+    movq -3520(%rbp), %rax
     movq %rax, 160(%r11)
     movq -424(%r15), %r11
-    movq -3536(%rbp), %rax
+    movq -3528(%rbp), %rax
     movq %rax, 168(%r11)
     movq -424(%r15), %r11
-    movq -3544(%rbp), %rax
+    movq -3536(%rbp), %rax
     movq %rax, 176(%r11)
     movq -424(%r15), %r11
-    movq %r14, 184(%r11)
+    movq -3544(%rbp), %rax
+    movq %rax, 184(%r11)
     movq -424(%r15), %r11
     movq -3552(%rbp), %rax
     movq %rax, 192(%r11)
@@ -947,22 +947,22 @@ block_4022:
     movq -3672(%rbp), %rax
     movq %rax, 312(%r11)
     movq -424(%r15), %r11
-    movq %r12, 320(%r11)
-    movq -424(%r15), %r11
     movq -3680(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -424(%r15), %r11
     movq -3688(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -424(%r15), %r11
     movq -3696(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -424(%r15), %r11
     movq -3704(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
     movq -424(%r15), %r11
     movq -3712(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
+    movq -424(%r15), %r11
+    movq %r12, 360(%r11)
     movq -424(%r15), %r11
     movq -3720(%rbp), %rax
     movq %rax, 368(%r11)
@@ -980,17 +980,18 @@ block_4022:
     movq %rax, 400(%r11)
     movq -424(%r15), %rax
     movq %rax, -1312(%r15)
+    movq $1, %r13
     movq $1, -3008(%rbp)
     movq $1, -3016(%rbp)
     movq $1, -3024(%rbp)
     movq $1, -3032(%rbp)
+    movq $1, %r14
     movq $1, -3040(%rbp)
     movq $1, -3048(%rbp)
     movq $1, -3056(%rbp)
     movq $1, -3064(%rbp)
     movq $1, -3072(%rbp)
     movq $1, -3080(%rbp)
-    movq $1, %r13
     movq $1, -3088(%rbp)
     movq $1, -3096(%rbp)
     movq $1, -3104(%rbp)
@@ -1001,14 +1002,12 @@ block_4022:
     movq $1, -3144(%rbp)
     movq $1, -3152(%rbp)
     movq $1, -3160(%rbp)
-    movq $1, %r12
     movq $1, -3168(%rbp)
     movq $1, -3176(%rbp)
     movq $1, -3184(%rbp)
     movq $1, -3192(%rbp)
     movq $1, -3200(%rbp)
     movq $1, -3208(%rbp)
-    movq $1, %r14
     movq $1, -3216(%rbp)
     movq $1, -3224(%rbp)
     movq $1, -3232(%rbp)
@@ -1019,6 +1018,7 @@ block_4022:
     movq $1, -3272(%rbp)
     movq $1, -3280(%rbp)
     movq $1, -3288(%rbp)
+    movq $1, %r12
     movq $1, -3296(%rbp)
     movq $1, -3304(%rbp)
     movq $1, -3312(%rbp)
@@ -1060,16 +1060,16 @@ block_4024:
     movq -3776(%rbp), %rax
     movq %rax, 24(%r11)
     movq -432(%r15), %r11
-    movq -3784(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %r12, 32(%r11)
     movq -432(%r15), %r11
-    movq -3792(%rbp), %rax
+    movq -3784(%rbp), %rax
     movq %rax, 40(%r11)
     movq -432(%r15), %r11
-    movq -3800(%rbp), %rax
+    movq -3792(%rbp), %rax
     movq %rax, 48(%r11)
     movq -432(%r15), %r11
-    movq %r14, 56(%r11)
+    movq -3800(%rbp), %rax
+    movq %rax, 56(%r11)
     movq -432(%r15), %r11
     movq -3808(%rbp), %rax
     movq %rax, 64(%r11)
@@ -1077,69 +1077,69 @@ block_4024:
     movq -3816(%rbp), %rax
     movq %rax, 72(%r11)
     movq -432(%r15), %r11
-    movq %r13, 80(%r11)
-    movq -432(%r15), %r11
     movq -3824(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 80(%r11)
     movq -432(%r15), %r11
     movq -3832(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -432(%r15), %r11
     movq -3840(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
     movq -432(%r15), %r11
     movq -3848(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -432(%r15), %r11
     movq -3856(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
     movq -432(%r15), %r11
     movq -3864(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -432(%r15), %r11
     movq -3872(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -432(%r15), %r11
     movq -3880(%rbp), %rax
-    movq %rax, 144(%r11)
-    movq -432(%r15), %r11
-    movq %r12, 152(%r11)
+    movq %rax, 136(%r11)
     movq -432(%r15), %r11
     movq -3888(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 144(%r11)
+    movq -432(%r15), %r11
+    movq %r14, 152(%r11)
     movq -432(%r15), %r11
     movq -3896(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -432(%r15), %r11
     movq -3904(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -432(%r15), %r11
     movq -3912(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -432(%r15), %r11
     movq -3920(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -432(%r15), %r11
     movq -3928(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
     movq -432(%r15), %r11
     movq -3936(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
     movq -432(%r15), %r11
     movq -3944(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 208(%r11)
     movq -432(%r15), %r11
     movq -3952(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -432(%r15), %r11
     movq -3960(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
     movq -432(%r15), %r11
     movq -3968(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 232(%r11)
     movq -432(%r15), %r11
     movq -3976(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 240(%r11)
+    movq -432(%r15), %r11
+    movq %r13, 248(%r11)
     movq -432(%r15), %r11
     movq -3984(%rbp), %rax
     movq %rax, 256(%r11)
@@ -1205,23 +1205,23 @@ block_4024:
     movq $1, -3408(%rbp)
     movq $1, -3416(%rbp)
     movq $1, -3424(%rbp)
+    movq $1, %r14
     movq $1, -3432(%rbp)
     movq $1, -3440(%rbp)
     movq $1, -3448(%rbp)
     movq $1, -3456(%rbp)
-    movq $1, %r13
     movq $1, -3464(%rbp)
     movq $1, -3472(%rbp)
     movq $1, -3480(%rbp)
     movq $1, -3488(%rbp)
     movq $1, -3496(%rbp)
     movq $1, -3504(%rbp)
+    movq $1, %r13
     movq $1, -3512(%rbp)
     movq $1, -3520(%rbp)
     movq $1, -3528(%rbp)
     movq $1, -3536(%rbp)
     movq $1, -3544(%rbp)
-    movq $1, %r14
     movq $1, -3552(%rbp)
     movq $1, -3560(%rbp)
     movq $1, -3568(%rbp)
@@ -1238,22 +1238,21 @@ block_4024:
     movq $1, -3656(%rbp)
     movq $1, -3664(%rbp)
     movq $1, -3672(%rbp)
-    movq $1, %r12
     movq $1, -3680(%rbp)
     movq $1, -3688(%rbp)
     movq $1, -3696(%rbp)
     movq $1, -3704(%rbp)
     movq $1, -3712(%rbp)
+    movq $1, %r12
     movq $1, -3720(%rbp)
     movq $1, -3728(%rbp)
     movq $1, -3736(%rbp)
     movq $1, -3744(%rbp)
     movq $1, -3752(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4022
     jmp block_4023
 
@@ -1271,75 +1270,75 @@ block_4026:
     movq $101, 0(%r11)
     movq %r11, -440(%r15)
     movq -440(%r15), %r11
-    movq %r12, 8(%r11)
-    movq -440(%r15), %r11
     movq -4136(%rbp), %rax
-    movq %rax, 16(%r11)
+    movq %rax, 8(%r11)
     movq -440(%r15), %r11
     movq -4144(%rbp), %rax
-    movq %rax, 24(%r11)
+    movq %rax, 16(%r11)
     movq -440(%r15), %r11
     movq -4152(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
     movq -440(%r15), %r11
     movq -4160(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -440(%r15), %r11
     movq -4168(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -440(%r15), %r11
     movq -4176(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
     movq -440(%r15), %r11
     movq -4184(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -440(%r15), %r11
     movq -4192(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
     movq -440(%r15), %r11
     movq -4200(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
     movq -440(%r15), %r11
     movq -4208(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 80(%r11)
     movq -440(%r15), %r11
     movq -4216(%rbp), %rax
-    movq %rax, 96(%r11)
-    movq -440(%r15), %r11
-    movq %r14, 104(%r11)
+    movq %rax, 88(%r11)
     movq -440(%r15), %r11
     movq -4224(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 96(%r11)
     movq -440(%r15), %r11
     movq -4232(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 104(%r11)
     movq -440(%r15), %r11
     movq -4240(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 112(%r11)
     movq -440(%r15), %r11
     movq -4248(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 120(%r11)
+    movq -440(%r15), %r11
+    movq %r12, 128(%r11)
     movq -440(%r15), %r11
     movq -4256(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -440(%r15), %r11
     movq -4264(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -440(%r15), %r11
     movq -4272(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -440(%r15), %r11
     movq -4280(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -440(%r15), %r11
     movq -4288(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -440(%r15), %r11
     movq -4296(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -440(%r15), %r11
     movq -4304(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
+    movq -440(%r15), %r11
+    movq %r14, 192(%r11)
     movq -440(%r15), %r11
     movq -4312(%rbp), %rax
     movq %rax, 200(%r11)
@@ -1395,25 +1394,25 @@ block_4026:
     movq -4448(%rbp), %rax
     movq %rax, 336(%r11)
     movq -440(%r15), %r11
-    movq -4456(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %r13, 344(%r11)
     movq -440(%r15), %r11
-    movq -4464(%rbp), %rax
+    movq -4456(%rbp), %rax
     movq %rax, 352(%r11)
     movq -440(%r15), %r11
-    movq -4472(%rbp), %rax
+    movq -4464(%rbp), %rax
     movq %rax, 360(%r11)
     movq -440(%r15), %r11
-    movq -4480(%rbp), %rax
+    movq -4472(%rbp), %rax
     movq %rax, 368(%r11)
     movq -440(%r15), %r11
-    movq -4488(%rbp), %rax
+    movq -4480(%rbp), %rax
     movq %rax, 376(%r11)
     movq -440(%r15), %r11
-    movq -4496(%rbp), %rax
+    movq -4488(%rbp), %rax
     movq %rax, 384(%r11)
     movq -440(%r15), %r11
-    movq %r13, 392(%r11)
+    movq -4496(%rbp), %rax
+    movq %rax, 392(%r11)
     movq -440(%r15), %r11
     movq -4504(%rbp), %rax
     movq %rax, 400(%r11)
@@ -1422,13 +1421,12 @@ block_4026:
     movq $1, -3760(%rbp)
     movq $1, -3768(%rbp)
     movq $1, -3776(%rbp)
+    movq $1, %r12
     movq $1, -3784(%rbp)
     movq $1, -3792(%rbp)
     movq $1, -3800(%rbp)
-    movq $1, %r14
     movq $1, -3808(%rbp)
     movq $1, -3816(%rbp)
-    movq $1, %r13
     movq $1, -3824(%rbp)
     movq $1, -3832(%rbp)
     movq $1, -3840(%rbp)
@@ -1437,8 +1435,8 @@ block_4026:
     movq $1, -3864(%rbp)
     movq $1, -3872(%rbp)
     movq $1, -3880(%rbp)
-    movq $1, %r12
     movq $1, -3888(%rbp)
+    movq $1, %r14
     movq $1, -3896(%rbp)
     movq $1, -3904(%rbp)
     movq $1, -3912(%rbp)
@@ -1450,6 +1448,7 @@ block_4026:
     movq $1, -3960(%rbp)
     movq $1, -3968(%rbp)
     movq $1, -3976(%rbp)
+    movq $1, %r13
     movq $1, -3984(%rbp)
     movq $1, -3992(%rbp)
     movq $1, -4000(%rbp)
@@ -1470,9 +1469,10 @@ block_4026:
     movq $1, -4120(%rbp)
     movq $1, -4128(%rbp)
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4024
     jmp block_4025
 
@@ -1493,10 +1493,10 @@ block_4028:
     movq -4512(%rbp), %rax
     movq %rax, 8(%r11)
     movq -448(%r15), %r11
-    movq -4520(%rbp), %rax
-    movq %rax, 16(%r11)
+    movq %r13, 16(%r11)
     movq -448(%r15), %r11
-    movq %r14, 24(%r11)
+    movq -4520(%rbp), %rax
+    movq %rax, 24(%r11)
     movq -448(%r15), %r11
     movq -4528(%rbp), %rax
     movq %rax, 32(%r11)
@@ -1516,108 +1516,108 @@ block_4028:
     movq -4568(%rbp), %rax
     movq %rax, 72(%r11)
     movq -448(%r15), %r11
-    movq -4576(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %r14, 80(%r11)
     movq -448(%r15), %r11
-    movq -4584(%rbp), %rax
+    movq -4576(%rbp), %rax
     movq %rax, 88(%r11)
     movq -448(%r15), %r11
-    movq -4592(%rbp), %rax
+    movq -4584(%rbp), %rax
     movq %rax, 96(%r11)
     movq -448(%r15), %r11
-    movq -4600(%rbp), %rax
+    movq -4592(%rbp), %rax
     movq %rax, 104(%r11)
     movq -448(%r15), %r11
-    movq %r13, 112(%r11)
+    movq -4600(%rbp), %rax
+    movq %rax, 112(%r11)
     movq -448(%r15), %r11
     movq -4608(%rbp), %rax
     movq %rax, 120(%r11)
     movq -448(%r15), %r11
-    movq %r12, 128(%r11)
-    movq -448(%r15), %r11
     movq -4616(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -448(%r15), %r11
     movq -4624(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -448(%r15), %r11
     movq -4632(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -448(%r15), %r11
     movq -4640(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -448(%r15), %r11
     movq -4648(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -448(%r15), %r11
     movq -4656(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -448(%r15), %r11
     movq -4664(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -448(%r15), %r11
     movq -4672(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -448(%r15), %r11
     movq -4680(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
     movq -448(%r15), %r11
     movq -4688(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
     movq -448(%r15), %r11
     movq -4696(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 208(%r11)
     movq -448(%r15), %r11
     movq -4704(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -448(%r15), %r11
     movq -4712(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
     movq -448(%r15), %r11
     movq -4720(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 232(%r11)
     movq -448(%r15), %r11
     movq -4728(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 240(%r11)
     movq -448(%r15), %r11
     movq -4736(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 248(%r11)
     movq -448(%r15), %r11
     movq -4744(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 256(%r11)
     movq -448(%r15), %r11
     movq -4752(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -448(%r15), %r11
     movq -4760(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -448(%r15), %r11
     movq -4768(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -448(%r15), %r11
     movq -4776(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -448(%r15), %r11
     movq -4784(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -448(%r15), %r11
     movq -4792(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -448(%r15), %r11
     movq -4800(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -448(%r15), %r11
     movq -4808(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -448(%r15), %r11
     movq -4816(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -448(%r15), %r11
     movq -4824(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -448(%r15), %r11
     movq -4832(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
+    movq -448(%r15), %r11
+    movq %r12, 352(%r11)
     movq -448(%r15), %r11
     movq -4840(%rbp), %rax
     movq %rax, 360(%r11)
@@ -1638,7 +1638,6 @@ block_4028:
     movq %rax, 400(%r11)
     movq -448(%r15), %rax
     movq %rax, -1288(%r15)
-    movq $1, %r12
     movq $1, -4136(%rbp)
     movq $1, -4144(%rbp)
     movq $1, -4152(%rbp)
@@ -1650,11 +1649,11 @@ block_4028:
     movq $1, -4200(%rbp)
     movq $1, -4208(%rbp)
     movq $1, -4216(%rbp)
-    movq $1, %r14
     movq $1, -4224(%rbp)
     movq $1, -4232(%rbp)
     movq $1, -4240(%rbp)
     movq $1, -4248(%rbp)
+    movq $1, %r12
     movq $1, -4256(%rbp)
     movq $1, -4264(%rbp)
     movq $1, -4272(%rbp)
@@ -1662,6 +1661,7 @@ block_4028:
     movq $1, -4288(%rbp)
     movq $1, -4296(%rbp)
     movq $1, -4304(%rbp)
+    movq $1, %r14
     movq $1, -4312(%rbp)
     movq $1, -4320(%rbp)
     movq $1, -4328(%rbp)
@@ -1680,13 +1680,13 @@ block_4028:
     movq $1, -4432(%rbp)
     movq $1, -4440(%rbp)
     movq $1, -4448(%rbp)
+    movq $1, %r13
     movq $1, -4456(%rbp)
     movq $1, -4464(%rbp)
     movq $1, -4472(%rbp)
     movq $1, -4480(%rbp)
     movq $1, -4488(%rbp)
     movq $1, -4496(%rbp)
-    movq $1, %r13
     movq $1, -4504(%rbp)
     movq free_ptr(%rip), %rbx
     movq %rbx, %rcx
@@ -1722,134 +1722,134 @@ block_4030:
     movq -4912(%rbp), %rax
     movq %rax, 32(%r11)
     movq -456(%r15), %r11
-    movq %r13, 40(%r11)
-    movq -456(%r15), %r11
     movq -4920(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -456(%r15), %r11
     movq -4928(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
     movq -456(%r15), %r11
     movq -4936(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -456(%r15), %r11
     movq -4944(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
     movq -456(%r15), %r11
     movq -4952(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
     movq -456(%r15), %r11
     movq -4960(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 80(%r11)
     movq -456(%r15), %r11
     movq -4968(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -456(%r15), %r11
     movq -4976(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
     movq -456(%r15), %r11
     movq -4984(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -456(%r15), %r11
     movq -4992(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
     movq -456(%r15), %r11
     movq -5000(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -456(%r15), %r11
     movq -5008(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -456(%r15), %r11
     movq -5016(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -456(%r15), %r11
     movq -5024(%rbp), %rax
-    movq %rax, 152(%r11)
-    movq -456(%r15), %r11
-    movq %r12, 160(%r11)
+    movq %rax, 144(%r11)
     movq -456(%r15), %r11
     movq -5032(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 152(%r11)
     movq -456(%r15), %r11
     movq -5040(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 160(%r11)
+    movq -456(%r15), %r11
+    movq %r12, 168(%r11)
     movq -456(%r15), %r11
     movq -5048(%rbp), %rax
-    movq %rax, 184(%r11)
-    movq -456(%r15), %r11
-    movq %r14, 192(%r11)
+    movq %rax, 176(%r11)
     movq -456(%r15), %r11
     movq -5056(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 184(%r11)
     movq -456(%r15), %r11
     movq -5064(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 192(%r11)
     movq -456(%r15), %r11
     movq -5072(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 200(%r11)
     movq -456(%r15), %r11
     movq -5080(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 208(%r11)
     movq -456(%r15), %r11
     movq -5088(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 216(%r11)
     movq -456(%r15), %r11
     movq -5096(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 224(%r11)
     movq -456(%r15), %r11
     movq -5104(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 232(%r11)
     movq -456(%r15), %r11
     movq -5112(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 240(%r11)
     movq -456(%r15), %r11
     movq -5120(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 248(%r11)
     movq -456(%r15), %r11
     movq -5128(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 256(%r11)
     movq -456(%r15), %r11
     movq -5136(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 264(%r11)
     movq -456(%r15), %r11
     movq -5144(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 272(%r11)
     movq -456(%r15), %r11
     movq -5152(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 280(%r11)
     movq -456(%r15), %r11
     movq -5160(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 288(%r11)
     movq -456(%r15), %r11
     movq -5168(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 296(%r11)
     movq -456(%r15), %r11
     movq -5176(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 304(%r11)
     movq -456(%r15), %r11
     movq -5184(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 312(%r11)
     movq -456(%r15), %r11
     movq -5192(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 320(%r11)
     movq -456(%r15), %r11
     movq -5200(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 328(%r11)
     movq -456(%r15), %r11
     movq -5208(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 336(%r11)
     movq -456(%r15), %r11
     movq -5216(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 344(%r11)
     movq -456(%r15), %r11
     movq -5224(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 352(%r11)
+    movq -456(%r15), %r11
+    movq %r14, 360(%r11)
     movq -456(%r15), %r11
     movq -5232(%rbp), %rax
-    movq %rax, 376(%r11)
+    movq %rax, 368(%r11)
     movq -456(%r15), %r11
     movq -5240(%rbp), %rax
-    movq %rax, 384(%r11)
+    movq %rax, 376(%r11)
+    movq -456(%r15), %r11
+    movq %r13, 384(%r11)
     movq -456(%r15), %r11
     movq -5248(%rbp), %rax
     movq %rax, 392(%r11)
@@ -1859,21 +1859,20 @@ block_4030:
     movq -456(%r15), %rax
     movq %rax, -1280(%r15)
     movq $1, -4512(%rbp)
+    movq $1, %r13
     movq $1, -4520(%rbp)
-    movq $1, %r14
     movq $1, -4528(%rbp)
     movq $1, -4536(%rbp)
     movq $1, -4544(%rbp)
     movq $1, -4552(%rbp)
     movq $1, -4560(%rbp)
     movq $1, -4568(%rbp)
+    movq $1, %r14
     movq $1, -4576(%rbp)
     movq $1, -4584(%rbp)
     movq $1, -4592(%rbp)
     movq $1, -4600(%rbp)
-    movq $1, %r13
     movq $1, -4608(%rbp)
-    movq $1, %r12
     movq $1, -4616(%rbp)
     movq $1, -4624(%rbp)
     movq $1, -4632(%rbp)
@@ -1902,6 +1901,7 @@ block_4030:
     movq $1, -4816(%rbp)
     movq $1, -4824(%rbp)
     movq $1, -4832(%rbp)
+    movq $1, %r12
     movq $1, -4840(%rbp)
     movq $1, -4848(%rbp)
     movq $1, -4856(%rbp)
@@ -1909,10 +1909,9 @@ block_4030:
     movq $1, -4872(%rbp)
     movq $1, -4880(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4028
     jmp block_4029
 
@@ -1936,43 +1935,43 @@ block_4032:
     movq -5272(%rbp), %rax
     movq %rax, 16(%r11)
     movq -464(%r15), %r11
-    movq %r12, 24(%r11)
-    movq -464(%r15), %r11
     movq -5280(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
     movq -464(%r15), %r11
     movq -5288(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -464(%r15), %r11
     movq -5296(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -464(%r15), %r11
     movq -5304(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
     movq -464(%r15), %r11
     movq -5312(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -464(%r15), %r11
     movq -5320(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
     movq -464(%r15), %r11
     movq -5328(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
     movq -464(%r15), %r11
     movq -5336(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 80(%r11)
     movq -464(%r15), %r11
     movq -5344(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -464(%r15), %r11
     movq -5352(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
     movq -464(%r15), %r11
     movq -5360(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -464(%r15), %r11
     movq -5368(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
+    movq -464(%r15), %r11
+    movq %r14, 120(%r11)
     movq -464(%r15), %r11
     movq -5376(%rbp), %rax
     movq %rax, 128(%r11)
@@ -2016,45 +2015,45 @@ block_4032:
     movq -5480(%rbp), %rax
     movq %rax, 232(%r11)
     movq -464(%r15), %r11
-    movq -5488(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %r12, 240(%r11)
     movq -464(%r15), %r11
-    movq -5496(%rbp), %rax
+    movq -5488(%rbp), %rax
     movq %rax, 248(%r11)
     movq -464(%r15), %r11
-    movq -5504(%rbp), %rax
+    movq -5496(%rbp), %rax
     movq %rax, 256(%r11)
     movq -464(%r15), %r11
-    movq -5512(%rbp), %rax
+    movq -5504(%rbp), %rax
     movq %rax, 264(%r11)
     movq -464(%r15), %r11
-    movq -5520(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %r13, 272(%r11)
     movq -464(%r15), %r11
-    movq -5528(%rbp), %rax
+    movq -5512(%rbp), %rax
     movq %rax, 280(%r11)
     movq -464(%r15), %r11
-    movq -5536(%rbp), %rax
+    movq -5520(%rbp), %rax
     movq %rax, 288(%r11)
     movq -464(%r15), %r11
-    movq %r13, 296(%r11)
+    movq -5528(%rbp), %rax
+    movq %rax, 296(%r11)
     movq -464(%r15), %r11
-    movq -5544(%rbp), %rax
+    movq -5536(%rbp), %rax
     movq %rax, 304(%r11)
     movq -464(%r15), %r11
-    movq -5552(%rbp), %rax
+    movq -5544(%rbp), %rax
     movq %rax, 312(%r11)
     movq -464(%r15), %r11
-    movq -5560(%rbp), %rax
+    movq -5552(%rbp), %rax
     movq %rax, 320(%r11)
     movq -464(%r15), %r11
-    movq -5568(%rbp), %rax
+    movq -5560(%rbp), %rax
     movq %rax, 328(%r11)
     movq -464(%r15), %r11
-    movq -5576(%rbp), %rax
+    movq -5568(%rbp), %rax
     movq %rax, 336(%r11)
     movq -464(%r15), %r11
-    movq %r14, 344(%r11)
+    movq -5576(%rbp), %rax
+    movq %rax, 344(%r11)
     movq -464(%r15), %r11
     movq -5584(%rbp), %rax
     movq %rax, 352(%r11)
@@ -2082,7 +2081,6 @@ block_4032:
     movq $1, -4896(%rbp)
     movq $1, -4904(%rbp)
     movq $1, -4912(%rbp)
-    movq $1, %r13
     movq $1, -4920(%rbp)
     movq $1, -4928(%rbp)
     movq $1, -4936(%rbp)
@@ -2097,11 +2095,10 @@ block_4032:
     movq $1, -5008(%rbp)
     movq $1, -5016(%rbp)
     movq $1, -5024(%rbp)
-    movq $1, %r12
     movq $1, -5032(%rbp)
     movq $1, -5040(%rbp)
+    movq $1, %r12
     movq $1, -5048(%rbp)
-    movq $1, %r14
     movq $1, -5056(%rbp)
     movq $1, -5064(%rbp)
     movq $1, -5072(%rbp)
@@ -2124,15 +2121,16 @@ block_4032:
     movq $1, -5208(%rbp)
     movq $1, -5216(%rbp)
     movq $1, -5224(%rbp)
+    movq $1, %r14
     movq $1, -5232(%rbp)
     movq $1, -5240(%rbp)
+    movq $1, %r13
     movq $1, -5248(%rbp)
     movq $1, -5256(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4030
     jmp block_4031
 
@@ -2165,134 +2163,134 @@ block_4034:
     movq -5672(%rbp), %rax
     movq %rax, 40(%r11)
     movq -472(%r15), %r11
+    movq %r12, 48(%r11)
+    movq -472(%r15), %r11
+    movq %r14, 56(%r11)
+    movq -472(%r15), %r11
     movq -5680(%rbp), %rax
-    movq %rax, 48(%r11)
-    movq -472(%r15), %r11
-    movq -5688(%rbp), %rax
-    movq %rax, 56(%r11)
-    movq -472(%r15), %r11
-    movq -5696(%rbp), %rax
     movq %rax, 64(%r11)
     movq -472(%r15), %r11
-    movq -5704(%rbp), %rax
+    movq -5688(%rbp), %rax
     movq %rax, 72(%r11)
     movq -472(%r15), %r11
-    movq %r12, 80(%r11)
+    movq -5696(%rbp), %rax
+    movq %rax, 80(%r11)
     movq -472(%r15), %r11
-    movq -5712(%rbp), %rax
+    movq -5704(%rbp), %rax
     movq %rax, 88(%r11)
     movq -472(%r15), %r11
-    movq -5720(%rbp), %rax
+    movq -5712(%rbp), %rax
     movq %rax, 96(%r11)
     movq -472(%r15), %r11
-    movq -5728(%rbp), %rax
+    movq -5720(%rbp), %rax
     movq %rax, 104(%r11)
     movq -472(%r15), %r11
-    movq -5736(%rbp), %rax
+    movq -5728(%rbp), %rax
     movq %rax, 112(%r11)
     movq -472(%r15), %r11
-    movq -5744(%rbp), %rax
+    movq -5736(%rbp), %rax
     movq %rax, 120(%r11)
     movq -472(%r15), %r11
-    movq -5752(%rbp), %rax
+    movq -5744(%rbp), %rax
     movq %rax, 128(%r11)
     movq -472(%r15), %r11
-    movq -5760(%rbp), %rax
+    movq -5752(%rbp), %rax
     movq %rax, 136(%r11)
     movq -472(%r15), %r11
-    movq -5768(%rbp), %rax
+    movq -5760(%rbp), %rax
     movq %rax, 144(%r11)
     movq -472(%r15), %r11
-    movq -5776(%rbp), %rax
+    movq -5768(%rbp), %rax
     movq %rax, 152(%r11)
     movq -472(%r15), %r11
-    movq -5784(%rbp), %rax
+    movq -5776(%rbp), %rax
     movq %rax, 160(%r11)
     movq -472(%r15), %r11
-    movq -5792(%rbp), %rax
+    movq -5784(%rbp), %rax
     movq %rax, 168(%r11)
     movq -472(%r15), %r11
-    movq -5800(%rbp), %rax
+    movq -5792(%rbp), %rax
     movq %rax, 176(%r11)
     movq -472(%r15), %r11
-    movq -5808(%rbp), %rax
+    movq -5800(%rbp), %rax
     movq %rax, 184(%r11)
     movq -472(%r15), %r11
-    movq -5816(%rbp), %rax
+    movq -5808(%rbp), %rax
     movq %rax, 192(%r11)
     movq -472(%r15), %r11
-    movq -5824(%rbp), %rax
+    movq -5816(%rbp), %rax
     movq %rax, 200(%r11)
     movq -472(%r15), %r11
-    movq -5832(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %r13, 208(%r11)
     movq -472(%r15), %r11
-    movq -5840(%rbp), %rax
+    movq -5824(%rbp), %rax
     movq %rax, 216(%r11)
     movq -472(%r15), %r11
-    movq -5848(%rbp), %rax
+    movq -5832(%rbp), %rax
     movq %rax, 224(%r11)
     movq -472(%r15), %r11
-    movq -5856(%rbp), %rax
+    movq -5840(%rbp), %rax
     movq %rax, 232(%r11)
     movq -472(%r15), %r11
-    movq -5864(%rbp), %rax
+    movq -5848(%rbp), %rax
     movq %rax, 240(%r11)
     movq -472(%r15), %r11
-    movq -5872(%rbp), %rax
+    movq -5856(%rbp), %rax
     movq %rax, 248(%r11)
     movq -472(%r15), %r11
-    movq -5880(%rbp), %rax
+    movq -5864(%rbp), %rax
     movq %rax, 256(%r11)
     movq -472(%r15), %r11
-    movq -5888(%rbp), %rax
+    movq -5872(%rbp), %rax
     movq %rax, 264(%r11)
     movq -472(%r15), %r11
-    movq -5896(%rbp), %rax
+    movq -5880(%rbp), %rax
     movq %rax, 272(%r11)
     movq -472(%r15), %r11
-    movq -5904(%rbp), %rax
+    movq -5888(%rbp), %rax
     movq %rax, 280(%r11)
     movq -472(%r15), %r11
-    movq -5912(%rbp), %rax
+    movq -5896(%rbp), %rax
     movq %rax, 288(%r11)
     movq -472(%r15), %r11
-    movq -5920(%rbp), %rax
+    movq -5904(%rbp), %rax
     movq %rax, 296(%r11)
     movq -472(%r15), %r11
-    movq -5928(%rbp), %rax
+    movq -5912(%rbp), %rax
     movq %rax, 304(%r11)
     movq -472(%r15), %r11
-    movq -5936(%rbp), %rax
+    movq -5920(%rbp), %rax
     movq %rax, 312(%r11)
     movq -472(%r15), %r11
-    movq -5944(%rbp), %rax
+    movq -5928(%rbp), %rax
     movq %rax, 320(%r11)
     movq -472(%r15), %r11
-    movq -5952(%rbp), %rax
+    movq -5936(%rbp), %rax
     movq %rax, 328(%r11)
     movq -472(%r15), %r11
-    movq -5960(%rbp), %rax
+    movq -5944(%rbp), %rax
     movq %rax, 336(%r11)
     movq -472(%r15), %r11
-    movq -5968(%rbp), %rax
+    movq -5952(%rbp), %rax
     movq %rax, 344(%r11)
     movq -472(%r15), %r11
-    movq -5976(%rbp), %rax
+    movq -5960(%rbp), %rax
     movq %rax, 352(%r11)
     movq -472(%r15), %r11
-    movq %r14, 360(%r11)
+    movq -5968(%rbp), %rax
+    movq %rax, 360(%r11)
     movq -472(%r15), %r11
-    movq -5984(%rbp), %rax
+    movq -5976(%rbp), %rax
     movq %rax, 368(%r11)
     movq -472(%r15), %r11
-    movq -5992(%rbp), %rax
+    movq -5984(%rbp), %rax
     movq %rax, 376(%r11)
     movq -472(%r15), %r11
-    movq -6000(%rbp), %rax
+    movq -5992(%rbp), %rax
     movq %rax, 384(%r11)
     movq -472(%r15), %r11
-    movq %r13, 392(%r11)
+    movq -6000(%rbp), %rax
+    movq %rax, 392(%r11)
     movq -472(%r15), %r11
     movq -6008(%rbp), %rax
     movq %rax, 400(%r11)
@@ -2300,7 +2298,6 @@ block_4034:
     movq %rax, -1264(%r15)
     movq $1, -5264(%rbp)
     movq $1, -5272(%rbp)
-    movq $1, %r12
     movq $1, -5280(%rbp)
     movq $1, -5288(%rbp)
     movq $1, -5296(%rbp)
@@ -2313,6 +2310,7 @@ block_4034:
     movq $1, -5352(%rbp)
     movq $1, -5360(%rbp)
     movq $1, -5368(%rbp)
+    movq $1, %r14
     movq $1, -5376(%rbp)
     movq $1, -5384(%rbp)
     movq $1, -5392(%rbp)
@@ -2327,20 +2325,20 @@ block_4034:
     movq $1, -5464(%rbp)
     movq $1, -5472(%rbp)
     movq $1, -5480(%rbp)
+    movq $1, %r12
     movq $1, -5488(%rbp)
     movq $1, -5496(%rbp)
     movq $1, -5504(%rbp)
+    movq $1, %r13
     movq $1, -5512(%rbp)
     movq $1, -5520(%rbp)
     movq $1, -5528(%rbp)
     movq $1, -5536(%rbp)
-    movq $1, %r13
     movq $1, -5544(%rbp)
     movq $1, -5552(%rbp)
     movq $1, -5560(%rbp)
     movq $1, -5568(%rbp)
     movq $1, -5576(%rbp)
-    movq $1, %r14
     movq $1, -5584(%rbp)
     movq $1, -5592(%rbp)
     movq $1, -5600(%rbp)
@@ -2349,10 +2347,9 @@ block_4034:
     movq $1, -5624(%rbp)
     movq $1, -5632(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4032
     jmp block_4033
 
@@ -2394,104 +2391,104 @@ block_4036:
     movq -6072(%rbp), %rax
     movq %rax, 64(%r11)
     movq -480(%r15), %r11
-    movq %r13, 72(%r11)
-    movq -480(%r15), %r11
     movq -6080(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
     movq -480(%r15), %r11
     movq -6088(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 80(%r11)
     movq -480(%r15), %r11
     movq -6096(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -480(%r15), %r11
     movq -6104(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
     movq -480(%r15), %r11
     movq -6112(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -480(%r15), %r11
     movq -6120(%rbp), %rax
-    movq %rax, 120(%r11)
-    movq -480(%r15), %r11
-    movq %r12, 128(%r11)
+    movq %rax, 112(%r11)
     movq -480(%r15), %r11
     movq -6128(%rbp), %rax
-    movq %rax, 136(%r11)
-    movq -480(%r15), %r11
-    movq %r14, 144(%r11)
+    movq %rax, 120(%r11)
     movq -480(%r15), %r11
     movq -6136(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 128(%r11)
     movq -480(%r15), %r11
     movq -6144(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 136(%r11)
     movq -480(%r15), %r11
     movq -6152(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 144(%r11)
     movq -480(%r15), %r11
     movq -6160(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 152(%r11)
     movq -480(%r15), %r11
     movq -6168(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 160(%r11)
     movq -480(%r15), %r11
     movq -6176(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 168(%r11)
     movq -480(%r15), %r11
     movq -6184(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 176(%r11)
     movq -480(%r15), %r11
     movq -6192(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 184(%r11)
+    movq -480(%r15), %r11
+    movq %r14, 192(%r11)
     movq -480(%r15), %r11
     movq -6200(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 200(%r11)
     movq -480(%r15), %r11
     movq -6208(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 208(%r11)
     movq -480(%r15), %r11
     movq -6216(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 216(%r11)
     movq -480(%r15), %r11
     movq -6224(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 224(%r11)
     movq -480(%r15), %r11
     movq -6232(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 232(%r11)
     movq -480(%r15), %r11
     movq -6240(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 240(%r11)
     movq -480(%r15), %r11
     movq -6248(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 248(%r11)
+    movq -480(%r15), %r11
+    movq %r12, 256(%r11)
     movq -480(%r15), %r11
     movq -6256(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -480(%r15), %r11
     movq -6264(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -480(%r15), %r11
     movq -6272(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -480(%r15), %r11
     movq -6280(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -480(%r15), %r11
     movq -6288(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -480(%r15), %r11
     movq -6296(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -480(%r15), %r11
     movq -6304(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -480(%r15), %r11
     movq -6312(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -480(%r15), %r11
     movq -6320(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
+    movq -480(%r15), %r11
+    movq %r13, 336(%r11)
     movq -480(%r15), %r11
     movq -6328(%rbp), %rax
     movq %rax, 344(%r11)
@@ -2523,11 +2520,12 @@ block_4036:
     movq $1, -5656(%rbp)
     movq $1, -5664(%rbp)
     movq $1, -5672(%rbp)
+    movq $1, %r12
+    movq $1, %r14
     movq $1, -5680(%rbp)
     movq $1, -5688(%rbp)
     movq $1, -5696(%rbp)
     movq $1, -5704(%rbp)
-    movq $1, %r12
     movq $1, -5712(%rbp)
     movq $1, -5720(%rbp)
     movq $1, -5728(%rbp)
@@ -2542,6 +2540,7 @@ block_4036:
     movq $1, -5800(%rbp)
     movq $1, -5808(%rbp)
     movq $1, -5816(%rbp)
+    movq $1, %r13
     movq $1, -5824(%rbp)
     movq $1, -5832(%rbp)
     movq $1, -5840(%rbp)
@@ -2562,11 +2561,9 @@ block_4036:
     movq $1, -5960(%rbp)
     movq $1, -5968(%rbp)
     movq $1, -5976(%rbp)
-    movq $1, %r14
     movq $1, -5984(%rbp)
     movq $1, -5992(%rbp)
     movq $1, -6000(%rbp)
-    movq $1, %r13
     movq $1, -6008(%rbp)
     movq free_ptr(%rip), %rbx
     movq %rbx, %rcx
@@ -2593,10 +2590,10 @@ block_4038:
     movq -6392(%rbp), %rax
     movq %rax, 8(%r11)
     movq -488(%r15), %r11
-    movq %r14, 16(%r11)
-    movq -488(%r15), %r11
     movq -6400(%rbp), %rax
-    movq %rax, 24(%r11)
+    movq %rax, 16(%r11)
+    movq -488(%r15), %r11
+    movq %r13, 24(%r11)
     movq -488(%r15), %r11
     movq -6408(%rbp), %rax
     movq %rax, 32(%r11)
@@ -2670,19 +2667,19 @@ block_4038:
     movq -6592(%rbp), %rax
     movq %rax, 216(%r11)
     movq -488(%r15), %r11
-    movq %r12, 224(%r11)
-    movq -488(%r15), %r11
     movq -6600(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
     movq -488(%r15), %r11
     movq -6608(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 232(%r11)
     movq -488(%r15), %r11
     movq -6616(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 240(%r11)
     movq -488(%r15), %r11
     movq -6624(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 248(%r11)
+    movq -488(%r15), %r11
+    movq %r14, 256(%r11)
     movq -488(%r15), %r11
     movq -6632(%rbp), %rax
     movq %rax, 264(%r11)
@@ -2720,7 +2717,7 @@ block_4038:
     movq -6720(%rbp), %rax
     movq %rax, 352(%r11)
     movq -488(%r15), %r11
-    movq %r13, 360(%r11)
+    movq %r12, 360(%r11)
     movq -488(%r15), %r11
     movq -6728(%rbp), %rax
     movq %rax, 368(%r11)
@@ -2746,16 +2743,13 @@ block_4038:
     movq $1, -6056(%rbp)
     movq $1, -6064(%rbp)
     movq $1, -6072(%rbp)
-    movq $1, %r13
     movq $1, -6080(%rbp)
     movq $1, -6088(%rbp)
     movq $1, -6096(%rbp)
     movq $1, -6104(%rbp)
     movq $1, -6112(%rbp)
     movq $1, -6120(%rbp)
-    movq $1, %r12
     movq $1, -6128(%rbp)
-    movq $1, %r14
     movq $1, -6136(%rbp)
     movq $1, -6144(%rbp)
     movq $1, -6152(%rbp)
@@ -2764,6 +2758,7 @@ block_4038:
     movq $1, -6176(%rbp)
     movq $1, -6184(%rbp)
     movq $1, -6192(%rbp)
+    movq $1, %r14
     movq $1, -6200(%rbp)
     movq $1, -6208(%rbp)
     movq $1, -6216(%rbp)
@@ -2771,6 +2766,7 @@ block_4038:
     movq $1, -6232(%rbp)
     movq $1, -6240(%rbp)
     movq $1, -6248(%rbp)
+    movq $1, %r12
     movq $1, -6256(%rbp)
     movq $1, -6264(%rbp)
     movq $1, -6272(%rbp)
@@ -2780,6 +2776,7 @@ block_4038:
     movq $1, -6304(%rbp)
     movq $1, -6312(%rbp)
     movq $1, -6320(%rbp)
+    movq $1, %r13
     movq $1, -6328(%rbp)
     movq $1, -6336(%rbp)
     movq $1, -6344(%rbp)
@@ -2816,19 +2813,19 @@ block_4040:
     movq -6776(%rbp), %rax
     movq %rax, 16(%r11)
     movq -496(%r15), %r11
-    movq %r13, 24(%r11)
-    movq -496(%r15), %r11
     movq -6784(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
     movq -496(%r15), %r11
     movq -6792(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -496(%r15), %r11
     movq -6800(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -496(%r15), %r11
     movq -6808(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
+    movq -496(%r15), %r11
+    movq %r12, 56(%r11)
     movq -496(%r15), %r11
     movq -6816(%rbp), %rax
     movq %rax, 64(%r11)
@@ -2845,31 +2842,31 @@ block_4040:
     movq -6848(%rbp), %rax
     movq %rax, 96(%r11)
     movq -496(%r15), %r11
-    movq %r12, 104(%r11)
-    movq -496(%r15), %r11
     movq -6856(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -496(%r15), %r11
     movq -6864(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
     movq -496(%r15), %r11
     movq -6872(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -496(%r15), %r11
     movq -6880(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -496(%r15), %r11
     movq -6888(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -496(%r15), %r11
     movq -6896(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -496(%r15), %r11
     movq -6904(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -496(%r15), %r11
     movq -6912(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
+    movq -496(%r15), %r11
+    movq %r14, 168(%r11)
     movq -496(%r15), %r11
     movq -6920(%rbp), %rax
     movq %rax, 176(%r11)
@@ -2934,16 +2931,16 @@ block_4040:
     movq -7080(%rbp), %rax
     movq %rax, 336(%r11)
     movq -496(%r15), %r11
-    movq %r14, 344(%r11)
-    movq -496(%r15), %r11
     movq -7088(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
     movq -496(%r15), %r11
     movq -7096(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
     movq -496(%r15), %r11
     movq -7104(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 360(%r11)
+    movq -496(%r15), %r11
+    movq %r13, 368(%r11)
     movq -496(%r15), %r11
     movq -7112(%rbp), %rax
     movq %rax, 376(%r11)
@@ -2959,8 +2956,8 @@ block_4040:
     movq -496(%r15), %rax
     movq %rax, -1240(%r15)
     movq $1, -6392(%rbp)
-    movq $1, %r14
     movq $1, -6400(%rbp)
+    movq $1, %r13
     movq $1, -6408(%rbp)
     movq $1, -6416(%rbp)
     movq $1, -6424(%rbp)
@@ -2985,11 +2982,11 @@ block_4040:
     movq $1, -6576(%rbp)
     movq $1, -6584(%rbp)
     movq $1, -6592(%rbp)
-    movq $1, %r12
     movq $1, -6600(%rbp)
     movq $1, -6608(%rbp)
     movq $1, -6616(%rbp)
     movq $1, -6624(%rbp)
+    movq $1, %r14
     movq $1, -6632(%rbp)
     movq $1, -6640(%rbp)
     movq $1, -6648(%rbp)
@@ -3002,7 +2999,7 @@ block_4040:
     movq $1, -6704(%rbp)
     movq $1, -6712(%rbp)
     movq $1, -6720(%rbp)
-    movq $1, %r13
+    movq $1, %r12
     movq $1, -6728(%rbp)
     movq $1, -6736(%rbp)
     movq $1, -6744(%rbp)
@@ -3090,7 +3087,7 @@ block_4042:
     movq -7296(%rbp), %rax
     movq %rax, 160(%r11)
     movq -504(%r15), %r11
-    movq %r14, 168(%r11)
+    movq %r12, 168(%r11)
     movq -504(%r15), %r11
     movq -7304(%rbp), %rax
     movq %rax, 176(%r11)
@@ -3119,10 +3116,10 @@ block_4042:
     movq -7368(%rbp), %rax
     movq %rax, 240(%r11)
     movq -504(%r15), %r11
-    movq -7376(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %r13, 248(%r11)
     movq -504(%r15), %r11
-    movq %r12, 256(%r11)
+    movq -7376(%rbp), %rax
+    movq %rax, 256(%r11)
     movq -504(%r15), %r11
     movq -7384(%rbp), %rax
     movq %rax, 264(%r11)
@@ -3130,34 +3127,34 @@ block_4042:
     movq -7392(%rbp), %rax
     movq %rax, 272(%r11)
     movq -504(%r15), %r11
-    movq %r13, 280(%r11)
-    movq -504(%r15), %r11
     movq -7400(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -504(%r15), %r11
     movq -7408(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -504(%r15), %r11
     movq -7416(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -504(%r15), %r11
     movq -7424(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -504(%r15), %r11
     movq -7432(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -504(%r15), %r11
     movq -7440(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -504(%r15), %r11
     movq -7448(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -504(%r15), %r11
     movq -7456(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -504(%r15), %r11
     movq -7464(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
+    movq -504(%r15), %r11
+    movq %r14, 352(%r11)
     movq -504(%r15), %r11
     movq -7472(%rbp), %rax
     movq %rax, 360(%r11)
@@ -3180,17 +3177,16 @@ block_4042:
     movq %rax, -1232(%r15)
     movq $1, -6768(%rbp)
     movq $1, -6776(%rbp)
-    movq $1, %r13
     movq $1, -6784(%rbp)
     movq $1, -6792(%rbp)
     movq $1, -6800(%rbp)
     movq $1, -6808(%rbp)
+    movq $1, %r12
     movq $1, -6816(%rbp)
     movq $1, -6824(%rbp)
     movq $1, -6832(%rbp)
     movq $1, -6840(%rbp)
     movq $1, -6848(%rbp)
-    movq $1, %r12
     movq $1, -6856(%rbp)
     movq $1, -6864(%rbp)
     movq $1, -6872(%rbp)
@@ -3199,6 +3195,7 @@ block_4042:
     movq $1, -6896(%rbp)
     movq $1, -6904(%rbp)
     movq $1, -6912(%rbp)
+    movq $1, %r14
     movq $1, -6920(%rbp)
     movq $1, -6928(%rbp)
     movq $1, -6936(%rbp)
@@ -3220,10 +3217,10 @@ block_4042:
     movq $1, -7064(%rbp)
     movq $1, -7072(%rbp)
     movq $1, -7080(%rbp)
-    movq $1, %r14
     movq $1, -7088(%rbp)
     movq $1, -7096(%rbp)
     movq $1, -7104(%rbp)
+    movq $1, %r13
     movq $1, -7112(%rbp)
     movq $1, -7120(%rbp)
     movq $1, -7128(%rbp)
@@ -3321,19 +3318,19 @@ block_4044:
     movq -7704(%rbp), %rax
     movq %rax, 192(%r11)
     movq -512(%r15), %r11
-    movq %r13, 200(%r11)
-    movq -512(%r15), %r11
     movq -7712(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
     movq -512(%r15), %r11
     movq -7720(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 208(%r11)
     movq -512(%r15), %r11
     movq -7728(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -512(%r15), %r11
     movq -7736(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
+    movq -512(%r15), %r11
+    movq %r13, 232(%r11)
     movq -512(%r15), %r11
     movq -7744(%rbp), %rax
     movq %rax, 240(%r11)
@@ -3347,30 +3344,30 @@ block_4044:
     movq -7768(%rbp), %rax
     movq %rax, 264(%r11)
     movq -512(%r15), %r11
-    movq %r14, 272(%r11)
-    movq -512(%r15), %r11
     movq -7776(%rbp), %rax
-    movq %rax, 280(%r11)
-    movq -512(%r15), %r11
-    movq %r12, 288(%r11)
+    movq %rax, 272(%r11)
     movq -512(%r15), %r11
     movq -7784(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 280(%r11)
     movq -512(%r15), %r11
     movq -7792(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 288(%r11)
     movq -512(%r15), %r11
     movq -7800(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 296(%r11)
+    movq -512(%r15), %r11
+    movq %r12, 304(%r11)
     movq -512(%r15), %r11
     movq -7808(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -512(%r15), %r11
     movq -7816(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -512(%r15), %r11
     movq -7824(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
+    movq -512(%r15), %r11
+    movq %r14, 336(%r11)
     movq -512(%r15), %r11
     movq -7832(%rbp), %rax
     movq %rax, 344(%r11)
@@ -3417,7 +3414,7 @@ block_4044:
     movq $1, -7280(%rbp)
     movq $1, -7288(%rbp)
     movq $1, -7296(%rbp)
-    movq $1, %r14
+    movq $1, %r12
     movq $1, -7304(%rbp)
     movq $1, -7312(%rbp)
     movq $1, -7320(%rbp)
@@ -3427,11 +3424,10 @@ block_4044:
     movq $1, -7352(%rbp)
     movq $1, -7360(%rbp)
     movq $1, -7368(%rbp)
+    movq $1, %r13
     movq $1, -7376(%rbp)
-    movq $1, %r12
     movq $1, -7384(%rbp)
     movq $1, -7392(%rbp)
-    movq $1, %r13
     movq $1, -7400(%rbp)
     movq $1, -7408(%rbp)
     movq $1, -7416(%rbp)
@@ -3441,6 +3437,7 @@ block_4044:
     movq $1, -7448(%rbp)
     movq $1, -7456(%rbp)
     movq $1, -7464(%rbp)
+    movq $1, %r14
     movq $1, -7472(%rbp)
     movq $1, -7480(%rbp)
     movq $1, -7488(%rbp)
@@ -3448,10 +3445,9 @@ block_4044:
     movq $1, -7504(%rbp)
     movq $1, -7512(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4042
     jmp block_4043
 
@@ -3532,31 +3528,31 @@ block_4046:
     movq -8056(%rbp), %rax
     movq %rax, 168(%r11)
     movq -520(%r15), %r11
-    movq -8064(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %r14, 176(%r11)
     movq -520(%r15), %r11
-    movq -8072(%rbp), %rax
+    movq -8064(%rbp), %rax
     movq %rax, 184(%r11)
     movq -520(%r15), %r11
-    movq -8080(%rbp), %rax
+    movq -8072(%rbp), %rax
     movq %rax, 192(%r11)
     movq -520(%r15), %r11
-    movq -8088(%rbp), %rax
+    movq -8080(%rbp), %rax
     movq %rax, 200(%r11)
     movq -520(%r15), %r11
-    movq -8096(%rbp), %rax
+    movq -8088(%rbp), %rax
     movq %rax, 208(%r11)
     movq -520(%r15), %r11
-    movq -8104(%rbp), %rax
+    movq -8096(%rbp), %rax
     movq %rax, 216(%r11)
     movq -520(%r15), %r11
-    movq -8112(%rbp), %rax
+    movq -8104(%rbp), %rax
     movq %rax, 224(%r11)
     movq -520(%r15), %r11
-    movq -8120(%rbp), %rax
+    movq -8112(%rbp), %rax
     movq %rax, 232(%r11)
     movq -520(%r15), %r11
-    movq %r13, 240(%r11)
+    movq -8120(%rbp), %rax
+    movq %rax, 240(%r11)
     movq -520(%r15), %r11
     movq -8128(%rbp), %rax
     movq %rax, 248(%r11)
@@ -3573,16 +3569,16 @@ block_4046:
     movq -8160(%rbp), %rax
     movq %rax, 280(%r11)
     movq -520(%r15), %r11
-    movq -8168(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %r13, 288(%r11)
     movq -520(%r15), %r11
-    movq -8176(%rbp), %rax
+    movq -8168(%rbp), %rax
     movq %rax, 296(%r11)
     movq -520(%r15), %r11
-    movq -8184(%rbp), %rax
+    movq -8176(%rbp), %rax
     movq %rax, 304(%r11)
     movq -520(%r15), %r11
-    movq %r14, 312(%r11)
+    movq -8184(%rbp), %rax
+    movq %rax, 312(%r11)
     movq -520(%r15), %r11
     movq %r12, 320(%r11)
     movq -520(%r15), %r11
@@ -3641,24 +3637,24 @@ block_4046:
     movq $1, -7688(%rbp)
     movq $1, -7696(%rbp)
     movq $1, -7704(%rbp)
-    movq $1, %r13
     movq $1, -7712(%rbp)
     movq $1, -7720(%rbp)
     movq $1, -7728(%rbp)
     movq $1, -7736(%rbp)
+    movq $1, %r13
     movq $1, -7744(%rbp)
     movq $1, -7752(%rbp)
     movq $1, -7760(%rbp)
     movq $1, -7768(%rbp)
-    movq $1, %r14
     movq $1, -7776(%rbp)
-    movq $1, %r12
     movq $1, -7784(%rbp)
     movq $1, -7792(%rbp)
     movq $1, -7800(%rbp)
+    movq $1, %r12
     movq $1, -7808(%rbp)
     movq $1, -7816(%rbp)
     movq $1, -7824(%rbp)
+    movq $1, %r14
     movq $1, -7832(%rbp)
     movq $1, -7840(%rbp)
     movq $1, -7848(%rbp)
@@ -3668,10 +3664,9 @@ block_4046:
     movq $1, -7880(%rbp)
     movq $1, -7888(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4044
     jmp block_4045
 
@@ -3710,122 +3705,122 @@ block_4048:
     movq -8320(%rbp), %rax
     movq %rax, 56(%r11)
     movq -528(%r15), %r11
+    movq %r13, 64(%r11)
+    movq -528(%r15), %r11
+    movq %r12, 72(%r11)
+    movq -528(%r15), %r11
     movq -8328(%rbp), %rax
-    movq %rax, 64(%r11)
-    movq -528(%r15), %r11
-    movq -8336(%rbp), %rax
-    movq %rax, 72(%r11)
-    movq -528(%r15), %r11
-    movq -8344(%rbp), %rax
     movq %rax, 80(%r11)
     movq -528(%r15), %r11
-    movq -8352(%rbp), %rax
+    movq -8336(%rbp), %rax
     movq %rax, 88(%r11)
     movq -528(%r15), %r11
-    movq -8360(%rbp), %rax
+    movq -8344(%rbp), %rax
     movq %rax, 96(%r11)
     movq -528(%r15), %r11
-    movq %r14, 104(%r11)
+    movq -8352(%rbp), %rax
+    movq %rax, 104(%r11)
     movq -528(%r15), %r11
-    movq -8368(%rbp), %rax
+    movq -8360(%rbp), %rax
     movq %rax, 112(%r11)
     movq -528(%r15), %r11
-    movq -8376(%rbp), %rax
+    movq -8368(%rbp), %rax
     movq %rax, 120(%r11)
     movq -528(%r15), %r11
-    movq -8384(%rbp), %rax
+    movq -8376(%rbp), %rax
     movq %rax, 128(%r11)
     movq -528(%r15), %r11
-    movq -8392(%rbp), %rax
+    movq -8384(%rbp), %rax
     movq %rax, 136(%r11)
     movq -528(%r15), %r11
-    movq -8400(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %r14, 144(%r11)
     movq -528(%r15), %r11
-    movq -8408(%rbp), %rax
+    movq -8392(%rbp), %rax
     movq %rax, 152(%r11)
     movq -528(%r15), %r11
-    movq -8416(%rbp), %rax
+    movq -8400(%rbp), %rax
     movq %rax, 160(%r11)
     movq -528(%r15), %r11
-    movq -8424(%rbp), %rax
+    movq -8408(%rbp), %rax
     movq %rax, 168(%r11)
     movq -528(%r15), %r11
-    movq -8432(%rbp), %rax
+    movq -8416(%rbp), %rax
     movq %rax, 176(%r11)
     movq -528(%r15), %r11
-    movq -8440(%rbp), %rax
+    movq -8424(%rbp), %rax
     movq %rax, 184(%r11)
     movq -528(%r15), %r11
-    movq -8448(%rbp), %rax
+    movq -8432(%rbp), %rax
     movq %rax, 192(%r11)
     movq -528(%r15), %r11
-    movq -8456(%rbp), %rax
+    movq -8440(%rbp), %rax
     movq %rax, 200(%r11)
     movq -528(%r15), %r11
-    movq -8464(%rbp), %rax
+    movq -8448(%rbp), %rax
     movq %rax, 208(%r11)
     movq -528(%r15), %r11
-    movq -8472(%rbp), %rax
+    movq -8456(%rbp), %rax
     movq %rax, 216(%r11)
     movq -528(%r15), %r11
-    movq -8480(%rbp), %rax
+    movq -8464(%rbp), %rax
     movq %rax, 224(%r11)
     movq -528(%r15), %r11
-    movq -8488(%rbp), %rax
+    movq -8472(%rbp), %rax
     movq %rax, 232(%r11)
     movq -528(%r15), %r11
-    movq -8496(%rbp), %rax
+    movq -8480(%rbp), %rax
     movq %rax, 240(%r11)
     movq -528(%r15), %r11
-    movq -8504(%rbp), %rax
+    movq -8488(%rbp), %rax
     movq %rax, 248(%r11)
     movq -528(%r15), %r11
-    movq -8512(%rbp), %rax
+    movq -8496(%rbp), %rax
     movq %rax, 256(%r11)
     movq -528(%r15), %r11
-    movq -8520(%rbp), %rax
+    movq -8504(%rbp), %rax
     movq %rax, 264(%r11)
     movq -528(%r15), %r11
-    movq %r12, 272(%r11)
+    movq -8512(%rbp), %rax
+    movq %rax, 272(%r11)
     movq -528(%r15), %r11
-    movq -8528(%rbp), %rax
+    movq -8520(%rbp), %rax
     movq %rax, 280(%r11)
     movq -528(%r15), %r11
-    movq -8536(%rbp), %rax
+    movq -8528(%rbp), %rax
     movq %rax, 288(%r11)
     movq -528(%r15), %r11
-    movq -8544(%rbp), %rax
+    movq -8536(%rbp), %rax
     movq %rax, 296(%r11)
     movq -528(%r15), %r11
-    movq -8552(%rbp), %rax
+    movq -8544(%rbp), %rax
     movq %rax, 304(%r11)
     movq -528(%r15), %r11
-    movq -8560(%rbp), %rax
+    movq -8552(%rbp), %rax
     movq %rax, 312(%r11)
     movq -528(%r15), %r11
-    movq -8568(%rbp), %rax
+    movq -8560(%rbp), %rax
     movq %rax, 320(%r11)
     movq -528(%r15), %r11
-    movq -8576(%rbp), %rax
+    movq -8568(%rbp), %rax
     movq %rax, 328(%r11)
     movq -528(%r15), %r11
-    movq -8584(%rbp), %rax
+    movq -8576(%rbp), %rax
     movq %rax, 336(%r11)
     movq -528(%r15), %r11
-    movq -8592(%rbp), %rax
+    movq -8584(%rbp), %rax
     movq %rax, 344(%r11)
     movq -528(%r15), %r11
-    movq -8600(%rbp), %rax
+    movq -8592(%rbp), %rax
     movq %rax, 352(%r11)
     movq -528(%r15), %r11
-    movq -8608(%rbp), %rax
+    movq -8600(%rbp), %rax
     movq %rax, 360(%r11)
     movq -528(%r15), %r11
-    movq -8616(%rbp), %rax
+    movq -8608(%rbp), %rax
     movq %rax, 368(%r11)
     movq -528(%r15), %r11
-    movq %r13, 376(%r11)
+    movq -8616(%rbp), %rax
+    movq %rax, 376(%r11)
     movq -528(%r15), %r11
     movq -8624(%rbp), %rax
     movq %rax, 384(%r11)
@@ -3858,6 +3853,7 @@ block_4048:
     movq $1, -8040(%rbp)
     movq $1, -8048(%rbp)
     movq $1, -8056(%rbp)
+    movq $1, %r14
     movq $1, -8064(%rbp)
     movq $1, -8072(%rbp)
     movq $1, -8080(%rbp)
@@ -3866,16 +3862,15 @@ block_4048:
     movq $1, -8104(%rbp)
     movq $1, -8112(%rbp)
     movq $1, -8120(%rbp)
-    movq $1, %r13
     movq $1, -8128(%rbp)
     movq $1, -8136(%rbp)
     movq $1, -8144(%rbp)
     movq $1, -8152(%rbp)
     movq $1, -8160(%rbp)
+    movq $1, %r13
     movq $1, -8168(%rbp)
     movq $1, -8176(%rbp)
     movq $1, -8184(%rbp)
-    movq $1, %r14
     movq $1, %r12
     movq $1, -8192(%rbp)
     movq $1, -8200(%rbp)
@@ -3917,10 +3912,10 @@ block_4050:
     movq -8664(%rbp), %rax
     movq %rax, 24(%r11)
     movq -536(%r15), %r11
-    movq -8672(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %r12, 32(%r11)
     movq -536(%r15), %r11
-    movq %r13, 40(%r11)
+    movq -8672(%rbp), %rax
+    movq %rax, 40(%r11)
     movq -536(%r15), %r11
     movq -8680(%rbp), %rax
     movq %rax, 48(%r11)
@@ -3931,13 +3926,13 @@ block_4050:
     movq -8696(%rbp), %rax
     movq %rax, 64(%r11)
     movq -536(%r15), %r11
-    movq -8704(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %r13, 72(%r11)
     movq -536(%r15), %r11
-    movq -8712(%rbp), %rax
+    movq -8704(%rbp), %rax
     movq %rax, 80(%r11)
     movq -536(%r15), %r11
-    movq %r14, 88(%r11)
+    movq -8712(%rbp), %rax
+    movq %rax, 88(%r11)
     movq -536(%r15), %r11
     movq -8720(%rbp), %rax
     movq %rax, 96(%r11)
@@ -4005,46 +4000,46 @@ block_4050:
     movq -8888(%rbp), %rax
     movq %rax, 264(%r11)
     movq -536(%r15), %r11
-    movq -8896(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %r14, 272(%r11)
     movq -536(%r15), %r11
-    movq -8904(%rbp), %rax
+    movq -8896(%rbp), %rax
     movq %rax, 280(%r11)
     movq -536(%r15), %r11
-    movq -8912(%rbp), %rax
+    movq -8904(%rbp), %rax
     movq %rax, 288(%r11)
     movq -536(%r15), %r11
-    movq -8920(%rbp), %rax
+    movq -8912(%rbp), %rax
     movq %rax, 296(%r11)
     movq -536(%r15), %r11
-    movq -8928(%rbp), %rax
+    movq -8920(%rbp), %rax
     movq %rax, 304(%r11)
     movq -536(%r15), %r11
-    movq -8936(%rbp), %rax
+    movq -8928(%rbp), %rax
     movq %rax, 312(%r11)
     movq -536(%r15), %r11
-    movq -8944(%rbp), %rax
+    movq -8936(%rbp), %rax
     movq %rax, 320(%r11)
     movq -536(%r15), %r11
-    movq -8952(%rbp), %rax
+    movq -8944(%rbp), %rax
     movq %rax, 328(%r11)
     movq -536(%r15), %r11
-    movq -8960(%rbp), %rax
+    movq -8952(%rbp), %rax
     movq %rax, 336(%r11)
     movq -536(%r15), %r11
-    movq -8968(%rbp), %rax
+    movq -8960(%rbp), %rax
     movq %rax, 344(%r11)
     movq -536(%r15), %r11
-    movq -8976(%rbp), %rax
+    movq -8968(%rbp), %rax
     movq %rax, 352(%r11)
     movq -536(%r15), %r11
-    movq -8984(%rbp), %rax
+    movq -8976(%rbp), %rax
     movq %rax, 360(%r11)
     movq -536(%r15), %r11
-    movq -8992(%rbp), %rax
+    movq -8984(%rbp), %rax
     movq %rax, 368(%r11)
     movq -536(%r15), %r11
-    movq %r12, 376(%r11)
+    movq -8992(%rbp), %rax
+    movq %rax, 376(%r11)
     movq -536(%r15), %r11
     movq -9000(%rbp), %rax
     movq %rax, 384(%r11)
@@ -4063,15 +4058,17 @@ block_4050:
     movq $1, -8304(%rbp)
     movq $1, -8312(%rbp)
     movq $1, -8320(%rbp)
+    movq $1, %r13
+    movq $1, %r12
     movq $1, -8328(%rbp)
     movq $1, -8336(%rbp)
     movq $1, -8344(%rbp)
     movq $1, -8352(%rbp)
     movq $1, -8360(%rbp)
-    movq $1, %r14
     movq $1, -8368(%rbp)
     movq $1, -8376(%rbp)
     movq $1, -8384(%rbp)
+    movq $1, %r14
     movq $1, -8392(%rbp)
     movq $1, -8400(%rbp)
     movq $1, -8408(%rbp)
@@ -4089,7 +4086,6 @@ block_4050:
     movq $1, -8504(%rbp)
     movq $1, -8512(%rbp)
     movq $1, -8520(%rbp)
-    movq $1, %r12
     movq $1, -8528(%rbp)
     movq $1, -8536(%rbp)
     movq $1, -8544(%rbp)
@@ -4102,15 +4098,13 @@ block_4050:
     movq $1, -8600(%rbp)
     movq $1, -8608(%rbp)
     movq $1, -8616(%rbp)
-    movq $1, %r13
     movq $1, -8624(%rbp)
     movq $1, -8632(%rbp)
     movq $1, -8640(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4048
     jmp block_4049
 
@@ -4137,81 +4131,81 @@ block_4052:
     movq -9040(%rbp), %rax
     movq %rax, 24(%r11)
     movq -544(%r15), %r11
-    movq %r13, 32(%r11)
-    movq -544(%r15), %r11
     movq -9048(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -544(%r15), %r11
     movq -9056(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -544(%r15), %r11
     movq -9064(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
     movq -544(%r15), %r11
     movq -9072(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -544(%r15), %r11
     movq -9080(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
     movq -544(%r15), %r11
     movq -9088(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
     movq -544(%r15), %r11
     movq -9096(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 80(%r11)
     movq -544(%r15), %r11
     movq -9104(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -544(%r15), %r11
     movq -9112(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
     movq -544(%r15), %r11
     movq -9120(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -544(%r15), %r11
     movq -9128(%rbp), %rax
-    movq %rax, 120(%r11)
-    movq -544(%r15), %r11
-    movq %r12, 128(%r11)
+    movq %rax, 112(%r11)
     movq -544(%r15), %r11
     movq -9136(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 120(%r11)
     movq -544(%r15), %r11
     movq -9144(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 128(%r11)
     movq -544(%r15), %r11
     movq -9152(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 136(%r11)
     movq -544(%r15), %r11
     movq -9160(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 144(%r11)
     movq -544(%r15), %r11
     movq -9168(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 152(%r11)
     movq -544(%r15), %r11
     movq -9176(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 160(%r11)
     movq -544(%r15), %r11
     movq -9184(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 168(%r11)
     movq -544(%r15), %r11
     movq -9192(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 176(%r11)
     movq -544(%r15), %r11
     movq -9200(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 184(%r11)
     movq -544(%r15), %r11
     movq -9208(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 192(%r11)
     movq -544(%r15), %r11
     movq -9216(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 200(%r11)
+    movq -544(%r15), %r11
+    movq %r14, 208(%r11)
     movq -544(%r15), %r11
     movq -9224(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -544(%r15), %r11
     movq -9232(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
+    movq -544(%r15), %r11
+    movq %r12, 232(%r11)
     movq -544(%r15), %r11
     movq -9240(%rbp), %rax
     movq %rax, 240(%r11)
@@ -4246,19 +4240,19 @@ block_4052:
     movq -9320(%rbp), %rax
     movq %rax, 320(%r11)
     movq -544(%r15), %r11
-    movq -9328(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %r13, 328(%r11)
     movq -544(%r15), %r11
-    movq -9336(%rbp), %rax
+    movq -9328(%rbp), %rax
     movq %rax, 336(%r11)
     movq -544(%r15), %r11
-    movq -9344(%rbp), %rax
+    movq -9336(%rbp), %rax
     movq %rax, 344(%r11)
     movq -544(%r15), %r11
-    movq -9352(%rbp), %rax
+    movq -9344(%rbp), %rax
     movq %rax, 352(%r11)
     movq -544(%r15), %r11
-    movq %r14, 360(%r11)
+    movq -9352(%rbp), %rax
+    movq %rax, 360(%r11)
     movq -544(%r15), %r11
     movq -9360(%rbp), %rax
     movq %rax, 368(%r11)
@@ -4279,14 +4273,14 @@ block_4052:
     movq $1, -8648(%rbp)
     movq $1, -8656(%rbp)
     movq $1, -8664(%rbp)
+    movq $1, %r12
     movq $1, -8672(%rbp)
-    movq $1, %r13
     movq $1, -8680(%rbp)
     movq $1, -8688(%rbp)
     movq $1, -8696(%rbp)
+    movq $1, %r13
     movq $1, -8704(%rbp)
     movq $1, -8712(%rbp)
-    movq $1, %r14
     movq $1, -8720(%rbp)
     movq $1, -8728(%rbp)
     movq $1, -8736(%rbp)
@@ -4309,6 +4303,7 @@ block_4052:
     movq $1, -8872(%rbp)
     movq $1, -8880(%rbp)
     movq $1, -8888(%rbp)
+    movq $1, %r14
     movq $1, -8896(%rbp)
     movq $1, -8904(%rbp)
     movq $1, -8912(%rbp)
@@ -4322,7 +4317,6 @@ block_4052:
     movq $1, -8976(%rbp)
     movq $1, -8984(%rbp)
     movq $1, -8992(%rbp)
-    movq $1, %r12
     movq $1, -9000(%rbp)
     movq $1, -9008(%rbp)
     movq $1, -9016(%rbp)
@@ -4360,19 +4354,19 @@ block_4054:
     movq -9424(%rbp), %rax
     movq %rax, 32(%r11)
     movq -552(%r15), %r11
-    movq %r12, 40(%r11)
-    movq -552(%r15), %r11
     movq -9432(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -552(%r15), %r11
     movq -9440(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
     movq -552(%r15), %r11
     movq -9448(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -552(%r15), %r11
     movq -9456(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
+    movq -552(%r15), %r11
+    movq %r12, 72(%r11)
     movq -552(%r15), %r11
     movq -9464(%rbp), %rax
     movq %rax, 80(%r11)
@@ -4389,45 +4383,45 @@ block_4054:
     movq -9496(%rbp), %rax
     movq %rax, 112(%r11)
     movq -552(%r15), %r11
-    movq %r13, 120(%r11)
-    movq -552(%r15), %r11
     movq -9504(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -552(%r15), %r11
     movq -9512(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -552(%r15), %r11
     movq -9520(%rbp), %rax
+    movq %rax, 136(%r11)
+    movq -552(%r15), %r11
+    movq -9528(%rbp), %rax
     movq %rax, 144(%r11)
     movq -552(%r15), %r11
     movq %r14, 152(%r11)
     movq -552(%r15), %r11
-    movq -9528(%rbp), %rax
+    movq -9536(%rbp), %rax
     movq %rax, 160(%r11)
     movq -552(%r15), %r11
-    movq -9536(%rbp), %rax
+    movq -9544(%rbp), %rax
     movq %rax, 168(%r11)
     movq -552(%r15), %r11
-    movq -9544(%rbp), %rax
+    movq -9552(%rbp), %rax
     movq %rax, 176(%r11)
     movq -552(%r15), %r11
-    movq -9552(%rbp), %rax
+    movq -9560(%rbp), %rax
     movq %rax, 184(%r11)
     movq -552(%r15), %r11
-    movq -9560(%rbp), %rax
+    movq -9568(%rbp), %rax
     movq %rax, 192(%r11)
     movq -552(%r15), %r11
-    movq -9568(%rbp), %rax
+    movq -9576(%rbp), %rax
     movq %rax, 200(%r11)
     movq -552(%r15), %r11
-    movq -9576(%rbp), %rax
+    movq -9584(%rbp), %rax
     movq %rax, 208(%r11)
     movq -552(%r15), %r11
-    movq -9584(%rbp), %rax
+    movq -9592(%rbp), %rax
     movq %rax, 216(%r11)
     movq -552(%r15), %r11
-    movq -9592(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %r13, 224(%r11)
     movq -552(%r15), %r11
     movq -9600(%rbp), %rax
     movq %rax, 232(%r11)
@@ -4499,7 +4493,6 @@ block_4054:
     movq $1, -9024(%rbp)
     movq $1, -9032(%rbp)
     movq $1, -9040(%rbp)
-    movq $1, %r13
     movq $1, -9048(%rbp)
     movq $1, -9056(%rbp)
     movq $1, -9064(%rbp)
@@ -4511,7 +4504,6 @@ block_4054:
     movq $1, -9112(%rbp)
     movq $1, -9120(%rbp)
     movq $1, -9128(%rbp)
-    movq $1, %r12
     movq $1, -9136(%rbp)
     movq $1, -9144(%rbp)
     movq $1, -9152(%rbp)
@@ -4523,8 +4515,10 @@ block_4054:
     movq $1, -9200(%rbp)
     movq $1, -9208(%rbp)
     movq $1, -9216(%rbp)
+    movq $1, %r14
     movq $1, -9224(%rbp)
     movq $1, -9232(%rbp)
+    movq $1, %r12
     movq $1, -9240(%rbp)
     movq $1, -9248(%rbp)
     movq $1, -9256(%rbp)
@@ -4536,11 +4530,11 @@ block_4054:
     movq $1, -9304(%rbp)
     movq $1, -9312(%rbp)
     movq $1, -9320(%rbp)
+    movq $1, %r13
     movq $1, -9328(%rbp)
     movq $1, -9336(%rbp)
     movq $1, -9344(%rbp)
     movq $1, -9352(%rbp)
-    movq $1, %r14
     movq $1, -9360(%rbp)
     movq $1, -9368(%rbp)
     movq $1, -9376(%rbp)
@@ -4574,18 +4568,18 @@ block_4056:
     movq -9784(%rbp), %rax
     movq %rax, 16(%r11)
     movq -560(%r15), %r11
-    movq %r13, 24(%r11)
-    movq -560(%r15), %r11
     movq -9792(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
+    movq -560(%r15), %r11
+    movq %r14, 32(%r11)
+    movq -560(%r15), %r11
+    movq %r13, 40(%r11)
     movq -560(%r15), %r11
     movq -9800(%rbp), %rax
-    movq %rax, 40(%r11)
-    movq -560(%r15), %r11
-    movq -9808(%rbp), %rax
     movq %rax, 48(%r11)
     movq -560(%r15), %r11
-    movq %r12, 56(%r11)
+    movq -9808(%rbp), %rax
+    movq %rax, 56(%r11)
     movq -560(%r15), %r11
     movq -9816(%rbp), %rax
     movq %rax, 64(%r11)
@@ -4668,13 +4662,13 @@ block_4056:
     movq -10024(%rbp), %rax
     movq %rax, 272(%r11)
     movq -560(%r15), %r11
-    movq %r14, 280(%r11)
-    movq -560(%r15), %r11
     movq -10032(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -560(%r15), %r11
     movq -10040(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
+    movq -560(%r15), %r11
+    movq %r12, 296(%r11)
     movq -560(%r15), %r11
     movq -10048(%rbp), %rax
     movq %rax, 304(%r11)
@@ -4720,22 +4714,21 @@ block_4056:
     movq $1, -9408(%rbp)
     movq $1, -9416(%rbp)
     movq $1, -9424(%rbp)
-    movq $1, %r12
     movq $1, -9432(%rbp)
     movq $1, -9440(%rbp)
     movq $1, -9448(%rbp)
     movq $1, -9456(%rbp)
+    movq $1, %r12
     movq $1, -9464(%rbp)
     movq $1, -9472(%rbp)
     movq $1, -9480(%rbp)
     movq $1, -9488(%rbp)
     movq $1, -9496(%rbp)
-    movq $1, %r13
     movq $1, -9504(%rbp)
     movq $1, -9512(%rbp)
     movq $1, -9520(%rbp)
-    movq $1, %r14
     movq $1, -9528(%rbp)
+    movq $1, %r14
     movq $1, -9536(%rbp)
     movq $1, -9544(%rbp)
     movq $1, -9552(%rbp)
@@ -4744,6 +4737,7 @@ block_4056:
     movq $1, -9576(%rbp)
     movq $1, -9584(%rbp)
     movq $1, -9592(%rbp)
+    movq $1, %r13
     movq $1, -9600(%rbp)
     movq $1, -9608(%rbp)
     movq $1, -9616(%rbp)
@@ -4767,10 +4761,9 @@ block_4056:
     movq $1, -9760(%rbp)
     movq $1, -9768(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4054
     jmp block_4055
 
@@ -4797,54 +4790,54 @@ block_4058:
     movq -10168(%rbp), %rax
     movq %rax, 24(%r11)
     movq -568(%r15), %r11
-    movq %r13, 32(%r11)
-    movq -568(%r15), %r11
     movq -10176(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -568(%r15), %r11
     movq -10184(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -568(%r15), %r11
     movq -10192(%rbp), %rax
-    movq %rax, 56(%r11)
-    movq -568(%r15), %r11
-    movq %r14, 64(%r11)
+    movq %rax, 48(%r11)
     movq -568(%r15), %r11
     movq -10200(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 56(%r11)
     movq -568(%r15), %r11
     movq -10208(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 64(%r11)
     movq -568(%r15), %r11
     movq -10216(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 72(%r11)
     movq -568(%r15), %r11
     movq -10224(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 80(%r11)
     movq -568(%r15), %r11
     movq -10232(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 88(%r11)
     movq -568(%r15), %r11
     movq -10240(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 96(%r11)
     movq -568(%r15), %r11
     movq -10248(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 104(%r11)
     movq -568(%r15), %r11
     movq -10256(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 112(%r11)
     movq -568(%r15), %r11
     movq -10264(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 120(%r11)
+    movq -568(%r15), %r11
+    movq %r13, 128(%r11)
     movq -568(%r15), %r11
     movq -10272(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -568(%r15), %r11
     movq -10280(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -568(%r15), %r11
     movq -10288(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
+    movq -568(%r15), %r11
+    movq %r12, 160(%r11)
     movq -568(%r15), %r11
     movq -10296(%rbp), %rax
     movq %rax, 168(%r11)
@@ -4927,22 +4920,22 @@ block_4058:
     movq -10504(%rbp), %rax
     movq %rax, 376(%r11)
     movq -568(%r15), %r11
-    movq -10512(%rbp), %rax
-    movq %rax, 384(%r11)
+    movq %r14, 384(%r11)
     movq -568(%r15), %r11
-    movq -10520(%rbp), %rax
+    movq -10512(%rbp), %rax
     movq %rax, 392(%r11)
     movq -568(%r15), %r11
-    movq %r12, 400(%r11)
+    movq -10520(%rbp), %rax
+    movq %rax, 400(%r11)
     movq -568(%r15), %rax
     movq %rax, -1168(%r15)
     movq $1, -9776(%rbp)
     movq $1, -9784(%rbp)
-    movq $1, %r13
     movq $1, -9792(%rbp)
+    movq $1, %r14
+    movq $1, %r13
     movq $1, -9800(%rbp)
     movq $1, -9808(%rbp)
-    movq $1, %r12
     movq $1, -9816(%rbp)
     movq $1, -9824(%rbp)
     movq $1, -9832(%rbp)
@@ -4970,9 +4963,9 @@ block_4058:
     movq $1, -10008(%rbp)
     movq $1, -10016(%rbp)
     movq $1, -10024(%rbp)
-    movq $1, %r14
     movq $1, -10032(%rbp)
     movq $1, -10040(%rbp)
+    movq $1, %r12
     movq $1, -10048(%rbp)
     movq $1, -10056(%rbp)
     movq $1, -10064(%rbp)
@@ -4987,10 +4980,9 @@ block_4058:
     movq $1, -10136(%rbp)
     movq $1, -10144(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4056
     jmp block_4057
 
@@ -5050,10 +5042,10 @@ block_4060:
     movq -10632(%rbp), %rax
     movq %rax, 112(%r11)
     movq -576(%r15), %r11
-    movq %r14, 120(%r11)
-    movq -576(%r15), %r11
     movq -10640(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
+    movq -576(%r15), %r11
+    movq %r14, 128(%r11)
     movq -576(%r15), %r11
     movq -10648(%rbp), %rax
     movq %rax, 136(%r11)
@@ -5109,21 +5101,21 @@ block_4060:
     movq -10784(%rbp), %rax
     movq %rax, 272(%r11)
     movq -576(%r15), %r11
-    movq -10792(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %r12, 280(%r11)
     movq -576(%r15), %r11
-    movq -10800(%rbp), %rax
+    movq -10792(%rbp), %rax
     movq %rax, 288(%r11)
     movq -576(%r15), %r11
-    movq -10808(%rbp), %rax
+    movq -10800(%rbp), %rax
     movq %rax, 296(%r11)
     movq -576(%r15), %r11
-    movq %r13, 304(%r11)
+    movq -10808(%rbp), %rax
+    movq %rax, 304(%r11)
     movq -576(%r15), %r11
     movq -10816(%rbp), %rax
     movq %rax, 312(%r11)
     movq -576(%r15), %r11
-    movq %r12, 320(%r11)
+    movq %r13, 320(%r11)
     movq -576(%r15), %r11
     movq -10824(%rbp), %rax
     movq %rax, 328(%r11)
@@ -5159,11 +5151,9 @@ block_4060:
     movq $1, -10152(%rbp)
     movq $1, -10160(%rbp)
     movq $1, -10168(%rbp)
-    movq $1, %r13
     movq $1, -10176(%rbp)
     movq $1, -10184(%rbp)
     movq $1, -10192(%rbp)
-    movq $1, %r14
     movq $1, -10200(%rbp)
     movq $1, -10208(%rbp)
     movq $1, -10216(%rbp)
@@ -5173,9 +5163,11 @@ block_4060:
     movq $1, -10248(%rbp)
     movq $1, -10256(%rbp)
     movq $1, -10264(%rbp)
+    movq $1, %r13
     movq $1, -10272(%rbp)
     movq $1, -10280(%rbp)
     movq $1, -10288(%rbp)
+    movq $1, %r12
     movq $1, -10296(%rbp)
     movq $1, -10304(%rbp)
     movq $1, -10312(%rbp)
@@ -5203,13 +5195,14 @@ block_4060:
     movq $1, -10488(%rbp)
     movq $1, -10496(%rbp)
     movq $1, -10504(%rbp)
+    movq $1, %r14
     movq $1, -10512(%rbp)
     movq $1, -10520(%rbp)
-    movq $1, %r12
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4058
     jmp block_4059
 
@@ -5248,90 +5241,90 @@ block_4062:
     movq -10952(%rbp), %rax
     movq %rax, 56(%r11)
     movq -584(%r15), %r11
-    movq -10960(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %r12, 64(%r11)
     movq -584(%r15), %r11
-    movq -10968(%rbp), %rax
+    movq -10960(%rbp), %rax
     movq %rax, 72(%r11)
     movq -584(%r15), %r11
-    movq -10976(%rbp), %rax
+    movq -10968(%rbp), %rax
     movq %rax, 80(%r11)
     movq -584(%r15), %r11
-    movq -10984(%rbp), %rax
+    movq -10976(%rbp), %rax
     movq %rax, 88(%r11)
     movq -584(%r15), %r11
-    movq -10992(%rbp), %rax
+    movq -10984(%rbp), %rax
     movq %rax, 96(%r11)
     movq -584(%r15), %r11
-    movq -11000(%rbp), %rax
+    movq -10992(%rbp), %rax
     movq %rax, 104(%r11)
     movq -584(%r15), %r11
-    movq -11008(%rbp), %rax
+    movq -11000(%rbp), %rax
     movq %rax, 112(%r11)
     movq -584(%r15), %r11
-    movq -11016(%rbp), %rax
+    movq -11008(%rbp), %rax
     movq %rax, 120(%r11)
     movq -584(%r15), %r11
-    movq -11024(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %r14, 128(%r11)
     movq -584(%r15), %r11
-    movq -11032(%rbp), %rax
+    movq -11016(%rbp), %rax
     movq %rax, 136(%r11)
     movq -584(%r15), %r11
-    movq -11040(%rbp), %rax
+    movq -11024(%rbp), %rax
     movq %rax, 144(%r11)
     movq -584(%r15), %r11
-    movq -11048(%rbp), %rax
+    movq -11032(%rbp), %rax
     movq %rax, 152(%r11)
     movq -584(%r15), %r11
-    movq -11056(%rbp), %rax
+    movq -11040(%rbp), %rax
     movq %rax, 160(%r11)
     movq -584(%r15), %r11
-    movq -11064(%rbp), %rax
+    movq -11048(%rbp), %rax
     movq %rax, 168(%r11)
     movq -584(%r15), %r11
-    movq -11072(%rbp), %rax
+    movq -11056(%rbp), %rax
     movq %rax, 176(%r11)
     movq -584(%r15), %r11
-    movq -11080(%rbp), %rax
+    movq -11064(%rbp), %rax
     movq %rax, 184(%r11)
     movq -584(%r15), %r11
-    movq -11088(%rbp), %rax
+    movq -11072(%rbp), %rax
     movq %rax, 192(%r11)
     movq -584(%r15), %r11
-    movq -11096(%rbp), %rax
+    movq -11080(%rbp), %rax
     movq %rax, 200(%r11)
     movq -584(%r15), %r11
-    movq -11104(%rbp), %rax
+    movq -11088(%rbp), %rax
     movq %rax, 208(%r11)
     movq -584(%r15), %r11
-    movq -11112(%rbp), %rax
+    movq -11096(%rbp), %rax
     movq %rax, 216(%r11)
     movq -584(%r15), %r11
-    movq -11120(%rbp), %rax
+    movq -11104(%rbp), %rax
     movq %rax, 224(%r11)
     movq -584(%r15), %r11
-    movq -11128(%rbp), %rax
+    movq -11112(%rbp), %rax
     movq %rax, 232(%r11)
     movq -584(%r15), %r11
-    movq %r13, 240(%r11)
+    movq -11120(%rbp), %rax
+    movq %rax, 240(%r11)
     movq -584(%r15), %r11
-    movq -11136(%rbp), %rax
+    movq -11128(%rbp), %rax
     movq %rax, 248(%r11)
     movq -584(%r15), %r11
-    movq -11144(%rbp), %rax
+    movq -11136(%rbp), %rax
     movq %rax, 256(%r11)
     movq -584(%r15), %r11
-    movq -11152(%rbp), %rax
+    movq -11144(%rbp), %rax
     movq %rax, 264(%r11)
     movq -584(%r15), %r11
-    movq -11160(%rbp), %rax
+    movq -11152(%rbp), %rax
     movq %rax, 272(%r11)
     movq -584(%r15), %r11
-    movq -11168(%rbp), %rax
+    movq -11160(%rbp), %rax
     movq %rax, 280(%r11)
     movq -584(%r15), %r11
-    movq %r14, 288(%r11)
+    movq -11168(%rbp), %rax
+    movq %rax, 288(%r11)
     movq -584(%r15), %r11
     movq -11176(%rbp), %rax
     movq %rax, 296(%r11)
@@ -5342,34 +5335,34 @@ block_4062:
     movq -11192(%rbp), %rax
     movq %rax, 312(%r11)
     movq -584(%r15), %r11
-    movq %r12, 320(%r11)
-    movq -584(%r15), %r11
     movq -11200(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -584(%r15), %r11
     movq -11208(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -584(%r15), %r11
     movq -11216(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -584(%r15), %r11
     movq -11224(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
     movq -584(%r15), %r11
     movq -11232(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
     movq -584(%r15), %r11
     movq -11240(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 360(%r11)
     movq -584(%r15), %r11
     movq -11248(%rbp), %rax
-    movq %rax, 376(%r11)
+    movq %rax, 368(%r11)
     movq -584(%r15), %r11
     movq -11256(%rbp), %rax
-    movq %rax, 384(%r11)
+    movq %rax, 376(%r11)
     movq -584(%r15), %r11
     movq -11264(%rbp), %rax
-    movq %rax, 392(%r11)
+    movq %rax, 384(%r11)
+    movq -584(%r15), %r11
+    movq %r13, 392(%r11)
     movq -584(%r15), %r11
     movq -11272(%rbp), %rax
     movq %rax, 400(%r11)
@@ -5389,8 +5382,8 @@ block_4062:
     movq $1, -10616(%rbp)
     movq $1, -10624(%rbp)
     movq $1, -10632(%rbp)
-    movq $1, %r14
     movq $1, -10640(%rbp)
+    movq $1, %r14
     movq $1, -10648(%rbp)
     movq $1, -10656(%rbp)
     movq $1, -10664(%rbp)
@@ -5409,12 +5402,12 @@ block_4062:
     movq $1, -10768(%rbp)
     movq $1, -10776(%rbp)
     movq $1, -10784(%rbp)
+    movq $1, %r12
     movq $1, -10792(%rbp)
     movq $1, -10800(%rbp)
     movq $1, -10808(%rbp)
-    movq $1, %r13
     movq $1, -10816(%rbp)
-    movq $1, %r12
+    movq $1, %r13
     movq $1, -10824(%rbp)
     movq $1, -10832(%rbp)
     movq $1, -10840(%rbp)
@@ -5489,10 +5482,10 @@ block_4064:
     movq -11384(%rbp), %rax
     movq %rax, 112(%r11)
     movq -592(%r15), %r11
-    movq -11392(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %r14, 120(%r11)
     movq -592(%r15), %r11
-    movq %r12, 128(%r11)
+    movq -11392(%rbp), %rax
+    movq %rax, 128(%r11)
     movq -592(%r15), %r11
     movq -11400(%rbp), %rax
     movq %rax, 136(%r11)
@@ -5506,19 +5499,19 @@ block_4064:
     movq -11424(%rbp), %rax
     movq %rax, 160(%r11)
     movq -592(%r15), %r11
-    movq -11432(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %r13, 168(%r11)
     movq -592(%r15), %r11
-    movq -11440(%rbp), %rax
+    movq -11432(%rbp), %rax
     movq %rax, 176(%r11)
     movq -592(%r15), %r11
-    movq -11448(%rbp), %rax
+    movq -11440(%rbp), %rax
     movq %rax, 184(%r11)
     movq -592(%r15), %r11
-    movq -11456(%rbp), %rax
+    movq -11448(%rbp), %rax
     movq %rax, 192(%r11)
     movq -592(%r15), %r11
-    movq %r13, 200(%r11)
+    movq -11456(%rbp), %rax
+    movq %rax, 200(%r11)
     movq -592(%r15), %r11
     movq -11464(%rbp), %rax
     movq %rax, 208(%r11)
@@ -5541,22 +5534,22 @@ block_4064:
     movq -11512(%rbp), %rax
     movq %rax, 256(%r11)
     movq -592(%r15), %r11
-    movq %r14, 264(%r11)
-    movq -592(%r15), %r11
     movq -11520(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -592(%r15), %r11
     movq -11528(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -592(%r15), %r11
     movq -11536(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -592(%r15), %r11
     movq -11544(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -592(%r15), %r11
     movq -11552(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
+    movq -592(%r15), %r11
+    movq %r12, 304(%r11)
     movq -592(%r15), %r11
     movq -11560(%rbp), %rax
     movq %rax, 312(%r11)
@@ -5602,6 +5595,7 @@ block_4064:
     movq $1, -10936(%rbp)
     movq $1, -10944(%rbp)
     movq $1, -10952(%rbp)
+    movq $1, %r12
     movq $1, -10960(%rbp)
     movq $1, -10968(%rbp)
     movq $1, -10976(%rbp)
@@ -5609,6 +5603,7 @@ block_4064:
     movq $1, -10992(%rbp)
     movq $1, -11000(%rbp)
     movq $1, -11008(%rbp)
+    movq $1, %r14
     movq $1, -11016(%rbp)
     movq $1, -11024(%rbp)
     movq $1, -11032(%rbp)
@@ -5624,17 +5619,14 @@ block_4064:
     movq $1, -11112(%rbp)
     movq $1, -11120(%rbp)
     movq $1, -11128(%rbp)
-    movq $1, %r13
     movq $1, -11136(%rbp)
     movq $1, -11144(%rbp)
     movq $1, -11152(%rbp)
     movq $1, -11160(%rbp)
     movq $1, -11168(%rbp)
-    movq $1, %r14
     movq $1, -11176(%rbp)
     movq $1, -11184(%rbp)
     movq $1, -11192(%rbp)
-    movq $1, %r12
     movq $1, -11200(%rbp)
     movq $1, -11208(%rbp)
     movq $1, -11216(%rbp)
@@ -5644,11 +5636,13 @@ block_4064:
     movq $1, -11248(%rbp)
     movq $1, -11256(%rbp)
     movq $1, -11264(%rbp)
+    movq $1, %r13
     movq $1, -11272(%rbp)
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4062
     jmp block_4063
 
@@ -5672,117 +5666,117 @@ block_4066:
     movq -11664(%rbp), %rax
     movq %rax, 16(%r11)
     movq -600(%r15), %r11
-    movq -11672(%rbp), %rax
-    movq %rax, 24(%r11)
+    movq %r13, 24(%r11)
     movq -600(%r15), %r11
-    movq -11680(%rbp), %rax
+    movq -11672(%rbp), %rax
     movq %rax, 32(%r11)
     movq -600(%r15), %r11
-    movq -11688(%rbp), %rax
+    movq -11680(%rbp), %rax
     movq %rax, 40(%r11)
     movq -600(%r15), %r11
-    movq -11696(%rbp), %rax
+    movq -11688(%rbp), %rax
     movq %rax, 48(%r11)
     movq -600(%r15), %r11
-    movq -11704(%rbp), %rax
+    movq -11696(%rbp), %rax
     movq %rax, 56(%r11)
     movq -600(%r15), %r11
-    movq -11712(%rbp), %rax
+    movq -11704(%rbp), %rax
     movq %rax, 64(%r11)
     movq -600(%r15), %r11
-    movq -11720(%rbp), %rax
+    movq -11712(%rbp), %rax
     movq %rax, 72(%r11)
     movq -600(%r15), %r11
-    movq -11728(%rbp), %rax
+    movq -11720(%rbp), %rax
     movq %rax, 80(%r11)
     movq -600(%r15), %r11
-    movq -11736(%rbp), %rax
+    movq -11728(%rbp), %rax
     movq %rax, 88(%r11)
     movq -600(%r15), %r11
-    movq -11744(%rbp), %rax
+    movq -11736(%rbp), %rax
     movq %rax, 96(%r11)
     movq -600(%r15), %r11
-    movq -11752(%rbp), %rax
+    movq -11744(%rbp), %rax
     movq %rax, 104(%r11)
     movq -600(%r15), %r11
-    movq -11760(%rbp), %rax
+    movq -11752(%rbp), %rax
     movq %rax, 112(%r11)
     movq -600(%r15), %r11
-    movq -11768(%rbp), %rax
+    movq -11760(%rbp), %rax
     movq %rax, 120(%r11)
     movq -600(%r15), %r11
-    movq -11776(%rbp), %rax
+    movq -11768(%rbp), %rax
     movq %rax, 128(%r11)
     movq -600(%r15), %r11
-    movq -11784(%rbp), %rax
+    movq -11776(%rbp), %rax
     movq %rax, 136(%r11)
     movq -600(%r15), %r11
-    movq -11792(%rbp), %rax
+    movq -11784(%rbp), %rax
     movq %rax, 144(%r11)
     movq -600(%r15), %r11
-    movq -11800(%rbp), %rax
+    movq -11792(%rbp), %rax
     movq %rax, 152(%r11)
     movq -600(%r15), %r11
-    movq -11808(%rbp), %rax
+    movq -11800(%rbp), %rax
     movq %rax, 160(%r11)
     movq -600(%r15), %r11
-    movq -11816(%rbp), %rax
+    movq -11808(%rbp), %rax
     movq %rax, 168(%r11)
     movq -600(%r15), %r11
-    movq -11824(%rbp), %rax
+    movq -11816(%rbp), %rax
     movq %rax, 176(%r11)
     movq -600(%r15), %r11
-    movq -11832(%rbp), %rax
+    movq -11824(%rbp), %rax
     movq %rax, 184(%r11)
     movq -600(%r15), %r11
-    movq -11840(%rbp), %rax
+    movq -11832(%rbp), %rax
     movq %rax, 192(%r11)
     movq -600(%r15), %r11
-    movq -11848(%rbp), %rax
+    movq -11840(%rbp), %rax
     movq %rax, 200(%r11)
     movq -600(%r15), %r11
-    movq -11856(%rbp), %rax
+    movq -11848(%rbp), %rax
     movq %rax, 208(%r11)
     movq -600(%r15), %r11
-    movq -11864(%rbp), %rax
+    movq -11856(%rbp), %rax
     movq %rax, 216(%r11)
     movq -600(%r15), %r11
-    movq -11872(%rbp), %rax
+    movq -11864(%rbp), %rax
     movq %rax, 224(%r11)
     movq -600(%r15), %r11
-    movq -11880(%rbp), %rax
+    movq -11872(%rbp), %rax
     movq %rax, 232(%r11)
     movq -600(%r15), %r11
-    movq -11888(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %r12, 240(%r11)
     movq -600(%r15), %r11
-    movq -11896(%rbp), %rax
+    movq -11880(%rbp), %rax
     movq %rax, 248(%r11)
     movq -600(%r15), %r11
-    movq %r13, 256(%r11)
+    movq -11888(%rbp), %rax
+    movq %rax, 256(%r11)
     movq -600(%r15), %r11
-    movq -11904(%rbp), %rax
+    movq -11896(%rbp), %rax
     movq %rax, 264(%r11)
     movq -600(%r15), %r11
-    movq -11912(%rbp), %rax
+    movq -11904(%rbp), %rax
     movq %rax, 272(%r11)
     movq -600(%r15), %r11
-    movq -11920(%rbp), %rax
+    movq -11912(%rbp), %rax
     movq %rax, 280(%r11)
     movq -600(%r15), %r11
-    movq -11928(%rbp), %rax
+    movq -11920(%rbp), %rax
     movq %rax, 288(%r11)
     movq -600(%r15), %r11
-    movq -11936(%rbp), %rax
+    movq -11928(%rbp), %rax
     movq %rax, 296(%r11)
     movq -600(%r15), %r11
-    movq -11944(%rbp), %rax
+    movq -11936(%rbp), %rax
     movq %rax, 304(%r11)
     movq -600(%r15), %r11
-    movq -11952(%rbp), %rax
+    movq -11944(%rbp), %rax
     movq %rax, 312(%r11)
     movq -600(%r15), %r11
-    movq %r12, 320(%r11)
+    movq -11952(%rbp), %rax
+    movq %rax, 320(%r11)
     movq -600(%r15), %r11
     movq -11960(%rbp), %rax
     movq %rax, 328(%r11)
@@ -5799,19 +5793,19 @@ block_4066:
     movq -11992(%rbp), %rax
     movq %rax, 360(%r11)
     movq -600(%r15), %r11
-    movq -12000(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %r14, 368(%r11)
     movq -600(%r15), %r11
-    movq -12008(%rbp), %rax
+    movq -12000(%rbp), %rax
     movq %rax, 376(%r11)
     movq -600(%r15), %r11
-    movq -12016(%rbp), %rax
+    movq -12008(%rbp), %rax
     movq %rax, 384(%r11)
     movq -600(%r15), %r11
-    movq -12024(%rbp), %rax
+    movq -12016(%rbp), %rax
     movq %rax, 392(%r11)
     movq -600(%r15), %r11
-    movq %r14, 400(%r11)
+    movq -12024(%rbp), %rax
+    movq %rax, 400(%r11)
     movq -600(%r15), %rax
     movq %rax, -1136(%r15)
     movq $1, -11280(%rbp)
@@ -5828,17 +5822,17 @@ block_4066:
     movq $1, -11368(%rbp)
     movq $1, -11376(%rbp)
     movq $1, -11384(%rbp)
+    movq $1, %r14
     movq $1, -11392(%rbp)
-    movq $1, %r12
     movq $1, -11400(%rbp)
     movq $1, -11408(%rbp)
     movq $1, -11416(%rbp)
     movq $1, -11424(%rbp)
+    movq $1, %r13
     movq $1, -11432(%rbp)
     movq $1, -11440(%rbp)
     movq $1, -11448(%rbp)
     movq $1, -11456(%rbp)
-    movq $1, %r13
     movq $1, -11464(%rbp)
     movq $1, -11472(%rbp)
     movq $1, -11480(%rbp)
@@ -5846,12 +5840,12 @@ block_4066:
     movq $1, -11496(%rbp)
     movq $1, -11504(%rbp)
     movq $1, -11512(%rbp)
-    movq $1, %r14
     movq $1, -11520(%rbp)
     movq $1, -11528(%rbp)
     movq $1, -11536(%rbp)
     movq $1, -11544(%rbp)
     movq $1, -11552(%rbp)
+    movq $1, %r12
     movq $1, -11560(%rbp)
     movq $1, -11568(%rbp)
     movq $1, -11576(%rbp)
@@ -5865,10 +5859,9 @@ block_4066:
     movq $1, -11640(%rbp)
     movq $1, -11648(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4064
     jmp block_4065
 
@@ -5886,16 +5879,16 @@ block_4068:
     movq $101, 0(%r11)
     movq %r11, -608(%r15)
     movq -608(%r15), %r11
-    movq %r14, 8(%r11)
-    movq -608(%r15), %r11
     movq -12032(%rbp), %rax
-    movq %rax, 16(%r11)
+    movq %rax, 8(%r11)
     movq -608(%r15), %r11
     movq -12040(%rbp), %rax
-    movq %rax, 24(%r11)
+    movq %rax, 16(%r11)
     movq -608(%r15), %r11
     movq -12048(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
+    movq -608(%r15), %r11
+    movq %r14, 32(%r11)
     movq -608(%r15), %r11
     movq -12056(%rbp), %rax
     movq %rax, 40(%r11)
@@ -5960,34 +5953,34 @@ block_4068:
     movq -12216(%rbp), %rax
     movq %rax, 200(%r11)
     movq -608(%r15), %r11
-    movq -12224(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %r12, 208(%r11)
     movq -608(%r15), %r11
-    movq -12232(%rbp), %rax
+    movq -12224(%rbp), %rax
     movq %rax, 216(%r11)
     movq -608(%r15), %r11
-    movq -12240(%rbp), %rax
+    movq -12232(%rbp), %rax
     movq %rax, 224(%r11)
     movq -608(%r15), %r11
-    movq -12248(%rbp), %rax
+    movq -12240(%rbp), %rax
     movq %rax, 232(%r11)
     movq -608(%r15), %r11
-    movq -12256(%rbp), %rax
+    movq -12248(%rbp), %rax
     movq %rax, 240(%r11)
     movq -608(%r15), %r11
-    movq -12264(%rbp), %rax
+    movq -12256(%rbp), %rax
     movq %rax, 248(%r11)
     movq -608(%r15), %r11
-    movq -12272(%rbp), %rax
+    movq -12264(%rbp), %rax
     movq %rax, 256(%r11)
     movq -608(%r15), %r11
-    movq -12280(%rbp), %rax
+    movq -12272(%rbp), %rax
     movq %rax, 264(%r11)
     movq -608(%r15), %r11
-    movq -12288(%rbp), %rax
+    movq -12280(%rbp), %rax
     movq %rax, 272(%r11)
     movq -608(%r15), %r11
-    movq %r13, 280(%r11)
+    movq -12288(%rbp), %rax
+    movq %rax, 280(%r11)
     movq -608(%r15), %r11
     movq -12296(%rbp), %rax
     movq %rax, 288(%r11)
@@ -5995,40 +5988,40 @@ block_4068:
     movq -12304(%rbp), %rax
     movq %rax, 296(%r11)
     movq -608(%r15), %r11
-    movq %r12, 304(%r11)
-    movq -608(%r15), %r11
     movq -12312(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -608(%r15), %r11
     movq -12320(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -608(%r15), %r11
     movq -12328(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -608(%r15), %r11
     movq -12336(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -608(%r15), %r11
     movq -12344(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -608(%r15), %r11
     movq -12352(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
     movq -608(%r15), %r11
     movq -12360(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
     movq -608(%r15), %r11
     movq -12368(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 360(%r11)
     movq -608(%r15), %r11
     movq -12376(%rbp), %rax
-    movq %rax, 376(%r11)
+    movq %rax, 368(%r11)
     movq -608(%r15), %r11
     movq -12384(%rbp), %rax
-    movq %rax, 384(%r11)
+    movq %rax, 376(%r11)
     movq -608(%r15), %r11
     movq -12392(%rbp), %rax
-    movq %rax, 392(%r11)
+    movq %rax, 384(%r11)
+    movq -608(%r15), %r11
+    movq %r13, 392(%r11)
     movq -608(%r15), %r11
     movq -12400(%rbp), %rax
     movq %rax, 400(%r11)
@@ -6036,6 +6029,7 @@ block_4068:
     movq %rax, -1128(%r15)
     movq $1, -11656(%rbp)
     movq $1, -11664(%rbp)
+    movq $1, %r13
     movq $1, -11672(%rbp)
     movq $1, -11680(%rbp)
     movq $1, -11688(%rbp)
@@ -6062,10 +6056,10 @@ block_4068:
     movq $1, -11856(%rbp)
     movq $1, -11864(%rbp)
     movq $1, -11872(%rbp)
+    movq $1, %r12
     movq $1, -11880(%rbp)
     movq $1, -11888(%rbp)
     movq $1, -11896(%rbp)
-    movq $1, %r13
     movq $1, -11904(%rbp)
     movq $1, -11912(%rbp)
     movq $1, -11920(%rbp)
@@ -6073,17 +6067,16 @@ block_4068:
     movq $1, -11936(%rbp)
     movq $1, -11944(%rbp)
     movq $1, -11952(%rbp)
-    movq $1, %r12
     movq $1, -11960(%rbp)
     movq $1, -11968(%rbp)
     movq $1, -11976(%rbp)
     movq $1, -11984(%rbp)
     movq $1, -11992(%rbp)
+    movq $1, %r14
     movq $1, -12000(%rbp)
     movq $1, -12008(%rbp)
     movq $1, -12016(%rbp)
     movq $1, -12024(%rbp)
-    movq $1, %r14
     movq free_ptr(%rip), %rbx
     addq $408, %rbx
     movq fromspace_end(%rip), %rcx
@@ -6114,10 +6107,10 @@ block_4070:
     movq -12424(%rbp), %rax
     movq %rax, 24(%r11)
     movq -616(%r15), %r11
-    movq -12432(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %r14, 32(%r11)
     movq -616(%r15), %r11
-    movq %r12, 40(%r11)
+    movq -12432(%rbp), %rax
+    movq %rax, 40(%r11)
     movq -616(%r15), %r11
     movq -12440(%rbp), %rax
     movq %rax, 48(%r11)
@@ -6125,22 +6118,22 @@ block_4070:
     movq -12448(%rbp), %rax
     movq %rax, 56(%r11)
     movq -616(%r15), %r11
-    movq -12456(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %r12, 64(%r11)
     movq -616(%r15), %r11
-    movq -12464(%rbp), %rax
+    movq -12456(%rbp), %rax
     movq %rax, 72(%r11)
     movq -616(%r15), %r11
-    movq -12472(%rbp), %rax
+    movq -12464(%rbp), %rax
     movq %rax, 80(%r11)
     movq -616(%r15), %r11
-    movq -12480(%rbp), %rax
+    movq -12472(%rbp), %rax
     movq %rax, 88(%r11)
     movq -616(%r15), %r11
-    movq -12488(%rbp), %rax
+    movq -12480(%rbp), %rax
     movq %rax, 96(%r11)
     movq -616(%r15), %r11
-    movq %r14, 104(%r11)
+    movq -12488(%rbp), %rax
+    movq %rax, 104(%r11)
     movq -616(%r15), %r11
     movq -12496(%rbp), %rax
     movq %rax, 112(%r11)
@@ -6217,31 +6210,31 @@ block_4070:
     movq -12688(%rbp), %rax
     movq %rax, 304(%r11)
     movq -616(%r15), %r11
-    movq -12696(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %r13, 312(%r11)
     movq -616(%r15), %r11
-    movq -12704(%rbp), %rax
+    movq -12696(%rbp), %rax
     movq %rax, 320(%r11)
     movq -616(%r15), %r11
-    movq -12712(%rbp), %rax
+    movq -12704(%rbp), %rax
     movq %rax, 328(%r11)
     movq -616(%r15), %r11
-    movq -12720(%rbp), %rax
+    movq -12712(%rbp), %rax
     movq %rax, 336(%r11)
     movq -616(%r15), %r11
-    movq -12728(%rbp), %rax
+    movq -12720(%rbp), %rax
     movq %rax, 344(%r11)
     movq -616(%r15), %r11
-    movq -12736(%rbp), %rax
+    movq -12728(%rbp), %rax
     movq %rax, 352(%r11)
     movq -616(%r15), %r11
-    movq -12744(%rbp), %rax
+    movq -12736(%rbp), %rax
     movq %rax, 360(%r11)
     movq -616(%r15), %r11
-    movq -12752(%rbp), %rax
+    movq -12744(%rbp), %rax
     movq %rax, 368(%r11)
     movq -616(%r15), %r11
-    movq %r13, 376(%r11)
+    movq -12752(%rbp), %rax
+    movq %rax, 376(%r11)
     movq -616(%r15), %r11
     movq -12760(%rbp), %rax
     movq %rax, 384(%r11)
@@ -6253,10 +6246,10 @@ block_4070:
     movq %rax, 400(%r11)
     movq -616(%r15), %rax
     movq %rax, -1120(%r15)
-    movq $1, %r14
     movq $1, -12032(%rbp)
     movq $1, -12040(%rbp)
     movq $1, -12048(%rbp)
+    movq $1, %r14
     movq $1, -12056(%rbp)
     movq $1, -12064(%rbp)
     movq $1, -12072(%rbp)
@@ -6278,6 +6271,7 @@ block_4070:
     movq $1, -12200(%rbp)
     movq $1, -12208(%rbp)
     movq $1, -12216(%rbp)
+    movq $1, %r12
     movq $1, -12224(%rbp)
     movq $1, -12232(%rbp)
     movq $1, -12240(%rbp)
@@ -6287,10 +6281,8 @@ block_4070:
     movq $1, -12272(%rbp)
     movq $1, -12280(%rbp)
     movq $1, -12288(%rbp)
-    movq $1, %r13
     movq $1, -12296(%rbp)
     movq $1, -12304(%rbp)
-    movq $1, %r12
     movq $1, -12312(%rbp)
     movq $1, -12320(%rbp)
     movq $1, -12328(%rbp)
@@ -6302,6 +6294,7 @@ block_4070:
     movq $1, -12376(%rbp)
     movq $1, -12384(%rbp)
     movq $1, -12392(%rbp)
+    movq $1, %r13
     movq $1, -12400(%rbp)
     movq free_ptr(%rip), %rbx
     movq %rbx, %rcx
@@ -6331,143 +6324,143 @@ block_4072:
     movq -12792(%rbp), %rax
     movq %rax, 16(%r11)
     movq -624(%r15), %r11
-    movq %r13, 24(%r11)
-    movq -624(%r15), %r11
     movq -12800(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
     movq -624(%r15), %r11
     movq -12808(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -624(%r15), %r11
     movq -12816(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -624(%r15), %r11
     movq -12824(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
     movq -624(%r15), %r11
     movq -12832(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -624(%r15), %r11
     movq -12840(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
     movq -624(%r15), %r11
     movq -12848(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
     movq -624(%r15), %r11
     movq -12856(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 80(%r11)
     movq -624(%r15), %r11
     movq -12864(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -624(%r15), %r11
     movq -12872(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
     movq -624(%r15), %r11
     movq -12880(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
+    movq -624(%r15), %r11
+    movq %r14, 112(%r11)
     movq -624(%r15), %r11
     movq -12888(%rbp), %rax
     movq %rax, 120(%r11)
     movq -624(%r15), %r11
-    movq %r14, 128(%r11)
-    movq -624(%r15), %r11
     movq -12896(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -624(%r15), %r11
     movq -12904(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -624(%r15), %r11
     movq -12912(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -624(%r15), %r11
     movq -12920(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -624(%r15), %r11
     movq -12928(%rbp), %rax
-    movq %rax, 168(%r11)
-    movq -624(%r15), %r11
-    movq %r12, 176(%r11)
+    movq %rax, 160(%r11)
     movq -624(%r15), %r11
     movq -12936(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 168(%r11)
     movq -624(%r15), %r11
     movq -12944(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 176(%r11)
     movq -624(%r15), %r11
     movq -12952(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 184(%r11)
     movq -624(%r15), %r11
     movq -12960(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 192(%r11)
     movq -624(%r15), %r11
     movq -12968(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 200(%r11)
     movq -624(%r15), %r11
     movq -12976(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 208(%r11)
     movq -624(%r15), %r11
     movq -12984(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 216(%r11)
     movq -624(%r15), %r11
     movq -12992(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 224(%r11)
     movq -624(%r15), %r11
     movq -13000(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 232(%r11)
     movq -624(%r15), %r11
     movq -13008(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 240(%r11)
     movq -624(%r15), %r11
     movq -13016(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 248(%r11)
+    movq -624(%r15), %r11
+    movq %r12, 256(%r11)
     movq -624(%r15), %r11
     movq -13024(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -624(%r15), %r11
     movq -13032(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -624(%r15), %r11
     movq -13040(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -624(%r15), %r11
     movq -13048(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -624(%r15), %r11
     movq -13056(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -624(%r15), %r11
     movq -13064(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -624(%r15), %r11
     movq -13072(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -624(%r15), %r11
     movq -13080(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -624(%r15), %r11
     movq -13088(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -624(%r15), %r11
     movq -13096(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -624(%r15), %r11
     movq -13104(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
     movq -624(%r15), %r11
     movq -13112(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
     movq -624(%r15), %r11
     movq -13120(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 360(%r11)
     movq -624(%r15), %r11
     movq -13128(%rbp), %rax
-    movq %rax, 376(%r11)
+    movq %rax, 368(%r11)
     movq -624(%r15), %r11
     movq -13136(%rbp), %rax
-    movq %rax, 384(%r11)
+    movq %rax, 376(%r11)
     movq -624(%r15), %r11
     movq -13144(%rbp), %rax
-    movq %rax, 392(%r11)
+    movq %rax, 384(%r11)
+    movq -624(%r15), %r11
+    movq %r13, 392(%r11)
     movq -624(%r15), %r11
     movq -13152(%rbp), %rax
     movq %rax, 400(%r11)
@@ -6476,16 +6469,16 @@ block_4072:
     movq $1, -12408(%rbp)
     movq $1, -12416(%rbp)
     movq $1, -12424(%rbp)
+    movq $1, %r14
     movq $1, -12432(%rbp)
-    movq $1, %r12
     movq $1, -12440(%rbp)
     movq $1, -12448(%rbp)
+    movq $1, %r12
     movq $1, -12456(%rbp)
     movq $1, -12464(%rbp)
     movq $1, -12472(%rbp)
     movq $1, -12480(%rbp)
     movq $1, -12488(%rbp)
-    movq $1, %r14
     movq $1, -12496(%rbp)
     movq $1, -12504(%rbp)
     movq $1, -12512(%rbp)
@@ -6511,6 +6504,7 @@ block_4072:
     movq $1, -12672(%rbp)
     movq $1, -12680(%rbp)
     movq $1, -12688(%rbp)
+    movq $1, %r13
     movq $1, -12696(%rbp)
     movq $1, -12704(%rbp)
     movq $1, -12712(%rbp)
@@ -6519,7 +6513,6 @@ block_4072:
     movq $1, -12736(%rbp)
     movq $1, -12744(%rbp)
     movq $1, -12752(%rbp)
-    movq $1, %r13
     movq $1, -12760(%rbp)
     movq $1, -12768(%rbp)
     movq $1, -12776(%rbp)
@@ -6544,16 +6537,16 @@ block_4074:
     movq $101, 0(%r11)
     movq %r11, -632(%r15)
     movq -632(%r15), %r11
-    movq -13160(%rbp), %rax
-    movq %rax, 8(%r11)
+    movq %r13, 8(%r11)
     movq -632(%r15), %r11
-    movq -13168(%rbp), %rax
+    movq -13160(%rbp), %rax
     movq %rax, 16(%r11)
     movq -632(%r15), %r11
-    movq -13176(%rbp), %rax
+    movq -13168(%rbp), %rax
     movq %rax, 24(%r11)
     movq -632(%r15), %r11
-    movq %r14, 32(%r11)
+    movq -13176(%rbp), %rax
+    movq %rax, 32(%r11)
     movq -632(%r15), %r11
     movq -13184(%rbp), %rax
     movq %rax, 40(%r11)
@@ -6579,55 +6572,55 @@ block_4074:
     movq -13240(%rbp), %rax
     movq %rax, 96(%r11)
     movq -632(%r15), %r11
-    movq %r12, 104(%r11)
-    movq -632(%r15), %r11
     movq -13248(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -632(%r15), %r11
     movq -13256(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
     movq -632(%r15), %r11
     movq -13264(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -632(%r15), %r11
     movq -13272(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -632(%r15), %r11
     movq -13280(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -632(%r15), %r11
     movq -13288(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -632(%r15), %r11
     movq -13296(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -632(%r15), %r11
     movq -13304(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -632(%r15), %r11
     movq -13312(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -632(%r15), %r11
     movq -13320(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -632(%r15), %r11
     movq -13328(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -632(%r15), %r11
     movq -13336(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
     movq -632(%r15), %r11
     movq -13344(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
     movq -632(%r15), %r11
     movq -13352(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 208(%r11)
     movq -632(%r15), %r11
     movq -13360(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -632(%r15), %r11
     movq -13368(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
+    movq -632(%r15), %r11
+    movq %r14, 232(%r11)
     movq -632(%r15), %r11
     movq -13376(%rbp), %rax
     movq %rax, 240(%r11)
@@ -6665,19 +6658,19 @@ block_4074:
     movq -13464(%rbp), %rax
     movq %rax, 328(%r11)
     movq -632(%r15), %r11
-    movq -13472(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %r12, 336(%r11)
     movq -632(%r15), %r11
-    movq -13480(%rbp), %rax
+    movq -13472(%rbp), %rax
     movq %rax, 344(%r11)
     movq -632(%r15), %r11
-    movq -13488(%rbp), %rax
+    movq -13480(%rbp), %rax
     movq %rax, 352(%r11)
     movq -632(%r15), %r11
-    movq -13496(%rbp), %rax
+    movq -13488(%rbp), %rax
     movq %rax, 360(%r11)
     movq -632(%r15), %r11
-    movq %r13, 368(%r11)
+    movq -13496(%rbp), %rax
+    movq %rax, 368(%r11)
     movq -632(%r15), %r11
     movq -13504(%rbp), %rax
     movq %rax, 376(%r11)
@@ -6694,7 +6687,6 @@ block_4074:
     movq %rax, -1104(%r15)
     movq $1, -12784(%rbp)
     movq $1, -12792(%rbp)
-    movq $1, %r13
     movq $1, -12800(%rbp)
     movq $1, -12808(%rbp)
     movq $1, -12816(%rbp)
@@ -6706,14 +6698,13 @@ block_4074:
     movq $1, -12864(%rbp)
     movq $1, -12872(%rbp)
     movq $1, -12880(%rbp)
-    movq $1, -12888(%rbp)
     movq $1, %r14
+    movq $1, -12888(%rbp)
     movq $1, -12896(%rbp)
     movq $1, -12904(%rbp)
     movq $1, -12912(%rbp)
     movq $1, -12920(%rbp)
     movq $1, -12928(%rbp)
-    movq $1, %r12
     movq $1, -12936(%rbp)
     movq $1, -12944(%rbp)
     movq $1, -12952(%rbp)
@@ -6725,6 +6716,7 @@ block_4074:
     movq $1, -13000(%rbp)
     movq $1, -13008(%rbp)
     movq $1, -13016(%rbp)
+    movq $1, %r12
     movq $1, -13024(%rbp)
     movq $1, -13032(%rbp)
     movq $1, -13040(%rbp)
@@ -6741,12 +6733,12 @@ block_4074:
     movq $1, -13128(%rbp)
     movq $1, -13136(%rbp)
     movq $1, -13144(%rbp)
+    movq $1, %r13
     movq $1, -13152(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4072
     jmp block_4073
 
@@ -6773,37 +6765,37 @@ block_4076:
     movq -13552(%rbp), %rax
     movq %rax, 24(%r11)
     movq -640(%r15), %r11
-    movq -13560(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %r13, 32(%r11)
     movq -640(%r15), %r11
-    movq -13568(%rbp), %rax
+    movq -13560(%rbp), %rax
     movq %rax, 40(%r11)
     movq -640(%r15), %r11
-    movq -13576(%rbp), %rax
+    movq -13568(%rbp), %rax
     movq %rax, 48(%r11)
     movq -640(%r15), %r11
-    movq -13584(%rbp), %rax
+    movq -13576(%rbp), %rax
     movq %rax, 56(%r11)
     movq -640(%r15), %r11
-    movq -13592(%rbp), %rax
+    movq -13584(%rbp), %rax
     movq %rax, 64(%r11)
     movq -640(%r15), %r11
-    movq -13600(%rbp), %rax
+    movq -13592(%rbp), %rax
     movq %rax, 72(%r11)
     movq -640(%r15), %r11
-    movq -13608(%rbp), %rax
+    movq -13600(%rbp), %rax
     movq %rax, 80(%r11)
     movq -640(%r15), %r11
-    movq -13616(%rbp), %rax
+    movq -13608(%rbp), %rax
     movq %rax, 88(%r11)
     movq -640(%r15), %r11
-    movq -13624(%rbp), %rax
+    movq -13616(%rbp), %rax
     movq %rax, 96(%r11)
     movq -640(%r15), %r11
-    movq -13632(%rbp), %rax
+    movq -13624(%rbp), %rax
     movq %rax, 104(%r11)
     movq -640(%r15), %r11
-    movq %r13, 112(%r11)
+    movq -13632(%rbp), %rax
+    movq %rax, 112(%r11)
     movq -640(%r15), %r11
     movq -13640(%rbp), %rax
     movq %rax, 120(%r11)
@@ -6859,51 +6851,51 @@ block_4076:
     movq -13776(%rbp), %rax
     movq %rax, 256(%r11)
     movq -640(%r15), %r11
-    movq %r14, 264(%r11)
-    movq -640(%r15), %r11
     movq -13784(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -640(%r15), %r11
     movq -13792(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -640(%r15), %r11
     movq -13800(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -640(%r15), %r11
     movq -13808(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -640(%r15), %r11
     movq -13816(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -640(%r15), %r11
     movq -13824(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -640(%r15), %r11
     movq -13832(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -640(%r15), %r11
     movq -13840(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -640(%r15), %r11
     movq -13848(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -640(%r15), %r11
     movq -13856(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -640(%r15), %r11
-    movq %r12, 352(%r11)
+    movq %r12, 344(%r11)
     movq -640(%r15), %r11
     movq -13864(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
     movq -640(%r15), %r11
     movq -13872(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 360(%r11)
     movq -640(%r15), %r11
     movq -13880(%rbp), %rax
-    movq %rax, 376(%r11)
+    movq %rax, 368(%r11)
     movq -640(%r15), %r11
     movq -13888(%rbp), %rax
-    movq %rax, 384(%r11)
+    movq %rax, 376(%r11)
+    movq -640(%r15), %r11
+    movq %r14, 384(%r11)
     movq -640(%r15), %r11
     movq -13896(%rbp), %rax
     movq %rax, 392(%r11)
@@ -6912,10 +6904,10 @@ block_4076:
     movq %rax, 400(%r11)
     movq -640(%r15), %rax
     movq %rax, -1096(%r15)
+    movq $1, %r13
     movq $1, -13160(%rbp)
     movq $1, -13168(%rbp)
     movq $1, -13176(%rbp)
-    movq $1, %r14
     movq $1, -13184(%rbp)
     movq $1, -13192(%rbp)
     movq $1, -13200(%rbp)
@@ -6924,7 +6916,6 @@ block_4076:
     movq $1, -13224(%rbp)
     movq $1, -13232(%rbp)
     movq $1, -13240(%rbp)
-    movq $1, %r12
     movq $1, -13248(%rbp)
     movq $1, -13256(%rbp)
     movq $1, -13264(%rbp)
@@ -6941,6 +6932,7 @@ block_4076:
     movq $1, -13352(%rbp)
     movq $1, -13360(%rbp)
     movq $1, -13368(%rbp)
+    movq $1, %r14
     movq $1, -13376(%rbp)
     movq $1, -13384(%rbp)
     movq $1, -13392(%rbp)
@@ -6953,11 +6945,11 @@ block_4076:
     movq $1, -13448(%rbp)
     movq $1, -13456(%rbp)
     movq $1, -13464(%rbp)
+    movq $1, %r12
     movq $1, -13472(%rbp)
     movq $1, -13480(%rbp)
     movq $1, -13488(%rbp)
     movq $1, -13496(%rbp)
-    movq $1, %r13
     movq $1, -13504(%rbp)
     movq $1, -13512(%rbp)
     movq $1, -13520(%rbp)
@@ -6999,134 +6991,134 @@ block_4078:
     movq -13944(%rbp), %rax
     movq %rax, 40(%r11)
     movq -648(%r15), %r11
-    movq -13952(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %r13, 48(%r11)
     movq -648(%r15), %r11
-    movq -13960(%rbp), %rax
+    movq -13952(%rbp), %rax
     movq %rax, 56(%r11)
     movq -648(%r15), %r11
-    movq -13968(%rbp), %rax
+    movq -13960(%rbp), %rax
     movq %rax, 64(%r11)
     movq -648(%r15), %r11
-    movq -13976(%rbp), %rax
+    movq -13968(%rbp), %rax
     movq %rax, 72(%r11)
     movq -648(%r15), %r11
-    movq -13984(%rbp), %rax
+    movq -13976(%rbp), %rax
     movq %rax, 80(%r11)
     movq -648(%r15), %r11
-    movq -13992(%rbp), %rax
+    movq -13984(%rbp), %rax
     movq %rax, 88(%r11)
     movq -648(%r15), %r11
-    movq -14000(%rbp), %rax
+    movq -13992(%rbp), %rax
     movq %rax, 96(%r11)
     movq -648(%r15), %r11
-    movq -14008(%rbp), %rax
+    movq -14000(%rbp), %rax
     movq %rax, 104(%r11)
     movq -648(%r15), %r11
-    movq -14016(%rbp), %rax
+    movq -14008(%rbp), %rax
     movq %rax, 112(%r11)
     movq -648(%r15), %r11
-    movq -14024(%rbp), %rax
+    movq -14016(%rbp), %rax
     movq %rax, 120(%r11)
     movq -648(%r15), %r11
-    movq -14032(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %r14, 128(%r11)
     movq -648(%r15), %r11
-    movq -14040(%rbp), %rax
+    movq -14024(%rbp), %rax
     movq %rax, 136(%r11)
     movq -648(%r15), %r11
-    movq -14048(%rbp), %rax
+    movq -14032(%rbp), %rax
     movq %rax, 144(%r11)
     movq -648(%r15), %r11
-    movq -14056(%rbp), %rax
+    movq -14040(%rbp), %rax
     movq %rax, 152(%r11)
     movq -648(%r15), %r11
-    movq -14064(%rbp), %rax
+    movq -14048(%rbp), %rax
     movq %rax, 160(%r11)
     movq -648(%r15), %r11
-    movq -14072(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %r12, 168(%r11)
     movq -648(%r15), %r11
-    movq %r13, 176(%r11)
+    movq -14056(%rbp), %rax
+    movq %rax, 176(%r11)
     movq -648(%r15), %r11
-    movq -14080(%rbp), %rax
+    movq -14064(%rbp), %rax
     movq %rax, 184(%r11)
     movq -648(%r15), %r11
-    movq -14088(%rbp), %rax
+    movq -14072(%rbp), %rax
     movq %rax, 192(%r11)
     movq -648(%r15), %r11
-    movq -14096(%rbp), %rax
+    movq -14080(%rbp), %rax
     movq %rax, 200(%r11)
     movq -648(%r15), %r11
-    movq -14104(%rbp), %rax
+    movq -14088(%rbp), %rax
     movq %rax, 208(%r11)
     movq -648(%r15), %r11
-    movq -14112(%rbp), %rax
+    movq -14096(%rbp), %rax
     movq %rax, 216(%r11)
     movq -648(%r15), %r11
-    movq -14120(%rbp), %rax
+    movq -14104(%rbp), %rax
     movq %rax, 224(%r11)
     movq -648(%r15), %r11
-    movq -14128(%rbp), %rax
+    movq -14112(%rbp), %rax
     movq %rax, 232(%r11)
     movq -648(%r15), %r11
-    movq -14136(%rbp), %rax
+    movq -14120(%rbp), %rax
     movq %rax, 240(%r11)
     movq -648(%r15), %r11
-    movq -14144(%rbp), %rax
+    movq -14128(%rbp), %rax
     movq %rax, 248(%r11)
     movq -648(%r15), %r11
-    movq -14152(%rbp), %rax
+    movq -14136(%rbp), %rax
     movq %rax, 256(%r11)
     movq -648(%r15), %r11
-    movq %r14, 264(%r11)
+    movq -14144(%rbp), %rax
+    movq %rax, 264(%r11)
     movq -648(%r15), %r11
-    movq -14160(%rbp), %rax
+    movq -14152(%rbp), %rax
     movq %rax, 272(%r11)
     movq -648(%r15), %r11
-    movq -14168(%rbp), %rax
+    movq -14160(%rbp), %rax
     movq %rax, 280(%r11)
     movq -648(%r15), %r11
-    movq -14176(%rbp), %rax
+    movq -14168(%rbp), %rax
     movq %rax, 288(%r11)
     movq -648(%r15), %r11
-    movq -14184(%rbp), %rax
+    movq -14176(%rbp), %rax
     movq %rax, 296(%r11)
     movq -648(%r15), %r11
-    movq -14192(%rbp), %rax
+    movq -14184(%rbp), %rax
     movq %rax, 304(%r11)
     movq -648(%r15), %r11
-    movq -14200(%rbp), %rax
+    movq -14192(%rbp), %rax
     movq %rax, 312(%r11)
     movq -648(%r15), %r11
-    movq -14208(%rbp), %rax
+    movq -14200(%rbp), %rax
     movq %rax, 320(%r11)
     movq -648(%r15), %r11
-    movq -14216(%rbp), %rax
+    movq -14208(%rbp), %rax
     movq %rax, 328(%r11)
     movq -648(%r15), %r11
-    movq -14224(%rbp), %rax
+    movq -14216(%rbp), %rax
     movq %rax, 336(%r11)
     movq -648(%r15), %r11
-    movq -14232(%rbp), %rax
+    movq -14224(%rbp), %rax
     movq %rax, 344(%r11)
     movq -648(%r15), %r11
-    movq -14240(%rbp), %rax
+    movq -14232(%rbp), %rax
     movq %rax, 352(%r11)
     movq -648(%r15), %r11
-    movq -14248(%rbp), %rax
+    movq -14240(%rbp), %rax
     movq %rax, 360(%r11)
     movq -648(%r15), %r11
-    movq -14256(%rbp), %rax
+    movq -14248(%rbp), %rax
     movq %rax, 368(%r11)
     movq -648(%r15), %r11
-    movq -14264(%rbp), %rax
+    movq -14256(%rbp), %rax
     movq %rax, 376(%r11)
     movq -648(%r15), %r11
-    movq -14272(%rbp), %rax
+    movq -14264(%rbp), %rax
     movq %rax, 384(%r11)
     movq -648(%r15), %r11
-    movq %r12, 392(%r11)
+    movq -14272(%rbp), %rax
+    movq %rax, 392(%r11)
     movq -648(%r15), %r11
     movq -14280(%rbp), %rax
     movq %rax, 400(%r11)
@@ -7135,6 +7127,7 @@ block_4078:
     movq $1, -13536(%rbp)
     movq $1, -13544(%rbp)
     movq $1, -13552(%rbp)
+    movq $1, %r13
     movq $1, -13560(%rbp)
     movq $1, -13568(%rbp)
     movq $1, -13576(%rbp)
@@ -7145,7 +7138,6 @@ block_4078:
     movq $1, -13616(%rbp)
     movq $1, -13624(%rbp)
     movq $1, -13632(%rbp)
-    movq $1, %r13
     movq $1, -13640(%rbp)
     movq $1, -13648(%rbp)
     movq $1, -13656(%rbp)
@@ -7164,7 +7156,6 @@ block_4078:
     movq $1, -13760(%rbp)
     movq $1, -13768(%rbp)
     movq $1, -13776(%rbp)
-    movq $1, %r14
     movq $1, -13784(%rbp)
     movq $1, -13792(%rbp)
     movq $1, -13800(%rbp)
@@ -7180,6 +7171,7 @@ block_4078:
     movq $1, -13872(%rbp)
     movq $1, -13880(%rbp)
     movq $1, -13888(%rbp)
+    movq $1, %r14
     movq $1, -13896(%rbp)
     movq $1, -13904(%rbp)
     movq free_ptr(%rip), %rbx
@@ -7233,107 +7225,107 @@ block_4080:
     movq -14360(%rbp), %rax
     movq %rax, 80(%r11)
     movq -656(%r15), %r11
-    movq %r14, 88(%r11)
-    movq -656(%r15), %r11
     movq -14368(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -656(%r15), %r11
     movq -14376(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
     movq -656(%r15), %r11
     movq -14384(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -656(%r15), %r11
     movq -14392(%rbp), %rax
-    movq %rax, 120(%r11)
-    movq -656(%r15), %r11
-    movq %r12, 128(%r11)
+    movq %rax, 112(%r11)
     movq -656(%r15), %r11
     movq -14400(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 120(%r11)
     movq -656(%r15), %r11
     movq -14408(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 128(%r11)
     movq -656(%r15), %r11
     movq -14416(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 136(%r11)
     movq -656(%r15), %r11
     movq -14424(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 144(%r11)
+    movq -656(%r15), %r11
+    movq %r14, 152(%r11)
     movq -656(%r15), %r11
     movq -14432(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -656(%r15), %r11
     movq -14440(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -656(%r15), %r11
     movq -14448(%rbp), %rax
-    movq %rax, 184(%r11)
-    movq -656(%r15), %r11
-    movq %r13, 192(%r11)
+    movq %rax, 176(%r11)
     movq -656(%r15), %r11
     movq -14456(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 184(%r11)
     movq -656(%r15), %r11
     movq -14464(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 192(%r11)
     movq -656(%r15), %r11
     movq -14472(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 200(%r11)
     movq -656(%r15), %r11
     movq -14480(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 208(%r11)
     movq -656(%r15), %r11
     movq -14488(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 216(%r11)
     movq -656(%r15), %r11
     movq -14496(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 224(%r11)
     movq -656(%r15), %r11
     movq -14504(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 232(%r11)
     movq -656(%r15), %r11
     movq -14512(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 240(%r11)
     movq -656(%r15), %r11
     movq -14520(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 248(%r11)
     movq -656(%r15), %r11
     movq -14528(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 256(%r11)
     movq -656(%r15), %r11
     movq -14536(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 264(%r11)
     movq -656(%r15), %r11
     movq -14544(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 272(%r11)
     movq -656(%r15), %r11
     movq -14552(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 280(%r11)
     movq -656(%r15), %r11
     movq -14560(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 288(%r11)
     movq -656(%r15), %r11
     movq -14568(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 296(%r11)
     movq -656(%r15), %r11
     movq -14576(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 304(%r11)
+    movq -656(%r15), %r11
+    movq %r13, 312(%r11)
     movq -656(%r15), %r11
     movq -14584(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -656(%r15), %r11
     movq -14592(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -656(%r15), %r11
     movq -14600(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -656(%r15), %r11
     movq -14608(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
     movq -656(%r15), %r11
     movq -14616(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
+    movq -656(%r15), %r11
+    movq %r12, 360(%r11)
     movq -656(%r15), %r11
     movq -14624(%rbp), %rax
     movq %rax, 368(%r11)
@@ -7356,6 +7348,7 @@ block_4080:
     movq $1, -13928(%rbp)
     movq $1, -13936(%rbp)
     movq $1, -13944(%rbp)
+    movq $1, %r13
     movq $1, -13952(%rbp)
     movq $1, -13960(%rbp)
     movq $1, -13968(%rbp)
@@ -7365,14 +7358,15 @@ block_4080:
     movq $1, -14000(%rbp)
     movq $1, -14008(%rbp)
     movq $1, -14016(%rbp)
+    movq $1, %r14
     movq $1, -14024(%rbp)
     movq $1, -14032(%rbp)
     movq $1, -14040(%rbp)
     movq $1, -14048(%rbp)
+    movq $1, %r12
     movq $1, -14056(%rbp)
     movq $1, -14064(%rbp)
     movq $1, -14072(%rbp)
-    movq $1, %r13
     movq $1, -14080(%rbp)
     movq $1, -14088(%rbp)
     movq $1, -14096(%rbp)
@@ -7383,7 +7377,6 @@ block_4080:
     movq $1, -14136(%rbp)
     movq $1, -14144(%rbp)
     movq $1, -14152(%rbp)
-    movq $1, %r14
     movq $1, -14160(%rbp)
     movq $1, -14168(%rbp)
     movq $1, -14176(%rbp)
@@ -7399,7 +7392,6 @@ block_4080:
     movq $1, -14256(%rbp)
     movq $1, -14264(%rbp)
     movq $1, -14272(%rbp)
-    movq $1, %r12
     movq $1, -14280(%rbp)
     movq free_ptr(%rip), %rbx
     movq %rbx, %rcx
@@ -7447,119 +7439,119 @@ block_4082:
     movq -14720(%rbp), %rax
     movq %rax, 64(%r11)
     movq -664(%r15), %r11
+    movq %r14, 72(%r11)
+    movq -664(%r15), %r11
+    movq %r12, 80(%r11)
+    movq -664(%r15), %r11
     movq -14728(%rbp), %rax
-    movq %rax, 72(%r11)
-    movq -664(%r15), %r11
-    movq -14736(%rbp), %rax
-    movq %rax, 80(%r11)
-    movq -664(%r15), %r11
-    movq -14744(%rbp), %rax
     movq %rax, 88(%r11)
     movq -664(%r15), %r11
-    movq %r14, 96(%r11)
+    movq -14736(%rbp), %rax
+    movq %rax, 96(%r11)
     movq -664(%r15), %r11
-    movq -14752(%rbp), %rax
+    movq -14744(%rbp), %rax
     movq %rax, 104(%r11)
     movq -664(%r15), %r11
-    movq -14760(%rbp), %rax
+    movq -14752(%rbp), %rax
     movq %rax, 112(%r11)
     movq -664(%r15), %r11
-    movq -14768(%rbp), %rax
+    movq -14760(%rbp), %rax
     movq %rax, 120(%r11)
     movq -664(%r15), %r11
-    movq -14776(%rbp), %rax
+    movq -14768(%rbp), %rax
     movq %rax, 128(%r11)
     movq -664(%r15), %r11
-    movq -14784(%rbp), %rax
+    movq -14776(%rbp), %rax
     movq %rax, 136(%r11)
     movq -664(%r15), %r11
-    movq -14792(%rbp), %rax
+    movq -14784(%rbp), %rax
     movq %rax, 144(%r11)
     movq -664(%r15), %r11
-    movq -14800(%rbp), %rax
+    movq -14792(%rbp), %rax
     movq %rax, 152(%r11)
     movq -664(%r15), %r11
-    movq -14808(%rbp), %rax
+    movq -14800(%rbp), %rax
     movq %rax, 160(%r11)
     movq -664(%r15), %r11
-    movq -14816(%rbp), %rax
+    movq -14808(%rbp), %rax
     movq %rax, 168(%r11)
     movq -664(%r15), %r11
-    movq -14824(%rbp), %rax
+    movq -14816(%rbp), %rax
     movq %rax, 176(%r11)
     movq -664(%r15), %r11
-    movq -14832(%rbp), %rax
+    movq -14824(%rbp), %rax
     movq %rax, 184(%r11)
     movq -664(%r15), %r11
-    movq -14840(%rbp), %rax
+    movq -14832(%rbp), %rax
     movq %rax, 192(%r11)
     movq -664(%r15), %r11
-    movq -14848(%rbp), %rax
+    movq -14840(%rbp), %rax
     movq %rax, 200(%r11)
     movq -664(%r15), %r11
-    movq -14856(%rbp), %rax
+    movq -14848(%rbp), %rax
     movq %rax, 208(%r11)
     movq -664(%r15), %r11
-    movq -14864(%rbp), %rax
+    movq -14856(%rbp), %rax
     movq %rax, 216(%r11)
     movq -664(%r15), %r11
-    movq -14872(%rbp), %rax
+    movq -14864(%rbp), %rax
     movq %rax, 224(%r11)
     movq -664(%r15), %r11
-    movq -14880(%rbp), %rax
+    movq -14872(%rbp), %rax
     movq %rax, 232(%r11)
     movq -664(%r15), %r11
-    movq -14888(%rbp), %rax
+    movq -14880(%rbp), %rax
     movq %rax, 240(%r11)
     movq -664(%r15), %r11
-    movq -14896(%rbp), %rax
+    movq -14888(%rbp), %rax
     movq %rax, 248(%r11)
     movq -664(%r15), %r11
-    movq -14904(%rbp), %rax
+    movq -14896(%rbp), %rax
     movq %rax, 256(%r11)
     movq -664(%r15), %r11
-    movq -14912(%rbp), %rax
+    movq -14904(%rbp), %rax
     movq %rax, 264(%r11)
     movq -664(%r15), %r11
-    movq -14920(%rbp), %rax
+    movq -14912(%rbp), %rax
     movq %rax, 272(%r11)
     movq -664(%r15), %r11
-    movq -14928(%rbp), %rax
+    movq -14920(%rbp), %rax
     movq %rax, 280(%r11)
     movq -664(%r15), %r11
-    movq -14936(%rbp), %rax
+    movq -14928(%rbp), %rax
     movq %rax, 288(%r11)
     movq -664(%r15), %r11
-    movq -14944(%rbp), %rax
+    movq -14936(%rbp), %rax
     movq %rax, 296(%r11)
     movq -664(%r15), %r11
-    movq -14952(%rbp), %rax
+    movq -14944(%rbp), %rax
     movq %rax, 304(%r11)
     movq -664(%r15), %r11
-    movq -14960(%rbp), %rax
+    movq -14952(%rbp), %rax
     movq %rax, 312(%r11)
     movq -664(%r15), %r11
-    movq -14968(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %r13, 320(%r11)
     movq -664(%r15), %r11
-    movq -14976(%rbp), %rax
+    movq -14960(%rbp), %rax
     movq %rax, 328(%r11)
     movq -664(%r15), %r11
-    movq -14984(%rbp), %rax
+    movq -14968(%rbp), %rax
     movq %rax, 336(%r11)
     movq -664(%r15), %r11
-    movq -14992(%rbp), %rax
+    movq -14976(%rbp), %rax
     movq %rax, 344(%r11)
     movq -664(%r15), %r11
-    movq -15000(%rbp), %rax
+    movq -14984(%rbp), %rax
     movq %rax, 352(%r11)
     movq -664(%r15), %r11
-    movq %r12, 360(%r11)
+    movq -14992(%rbp), %rax
+    movq %rax, 360(%r11)
     movq -664(%r15), %r11
-    movq -15008(%rbp), %rax
+    movq -15000(%rbp), %rax
     movq %rax, 368(%r11)
     movq -664(%r15), %r11
-    movq %r13, 376(%r11)
+    movq -15008(%rbp), %rax
+    movq %rax, 376(%r11)
     movq -664(%r15), %r11
     movq -15016(%rbp), %rax
     movq %rax, 384(%r11)
@@ -7581,20 +7573,18 @@ block_4082:
     movq $1, -14344(%rbp)
     movq $1, -14352(%rbp)
     movq $1, -14360(%rbp)
-    movq $1, %r14
     movq $1, -14368(%rbp)
     movq $1, -14376(%rbp)
     movq $1, -14384(%rbp)
     movq $1, -14392(%rbp)
-    movq $1, %r12
     movq $1, -14400(%rbp)
     movq $1, -14408(%rbp)
     movq $1, -14416(%rbp)
     movq $1, -14424(%rbp)
+    movq $1, %r14
     movq $1, -14432(%rbp)
     movq $1, -14440(%rbp)
     movq $1, -14448(%rbp)
-    movq $1, %r13
     movq $1, -14456(%rbp)
     movq $1, -14464(%rbp)
     movq $1, -14472(%rbp)
@@ -7611,11 +7601,13 @@ block_4082:
     movq $1, -14560(%rbp)
     movq $1, -14568(%rbp)
     movq $1, -14576(%rbp)
+    movq $1, %r13
     movq $1, -14584(%rbp)
     movq $1, -14592(%rbp)
     movq $1, -14600(%rbp)
     movq $1, -14608(%rbp)
     movq $1, -14616(%rbp)
+    movq $1, %r12
     movq $1, -14624(%rbp)
     movq $1, -14632(%rbp)
     movq $1, -14640(%rbp)
@@ -7642,93 +7634,93 @@ block_4084:
     movq $101, 0(%r11)
     movq %r11, -672(%r15)
     movq -672(%r15), %r11
-    movq %r14, 8(%r11)
-    movq -672(%r15), %r11
     movq -15040(%rbp), %rax
-    movq %rax, 16(%r11)
+    movq %rax, 8(%r11)
     movq -672(%r15), %r11
     movq -15048(%rbp), %rax
-    movq %rax, 24(%r11)
+    movq %rax, 16(%r11)
     movq -672(%r15), %r11
     movq -15056(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
     movq -672(%r15), %r11
     movq -15064(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -672(%r15), %r11
     movq -15072(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -672(%r15), %r11
     movq -15080(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
     movq -672(%r15), %r11
     movq -15088(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -672(%r15), %r11
     movq -15096(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
     movq -672(%r15), %r11
     movq -15104(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
     movq -672(%r15), %r11
     movq -15112(%rbp), %rax
-    movq %rax, 88(%r11)
-    movq -672(%r15), %r11
-    movq %r12, 96(%r11)
+    movq %rax, 80(%r11)
     movq -672(%r15), %r11
     movq -15120(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 88(%r11)
     movq -672(%r15), %r11
     movq -15128(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 96(%r11)
     movq -672(%r15), %r11
     movq -15136(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 104(%r11)
     movq -672(%r15), %r11
     movq -15144(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 112(%r11)
     movq -672(%r15), %r11
     movq -15152(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 120(%r11)
     movq -672(%r15), %r11
     movq -15160(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 128(%r11)
+    movq -672(%r15), %r11
+    movq %r14, 136(%r11)
     movq -672(%r15), %r11
     movq -15168(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -672(%r15), %r11
     movq -15176(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -672(%r15), %r11
     movq -15184(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -672(%r15), %r11
     movq -15192(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -672(%r15), %r11
     movq -15200(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -672(%r15), %r11
     movq -15208(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -672(%r15), %r11
     movq -15216(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
     movq -672(%r15), %r11
     movq -15224(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
     movq -672(%r15), %r11
     movq -15232(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 208(%r11)
     movq -672(%r15), %r11
     movq -15240(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -672(%r15), %r11
     movq -15248(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
     movq -672(%r15), %r11
     movq -15256(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 232(%r11)
+    movq -672(%r15), %r11
+    movq %r12, 240(%r11)
     movq -672(%r15), %r11
     movq -15264(%rbp), %rax
     movq %rax, 248(%r11)
@@ -7745,28 +7737,28 @@ block_4084:
     movq -15296(%rbp), %rax
     movq %rax, 280(%r11)
     movq -672(%r15), %r11
-    movq %r13, 288(%r11)
-    movq -672(%r15), %r11
     movq -15304(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -672(%r15), %r11
     movq -15312(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -672(%r15), %r11
     movq -15320(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -672(%r15), %r11
     movq -15328(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -672(%r15), %r11
     movq -15336(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -672(%r15), %r11
     movq -15344(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -672(%r15), %r11
     movq -15352(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
+    movq -672(%r15), %r11
+    movq %r13, 344(%r11)
     movq -672(%r15), %r11
     movq -15360(%rbp), %rax
     movq %rax, 352(%r11)
@@ -7798,10 +7790,11 @@ block_4084:
     movq $1, -14704(%rbp)
     movq $1, -14712(%rbp)
     movq $1, -14720(%rbp)
+    movq $1, %r14
+    movq $1, %r12
     movq $1, -14728(%rbp)
     movq $1, -14736(%rbp)
     movq $1, -14744(%rbp)
-    movq $1, %r14
     movq $1, -14752(%rbp)
     movq $1, -14760(%rbp)
     movq $1, -14768(%rbp)
@@ -7828,15 +7821,14 @@ block_4084:
     movq $1, -14936(%rbp)
     movq $1, -14944(%rbp)
     movq $1, -14952(%rbp)
+    movq $1, %r13
     movq $1, -14960(%rbp)
     movq $1, -14968(%rbp)
     movq $1, -14976(%rbp)
     movq $1, -14984(%rbp)
     movq $1, -14992(%rbp)
     movq $1, -15000(%rbp)
-    movq $1, %r12
     movq $1, -15008(%rbp)
-    movq $1, %r13
     movq $1, -15016(%rbp)
     movq $1, -15024(%rbp)
     movq $1, -15032(%rbp)
@@ -7909,34 +7901,34 @@ block_4086:
     movq -15536(%rbp), %rax
     movq %rax, 128(%r11)
     movq -680(%r15), %r11
-    movq %r12, 136(%r11)
-    movq -680(%r15), %r11
     movq -15544(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -680(%r15), %r11
     movq -15552(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -680(%r15), %r11
     movq -15560(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -680(%r15), %r11
     movq -15568(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -680(%r15), %r11
     movq -15576(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -680(%r15), %r11
     movq -15584(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -680(%r15), %r11
     movq -15592(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -680(%r15), %r11
     movq -15600(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
     movq -680(%r15), %r11
     movq -15608(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
+    movq -680(%r15), %r11
+    movq %r13, 208(%r11)
     movq -680(%r15), %r11
     movq -15616(%rbp), %rax
     movq %rax, 216(%r11)
@@ -7956,36 +7948,36 @@ block_4086:
     movq -15656(%rbp), %rax
     movq %rax, 256(%r11)
     movq -680(%r15), %r11
-    movq -15664(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %r14, 264(%r11)
     movq -680(%r15), %r11
-    movq -15672(%rbp), %rax
+    movq -15664(%rbp), %rax
     movq %rax, 272(%r11)
     movq -680(%r15), %r11
-    movq %r14, 280(%r11)
+    movq -15672(%rbp), %rax
+    movq %rax, 280(%r11)
     movq -680(%r15), %r11
     movq -15680(%rbp), %rax
     movq %rax, 288(%r11)
     movq -680(%r15), %r11
-    movq %r13, 296(%r11)
-    movq -680(%r15), %r11
     movq -15688(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -680(%r15), %r11
     movq -15696(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -680(%r15), %r11
     movq -15704(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -680(%r15), %r11
     movq -15712(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -680(%r15), %r11
     movq -15720(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -680(%r15), %r11
     movq -15728(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
+    movq -680(%r15), %r11
+    movq %r12, 344(%r11)
     movq -680(%r15), %r11
     movq -15736(%rbp), %rax
     movq %rax, 352(%r11)
@@ -8009,7 +8001,6 @@ block_4086:
     movq %rax, 400(%r11)
     movq -680(%r15), %rax
     movq %rax, -1056(%r15)
-    movq $1, %r14
     movq $1, -15040(%rbp)
     movq $1, -15048(%rbp)
     movq $1, -15056(%rbp)
@@ -8020,13 +8011,13 @@ block_4086:
     movq $1, -15096(%rbp)
     movq $1, -15104(%rbp)
     movq $1, -15112(%rbp)
-    movq $1, %r12
     movq $1, -15120(%rbp)
     movq $1, -15128(%rbp)
     movq $1, -15136(%rbp)
     movq $1, -15144(%rbp)
     movq $1, -15152(%rbp)
     movq $1, -15160(%rbp)
+    movq $1, %r14
     movq $1, -15168(%rbp)
     movq $1, -15176(%rbp)
     movq $1, -15184(%rbp)
@@ -8039,12 +8030,12 @@ block_4086:
     movq $1, -15240(%rbp)
     movq $1, -15248(%rbp)
     movq $1, -15256(%rbp)
+    movq $1, %r12
     movq $1, -15264(%rbp)
     movq $1, -15272(%rbp)
     movq $1, -15280(%rbp)
     movq $1, -15288(%rbp)
     movq $1, -15296(%rbp)
-    movq $1, %r13
     movq $1, -15304(%rbp)
     movq $1, -15312(%rbp)
     movq $1, -15320(%rbp)
@@ -8052,6 +8043,7 @@ block_4086:
     movq $1, -15336(%rbp)
     movq $1, -15344(%rbp)
     movq $1, -15352(%rbp)
+    movq $1, %r13
     movq $1, -15360(%rbp)
     movq $1, -15368(%rbp)
     movq $1, -15376(%rbp)
@@ -8144,68 +8136,68 @@ block_4088:
     movq -15952(%rbp), %rax
     movq %rax, 168(%r11)
     movq -688(%r15), %r11
-    movq -15960(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %r14, 176(%r11)
     movq -688(%r15), %r11
-    movq -15968(%rbp), %rax
+    movq -15960(%rbp), %rax
     movq %rax, 184(%r11)
     movq -688(%r15), %r11
-    movq -15976(%rbp), %rax
+    movq -15968(%rbp), %rax
     movq %rax, 192(%r11)
     movq -688(%r15), %r11
-    movq -15984(%rbp), %rax
+    movq -15976(%rbp), %rax
     movq %rax, 200(%r11)
     movq -688(%r15), %r11
-    movq -15992(%rbp), %rax
+    movq -15984(%rbp), %rax
     movq %rax, 208(%r11)
     movq -688(%r15), %r11
-    movq -16000(%rbp), %rax
+    movq -15992(%rbp), %rax
     movq %rax, 216(%r11)
     movq -688(%r15), %r11
-    movq -16008(%rbp), %rax
+    movq -16000(%rbp), %rax
     movq %rax, 224(%r11)
     movq -688(%r15), %r11
+    movq %r13, 232(%r11)
+    movq -688(%r15), %r11
+    movq -16008(%rbp), %rax
+    movq %rax, 240(%r11)
+    movq -688(%r15), %r11
     movq -16016(%rbp), %rax
-    movq %rax, 232(%r11)
-    movq -688(%r15), %r11
-    movq %r14, 240(%r11)
-    movq -688(%r15), %r11
-    movq %r12, 248(%r11)
+    movq %rax, 248(%r11)
     movq -688(%r15), %r11
     movq -16024(%rbp), %rax
     movq %rax, 256(%r11)
     movq -688(%r15), %r11
-    movq -16032(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %r12, 264(%r11)
     movq -688(%r15), %r11
-    movq -16040(%rbp), %rax
+    movq -16032(%rbp), %rax
     movq %rax, 272(%r11)
     movq -688(%r15), %r11
-    movq -16048(%rbp), %rax
+    movq -16040(%rbp), %rax
     movq %rax, 280(%r11)
     movq -688(%r15), %r11
-    movq -16056(%rbp), %rax
+    movq -16048(%rbp), %rax
     movq %rax, 288(%r11)
     movq -688(%r15), %r11
-    movq -16064(%rbp), %rax
+    movq -16056(%rbp), %rax
     movq %rax, 296(%r11)
     movq -688(%r15), %r11
-    movq -16072(%rbp), %rax
+    movq -16064(%rbp), %rax
     movq %rax, 304(%r11)
     movq -688(%r15), %r11
-    movq -16080(%rbp), %rax
+    movq -16072(%rbp), %rax
     movq %rax, 312(%r11)
     movq -688(%r15), %r11
-    movq -16088(%rbp), %rax
+    movq -16080(%rbp), %rax
     movq %rax, 320(%r11)
     movq -688(%r15), %r11
-    movq -16096(%rbp), %rax
+    movq -16088(%rbp), %rax
     movq %rax, 328(%r11)
     movq -688(%r15), %r11
-    movq -16104(%rbp), %rax
+    movq -16096(%rbp), %rax
     movq %rax, 336(%r11)
     movq -688(%r15), %r11
-    movq %r13, 344(%r11)
+    movq -16104(%rbp), %rax
+    movq %rax, 344(%r11)
     movq -688(%r15), %r11
     movq -16112(%rbp), %rax
     movq %rax, 352(%r11)
@@ -8245,7 +8237,6 @@ block_4088:
     movq $1, -15520(%rbp)
     movq $1, -15528(%rbp)
     movq $1, -15536(%rbp)
-    movq $1, %r12
     movq $1, -15544(%rbp)
     movq $1, -15552(%rbp)
     movq $1, -15560(%rbp)
@@ -8255,23 +8246,24 @@ block_4088:
     movq $1, -15592(%rbp)
     movq $1, -15600(%rbp)
     movq $1, -15608(%rbp)
+    movq $1, %r13
     movq $1, -15616(%rbp)
     movq $1, -15624(%rbp)
     movq $1, -15632(%rbp)
     movq $1, -15640(%rbp)
     movq $1, -15648(%rbp)
     movq $1, -15656(%rbp)
+    movq $1, %r14
     movq $1, -15664(%rbp)
     movq $1, -15672(%rbp)
-    movq $1, %r14
     movq $1, -15680(%rbp)
-    movq $1, %r13
     movq $1, -15688(%rbp)
     movq $1, -15696(%rbp)
     movq $1, -15704(%rbp)
     movq $1, -15712(%rbp)
     movq $1, -15720(%rbp)
     movq $1, -15728(%rbp)
+    movq $1, %r12
     movq $1, -15736(%rbp)
     movq $1, -15744(%rbp)
     movq $1, -15752(%rbp)
@@ -8280,10 +8272,9 @@ block_4088:
     movq $1, -15776(%rbp)
     movq $1, -15784(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4086
     jmp block_4087
 
@@ -8304,122 +8295,122 @@ block_4090:
     movq -16168(%rbp), %rax
     movq %rax, 8(%r11)
     movq -696(%r15), %r11
-    movq -16176(%rbp), %rax
-    movq %rax, 16(%r11)
+    movq %r12, 16(%r11)
     movq -696(%r15), %r11
-    movq -16184(%rbp), %rax
+    movq -16176(%rbp), %rax
     movq %rax, 24(%r11)
     movq -696(%r15), %r11
-    movq -16192(%rbp), %rax
+    movq -16184(%rbp), %rax
     movq %rax, 32(%r11)
     movq -696(%r15), %r11
-    movq -16200(%rbp), %rax
+    movq -16192(%rbp), %rax
     movq %rax, 40(%r11)
     movq -696(%r15), %r11
-    movq -16208(%rbp), %rax
+    movq -16200(%rbp), %rax
     movq %rax, 48(%r11)
     movq -696(%r15), %r11
-    movq -16216(%rbp), %rax
+    movq -16208(%rbp), %rax
     movq %rax, 56(%r11)
     movq -696(%r15), %r11
-    movq -16224(%rbp), %rax
+    movq -16216(%rbp), %rax
     movq %rax, 64(%r11)
     movq -696(%r15), %r11
+    movq %r14, 72(%r11)
+    movq -696(%r15), %r11
+    movq -16224(%rbp), %rax
+    movq %rax, 80(%r11)
+    movq -696(%r15), %r11
     movq -16232(%rbp), %rax
-    movq %rax, 72(%r11)
-    movq -696(%r15), %r11
-    movq %r14, 80(%r11)
-    movq -696(%r15), %r11
-    movq -16240(%rbp), %rax
     movq %rax, 88(%r11)
     movq -696(%r15), %r11
-    movq -16248(%rbp), %rax
+    movq -16240(%rbp), %rax
     movq %rax, 96(%r11)
     movq -696(%r15), %r11
-    movq -16256(%rbp), %rax
+    movq -16248(%rbp), %rax
     movq %rax, 104(%r11)
     movq -696(%r15), %r11
-    movq -16264(%rbp), %rax
+    movq -16256(%rbp), %rax
     movq %rax, 112(%r11)
     movq -696(%r15), %r11
+    movq %r13, 120(%r11)
+    movq -696(%r15), %r11
+    movq -16264(%rbp), %rax
+    movq %rax, 128(%r11)
+    movq -696(%r15), %r11
     movq -16272(%rbp), %rax
-    movq %rax, 120(%r11)
-    movq -696(%r15), %r11
-    movq %r13, 128(%r11)
-    movq -696(%r15), %r11
-    movq -16280(%rbp), %rax
     movq %rax, 136(%r11)
     movq -696(%r15), %r11
-    movq -16288(%rbp), %rax
+    movq -16280(%rbp), %rax
     movq %rax, 144(%r11)
     movq -696(%r15), %r11
-    movq -16296(%rbp), %rax
+    movq -16288(%rbp), %rax
     movq %rax, 152(%r11)
     movq -696(%r15), %r11
-    movq -16304(%rbp), %rax
+    movq -16296(%rbp), %rax
     movq %rax, 160(%r11)
     movq -696(%r15), %r11
-    movq -16312(%rbp), %rax
+    movq -16304(%rbp), %rax
     movq %rax, 168(%r11)
     movq -696(%r15), %r11
-    movq -16320(%rbp), %rax
+    movq -16312(%rbp), %rax
     movq %rax, 176(%r11)
     movq -696(%r15), %r11
-    movq -16328(%rbp), %rax
+    movq -16320(%rbp), %rax
     movq %rax, 184(%r11)
     movq -696(%r15), %r11
-    movq -16336(%rbp), %rax
+    movq -16328(%rbp), %rax
     movq %rax, 192(%r11)
     movq -696(%r15), %r11
-    movq -16344(%rbp), %rax
+    movq -16336(%rbp), %rax
     movq %rax, 200(%r11)
     movq -696(%r15), %r11
-    movq -16352(%rbp), %rax
+    movq -16344(%rbp), %rax
     movq %rax, 208(%r11)
     movq -696(%r15), %r11
-    movq -16360(%rbp), %rax
+    movq -16352(%rbp), %rax
     movq %rax, 216(%r11)
     movq -696(%r15), %r11
-    movq -16368(%rbp), %rax
+    movq -16360(%rbp), %rax
     movq %rax, 224(%r11)
     movq -696(%r15), %r11
-    movq -16376(%rbp), %rax
+    movq -16368(%rbp), %rax
     movq %rax, 232(%r11)
     movq -696(%r15), %r11
-    movq -16384(%rbp), %rax
+    movq -16376(%rbp), %rax
     movq %rax, 240(%r11)
     movq -696(%r15), %r11
-    movq -16392(%rbp), %rax
+    movq -16384(%rbp), %rax
     movq %rax, 248(%r11)
     movq -696(%r15), %r11
-    movq -16400(%rbp), %rax
+    movq -16392(%rbp), %rax
     movq %rax, 256(%r11)
     movq -696(%r15), %r11
-    movq -16408(%rbp), %rax
+    movq -16400(%rbp), %rax
     movq %rax, 264(%r11)
     movq -696(%r15), %r11
-    movq -16416(%rbp), %rax
+    movq -16408(%rbp), %rax
     movq %rax, 272(%r11)
     movq -696(%r15), %r11
-    movq -16424(%rbp), %rax
+    movq -16416(%rbp), %rax
     movq %rax, 280(%r11)
     movq -696(%r15), %r11
-    movq -16432(%rbp), %rax
+    movq -16424(%rbp), %rax
     movq %rax, 288(%r11)
     movq -696(%r15), %r11
-    movq -16440(%rbp), %rax
+    movq -16432(%rbp), %rax
     movq %rax, 296(%r11)
     movq -696(%r15), %r11
-    movq -16448(%rbp), %rax
+    movq -16440(%rbp), %rax
     movq %rax, 304(%r11)
     movq -696(%r15), %r11
-    movq -16456(%rbp), %rax
+    movq -16448(%rbp), %rax
     movq %rax, 312(%r11)
     movq -696(%r15), %r11
-    movq -16464(%rbp), %rax
+    movq -16456(%rbp), %rax
     movq %rax, 320(%r11)
     movq -696(%r15), %r11
-    movq %r12, 328(%r11)
+    movq -16464(%rbp), %rax
+    movq %rax, 328(%r11)
     movq -696(%r15), %r11
     movq -16472(%rbp), %rax
     movq %rax, 336(%r11)
@@ -8470,17 +8461,18 @@ block_4090:
     movq $1, -15936(%rbp)
     movq $1, -15944(%rbp)
     movq $1, -15952(%rbp)
+    movq $1, %r14
     movq $1, -15960(%rbp)
     movq $1, -15968(%rbp)
     movq $1, -15976(%rbp)
     movq $1, -15984(%rbp)
     movq $1, -15992(%rbp)
     movq $1, -16000(%rbp)
+    movq $1, %r13
     movq $1, -16008(%rbp)
     movq $1, -16016(%rbp)
-    movq $1, %r14
-    movq $1, %r12
     movq $1, -16024(%rbp)
+    movq $1, %r12
     movq $1, -16032(%rbp)
     movq $1, -16040(%rbp)
     movq $1, -16048(%rbp)
@@ -8491,7 +8483,6 @@ block_4090:
     movq $1, -16088(%rbp)
     movq $1, -16096(%rbp)
     movq $1, -16104(%rbp)
-    movq $1, %r13
     movq $1, -16112(%rbp)
     movq $1, -16120(%rbp)
     movq $1, -16128(%rbp)
@@ -8535,155 +8526,156 @@ block_4092:
     movq -16576(%rbp), %rax
     movq %rax, 40(%r11)
     movq -704(%r15), %r11
-    movq -16584(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %r12, 48(%r11)
     movq -704(%r15), %r11
-    movq -16592(%rbp), %rax
+    movq -16584(%rbp), %rax
     movq %rax, 56(%r11)
     movq -704(%r15), %r11
-    movq -16600(%rbp), %rax
+    movq -16592(%rbp), %rax
     movq %rax, 64(%r11)
     movq -704(%r15), %r11
-    movq -16608(%rbp), %rax
+    movq -16600(%rbp), %rax
     movq %rax, 72(%r11)
     movq -704(%r15), %r11
-    movq -16616(%rbp), %rax
+    movq -16608(%rbp), %rax
     movq %rax, 80(%r11)
     movq -704(%r15), %r11
-    movq -16624(%rbp), %rax
+    movq -16616(%rbp), %rax
     movq %rax, 88(%r11)
     movq -704(%r15), %r11
-    movq -16632(%rbp), %rax
+    movq -16624(%rbp), %rax
     movq %rax, 96(%r11)
     movq -704(%r15), %r11
-    movq -16640(%rbp), %rax
+    movq -16632(%rbp), %rax
     movq %rax, 104(%r11)
     movq -704(%r15), %r11
-    movq -16648(%rbp), %rax
+    movq -16640(%rbp), %rax
     movq %rax, 112(%r11)
     movq -704(%r15), %r11
-    movq -16656(%rbp), %rax
+    movq -16648(%rbp), %rax
     movq %rax, 120(%r11)
     movq -704(%r15), %r11
-    movq -16664(%rbp), %rax
+    movq -16656(%rbp), %rax
     movq %rax, 128(%r11)
     movq -704(%r15), %r11
-    movq -16672(%rbp), %rax
+    movq -16664(%rbp), %rax
     movq %rax, 136(%r11)
     movq -704(%r15), %r11
-    movq -16680(%rbp), %rax
+    movq -16672(%rbp), %rax
     movq %rax, 144(%r11)
     movq -704(%r15), %r11
-    movq -16688(%rbp), %rax
+    movq -16680(%rbp), %rax
     movq %rax, 152(%r11)
     movq -704(%r15), %r11
-    movq -16696(%rbp), %rax
+    movq -16688(%rbp), %rax
     movq %rax, 160(%r11)
     movq -704(%r15), %r11
-    movq -16704(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %r14, 168(%r11)
     movq -704(%r15), %r11
-    movq -16712(%rbp), %rax
+    movq -16696(%rbp), %rax
     movq %rax, 176(%r11)
     movq -704(%r15), %r11
-    movq -16720(%rbp), %rax
+    movq -16704(%rbp), %rax
     movq %rax, 184(%r11)
     movq -704(%r15), %r11
-    movq -16728(%rbp), %rax
+    movq -16712(%rbp), %rax
     movq %rax, 192(%r11)
     movq -704(%r15), %r11
-    movq -16736(%rbp), %rax
+    movq -16720(%rbp), %rax
     movq %rax, 200(%r11)
     movq -704(%r15), %r11
-    movq -16744(%rbp), %rax
+    movq -16728(%rbp), %rax
     movq %rax, 208(%r11)
     movq -704(%r15), %r11
-    movq -16752(%rbp), %rax
+    movq -16736(%rbp), %rax
     movq %rax, 216(%r11)
     movq -704(%r15), %r11
-    movq -16760(%rbp), %rax
+    movq -16744(%rbp), %rax
     movq %rax, 224(%r11)
     movq -704(%r15), %r11
-    movq -16768(%rbp), %rax
+    movq -16752(%rbp), %rax
     movq %rax, 232(%r11)
     movq -704(%r15), %r11
-    movq -16776(%rbp), %rax
+    movq -16760(%rbp), %rax
     movq %rax, 240(%r11)
     movq -704(%r15), %r11
-    movq -16784(%rbp), %rax
+    movq -16768(%rbp), %rax
     movq %rax, 248(%r11)
     movq -704(%r15), %r11
-    movq -16792(%rbp), %rax
+    movq -16776(%rbp), %rax
     movq %rax, 256(%r11)
     movq -704(%r15), %r11
-    movq -16800(%rbp), %rax
+    movq -16784(%rbp), %rax
     movq %rax, 264(%r11)
     movq -704(%r15), %r11
-    movq -16808(%rbp), %rax
+    movq -16792(%rbp), %rax
     movq %rax, 272(%r11)
     movq -704(%r15), %r11
-    movq -16816(%rbp), %rax
+    movq -16800(%rbp), %rax
     movq %rax, 280(%r11)
     movq -704(%r15), %r11
-    movq %r14, 288(%r11)
+    movq -16808(%rbp), %rax
+    movq %rax, 288(%r11)
     movq -704(%r15), %r11
-    movq -16824(%rbp), %rax
+    movq -16816(%rbp), %rax
     movq %rax, 296(%r11)
     movq -704(%r15), %r11
-    movq -16832(%rbp), %rax
+    movq -16824(%rbp), %rax
     movq %rax, 304(%r11)
     movq -704(%r15), %r11
-    movq -16840(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %r13, 312(%r11)
     movq -704(%r15), %r11
-    movq -16848(%rbp), %rax
+    movq -16832(%rbp), %rax
     movq %rax, 320(%r11)
     movq -704(%r15), %r11
-    movq -16856(%rbp), %rax
+    movq -16840(%rbp), %rax
     movq %rax, 328(%r11)
     movq -704(%r15), %r11
-    movq -16864(%rbp), %rax
+    movq -16848(%rbp), %rax
     movq %rax, 336(%r11)
     movq -704(%r15), %r11
-    movq -16872(%rbp), %rax
+    movq -16856(%rbp), %rax
     movq %rax, 344(%r11)
     movq -704(%r15), %r11
-    movq -16880(%rbp), %rax
+    movq -16864(%rbp), %rax
     movq %rax, 352(%r11)
     movq -704(%r15), %r11
-    movq %r12, 360(%r11)
+    movq -16872(%rbp), %rax
+    movq %rax, 360(%r11)
     movq -704(%r15), %r11
-    movq -16888(%rbp), %rax
+    movq -16880(%rbp), %rax
     movq %rax, 368(%r11)
     movq -704(%r15), %r11
-    movq -16896(%rbp), %rax
+    movq -16888(%rbp), %rax
     movq %rax, 376(%r11)
     movq -704(%r15), %r11
-    movq -16904(%rbp), %rax
+    movq -16896(%rbp), %rax
     movq %rax, 384(%r11)
     movq -704(%r15), %r11
-    movq %r13, 392(%r11)
+    movq -16904(%rbp), %rax
+    movq %rax, 392(%r11)
     movq -704(%r15), %r11
     movq -16912(%rbp), %rax
     movq %rax, 400(%r11)
     movq -704(%r15), %rax
     movq %rax, -1032(%r15)
     movq $1, -16168(%rbp)
+    movq $1, %r12
     movq $1, -16176(%rbp)
     movq $1, -16184(%rbp)
     movq $1, -16192(%rbp)
     movq $1, -16200(%rbp)
     movq $1, -16208(%rbp)
     movq $1, -16216(%rbp)
+    movq $1, %r14
     movq $1, -16224(%rbp)
     movq $1, -16232(%rbp)
-    movq $1, %r14
     movq $1, -16240(%rbp)
     movq $1, -16248(%rbp)
     movq $1, -16256(%rbp)
+    movq $1, %r13
     movq $1, -16264(%rbp)
     movq $1, -16272(%rbp)
-    movq $1, %r13
     movq $1, -16280(%rbp)
     movq $1, -16288(%rbp)
     movq $1, -16296(%rbp)
@@ -8708,7 +8700,6 @@ block_4092:
     movq $1, -16448(%rbp)
     movq $1, -16456(%rbp)
     movq $1, -16464(%rbp)
-    movq $1, %r12
     movq $1, -16472(%rbp)
     movq $1, -16480(%rbp)
     movq $1, -16488(%rbp)
@@ -8719,9 +8710,10 @@ block_4092:
     movq $1, -16528(%rbp)
     movq $1, -16536(%rbp)
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4090
     jmp block_4091
 
@@ -8739,31 +8731,31 @@ block_4094:
     movq $101, 0(%r11)
     movq %r11, -712(%r15)
     movq -712(%r15), %r11
-    movq %r12, 8(%r11)
-    movq -712(%r15), %r11
     movq -16920(%rbp), %rax
-    movq %rax, 16(%r11)
+    movq %rax, 8(%r11)
     movq -712(%r15), %r11
     movq -16928(%rbp), %rax
-    movq %rax, 24(%r11)
+    movq %rax, 16(%r11)
     movq -712(%r15), %r11
     movq -16936(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
     movq -712(%r15), %r11
     movq -16944(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -712(%r15), %r11
     movq -16952(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -712(%r15), %r11
     movq -16960(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
     movq -712(%r15), %r11
     movq -16968(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -712(%r15), %r11
     movq -16976(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
+    movq -712(%r15), %r11
+    movq %r14, 72(%r11)
     movq -712(%r15), %r11
     movq -16984(%rbp), %rax
     movq %rax, 80(%r11)
@@ -8813,78 +8805,78 @@ block_4094:
     movq -17104(%rbp), %rax
     movq %rax, 200(%r11)
     movq -712(%r15), %r11
-    movq -17112(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %r13, 208(%r11)
     movq -712(%r15), %r11
-    movq -17120(%rbp), %rax
+    movq -17112(%rbp), %rax
     movq %rax, 216(%r11)
     movq -712(%r15), %r11
-    movq -17128(%rbp), %rax
+    movq -17120(%rbp), %rax
     movq %rax, 224(%r11)
     movq -712(%r15), %r11
-    movq -17136(%rbp), %rax
+    movq -17128(%rbp), %rax
     movq %rax, 232(%r11)
     movq -712(%r15), %r11
-    movq -17144(%rbp), %rax
+    movq -17136(%rbp), %rax
     movq %rax, 240(%r11)
     movq -712(%r15), %r11
-    movq -17152(%rbp), %rax
+    movq -17144(%rbp), %rax
     movq %rax, 248(%r11)
     movq -712(%r15), %r11
-    movq -17160(%rbp), %rax
+    movq -17152(%rbp), %rax
     movq %rax, 256(%r11)
     movq -712(%r15), %r11
-    movq -17168(%rbp), %rax
+    movq -17160(%rbp), %rax
     movq %rax, 264(%r11)
     movq -712(%r15), %r11
-    movq -17176(%rbp), %rax
+    movq -17168(%rbp), %rax
     movq %rax, 272(%r11)
     movq -712(%r15), %r11
-    movq -17184(%rbp), %rax
+    movq -17176(%rbp), %rax
     movq %rax, 280(%r11)
     movq -712(%r15), %r11
-    movq -17192(%rbp), %rax
+    movq -17184(%rbp), %rax
     movq %rax, 288(%r11)
     movq -712(%r15), %r11
-    movq -17200(%rbp), %rax
+    movq -17192(%rbp), %rax
     movq %rax, 296(%r11)
     movq -712(%r15), %r11
-    movq -17208(%rbp), %rax
+    movq -17200(%rbp), %rax
     movq %rax, 304(%r11)
     movq -712(%r15), %r11
-    movq -17216(%rbp), %rax
+    movq -17208(%rbp), %rax
     movq %rax, 312(%r11)
     movq -712(%r15), %r11
-    movq -17224(%rbp), %rax
+    movq -17216(%rbp), %rax
     movq %rax, 320(%r11)
     movq -712(%r15), %r11
-    movq -17232(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %r12, 328(%r11)
     movq -712(%r15), %r11
-    movq -17240(%rbp), %rax
+    movq -17224(%rbp), %rax
     movq %rax, 336(%r11)
     movq -712(%r15), %r11
-    movq -17248(%rbp), %rax
+    movq -17232(%rbp), %rax
     movq %rax, 344(%r11)
     movq -712(%r15), %r11
-    movq -17256(%rbp), %rax
+    movq -17240(%rbp), %rax
     movq %rax, 352(%r11)
     movq -712(%r15), %r11
-    movq -17264(%rbp), %rax
+    movq -17248(%rbp), %rax
     movq %rax, 360(%r11)
     movq -712(%r15), %r11
-    movq -17272(%rbp), %rax
+    movq -17256(%rbp), %rax
     movq %rax, 368(%r11)
     movq -712(%r15), %r11
-    movq -17280(%rbp), %rax
+    movq -17264(%rbp), %rax
     movq %rax, 376(%r11)
     movq -712(%r15), %r11
-    movq %r14, 384(%r11)
+    movq -17272(%rbp), %rax
+    movq %rax, 384(%r11)
     movq -712(%r15), %r11
-    movq -17288(%rbp), %rax
+    movq -17280(%rbp), %rax
     movq %rax, 392(%r11)
     movq -712(%r15), %r11
-    movq %r13, 400(%r11)
+    movq -17288(%rbp), %rax
+    movq %rax, 400(%r11)
     movq -712(%r15), %rax
     movq %rax, -1024(%r15)
     movq $1, -16544(%rbp)
@@ -8892,6 +8884,7 @@ block_4094:
     movq $1, -16560(%rbp)
     movq $1, -16568(%rbp)
     movq $1, -16576(%rbp)
+    movq $1, %r12
     movq $1, -16584(%rbp)
     movq $1, -16592(%rbp)
     movq $1, -16600(%rbp)
@@ -8906,6 +8899,7 @@ block_4094:
     movq $1, -16672(%rbp)
     movq $1, -16680(%rbp)
     movq $1, -16688(%rbp)
+    movq $1, %r14
     movq $1, -16696(%rbp)
     movq $1, -16704(%rbp)
     movq $1, -16712(%rbp)
@@ -8922,8 +8916,8 @@ block_4094:
     movq $1, -16800(%rbp)
     movq $1, -16808(%rbp)
     movq $1, -16816(%rbp)
-    movq $1, %r14
     movq $1, -16824(%rbp)
+    movq $1, %r13
     movq $1, -16832(%rbp)
     movq $1, -16840(%rbp)
     movq $1, -16848(%rbp)
@@ -8931,16 +8925,15 @@ block_4094:
     movq $1, -16864(%rbp)
     movq $1, -16872(%rbp)
     movq $1, -16880(%rbp)
-    movq $1, %r12
     movq $1, -16888(%rbp)
     movq $1, -16896(%rbp)
     movq $1, -16904(%rbp)
-    movq $1, %r13
     movq $1, -16912(%rbp)
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4092
     jmp block_4093
 
@@ -8967,13 +8960,13 @@ block_4096:
     movq -17312(%rbp), %rax
     movq %rax, 24(%r11)
     movq -720(%r15), %r11
-    movq %r13, 32(%r11)
-    movq -720(%r15), %r11
     movq -17320(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -720(%r15), %r11
     movq -17328(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
+    movq -720(%r15), %r11
+    movq %r14, 48(%r11)
     movq -720(%r15), %r11
     movq -17336(%rbp), %rax
     movq %rax, 56(%r11)
@@ -9008,10 +9001,10 @@ block_4096:
     movq -17416(%rbp), %rax
     movq %rax, 136(%r11)
     movq -720(%r15), %r11
-    movq -17424(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %r13, 144(%r11)
     movq -720(%r15), %r11
-    movq %r12, 152(%r11)
+    movq -17424(%rbp), %rax
+    movq %rax, 152(%r11)
     movq -720(%r15), %r11
     movq -17432(%rbp), %rax
     movq %rax, 160(%r11)
@@ -9025,37 +9018,37 @@ block_4096:
     movq -17456(%rbp), %rax
     movq %rax, 184(%r11)
     movq -720(%r15), %r11
-    movq -17464(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %r12, 192(%r11)
     movq -720(%r15), %r11
-    movq -17472(%rbp), %rax
+    movq -17464(%rbp), %rax
     movq %rax, 200(%r11)
     movq -720(%r15), %r11
-    movq -17480(%rbp), %rax
+    movq -17472(%rbp), %rax
     movq %rax, 208(%r11)
     movq -720(%r15), %r11
-    movq -17488(%rbp), %rax
+    movq -17480(%rbp), %rax
     movq %rax, 216(%r11)
     movq -720(%r15), %r11
-    movq -17496(%rbp), %rax
+    movq -17488(%rbp), %rax
     movq %rax, 224(%r11)
     movq -720(%r15), %r11
-    movq -17504(%rbp), %rax
+    movq -17496(%rbp), %rax
     movq %rax, 232(%r11)
     movq -720(%r15), %r11
-    movq -17512(%rbp), %rax
+    movq -17504(%rbp), %rax
     movq %rax, 240(%r11)
     movq -720(%r15), %r11
-    movq -17520(%rbp), %rax
+    movq -17512(%rbp), %rax
     movq %rax, 248(%r11)
     movq -720(%r15), %r11
-    movq -17528(%rbp), %rax
+    movq -17520(%rbp), %rax
     movq %rax, 256(%r11)
     movq -720(%r15), %r11
-    movq -17536(%rbp), %rax
+    movq -17528(%rbp), %rax
     movq %rax, 264(%r11)
     movq -720(%r15), %r11
-    movq %r14, 272(%r11)
+    movq -17536(%rbp), %rax
+    movq %rax, 272(%r11)
     movq -720(%r15), %r11
     movq -17544(%rbp), %rax
     movq %rax, 280(%r11)
@@ -9106,7 +9099,6 @@ block_4096:
     movq %rax, 400(%r11)
     movq -720(%r15), %rax
     movq %rax, -1016(%r15)
-    movq $1, %r12
     movq $1, -16920(%rbp)
     movq $1, -16928(%rbp)
     movq $1, -16936(%rbp)
@@ -9115,6 +9107,7 @@ block_4096:
     movq $1, -16960(%rbp)
     movq $1, -16968(%rbp)
     movq $1, -16976(%rbp)
+    movq $1, %r14
     movq $1, -16984(%rbp)
     movq $1, -16992(%rbp)
     movq $1, -17000(%rbp)
@@ -9131,6 +9124,7 @@ block_4096:
     movq $1, -17088(%rbp)
     movq $1, -17096(%rbp)
     movq $1, -17104(%rbp)
+    movq $1, %r13
     movq $1, -17112(%rbp)
     movq $1, -17120(%rbp)
     movq $1, -17128(%rbp)
@@ -9145,6 +9139,7 @@ block_4096:
     movq $1, -17200(%rbp)
     movq $1, -17208(%rbp)
     movq $1, -17216(%rbp)
+    movq $1, %r12
     movq $1, -17224(%rbp)
     movq $1, -17232(%rbp)
     movq $1, -17240(%rbp)
@@ -9153,9 +9148,7 @@ block_4096:
     movq $1, -17264(%rbp)
     movq $1, -17272(%rbp)
     movq $1, -17280(%rbp)
-    movq $1, %r14
     movq $1, -17288(%rbp)
-    movq $1, %r13
     movq free_ptr(%rip), %rbx
     movq %rbx, %rcx
     addq $408, %rcx
@@ -9196,19 +9189,19 @@ block_4098:
     movq -17712(%rbp), %rax
     movq %rax, 48(%r11)
     movq -728(%r15), %r11
-    movq %r13, 56(%r11)
-    movq -728(%r15), %r11
     movq -17720(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -728(%r15), %r11
     movq -17728(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
     movq -728(%r15), %r11
     movq -17736(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
     movq -728(%r15), %r11
     movq -17744(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 80(%r11)
+    movq -728(%r15), %r11
+    movq %r12, 88(%r11)
     movq -728(%r15), %r11
     movq -17752(%rbp), %rax
     movq %rax, 96(%r11)
@@ -9255,60 +9248,60 @@ block_4098:
     movq -17864(%rbp), %rax
     movq %rax, 208(%r11)
     movq -728(%r15), %r11
-    movq %r12, 216(%r11)
-    movq -728(%r15), %r11
     movq -17872(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -728(%r15), %r11
     movq -17880(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
     movq -728(%r15), %r11
     movq -17888(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 232(%r11)
     movq -728(%r15), %r11
     movq -17896(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 240(%r11)
     movq -728(%r15), %r11
     movq -17904(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 248(%r11)
     movq -728(%r15), %r11
     movq -17912(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 256(%r11)
     movq -728(%r15), %r11
     movq -17920(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -728(%r15), %r11
     movq -17928(%rbp), %rax
-    movq %rax, 280(%r11)
-    movq -728(%r15), %r11
-    movq %r14, 288(%r11)
+    movq %rax, 272(%r11)
     movq -728(%r15), %r11
     movq -17936(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 280(%r11)
     movq -728(%r15), %r11
     movq -17944(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 288(%r11)
     movq -728(%r15), %r11
     movq -17952(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 296(%r11)
     movq -728(%r15), %r11
     movq -17960(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 304(%r11)
     movq -728(%r15), %r11
     movq -17968(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 312(%r11)
     movq -728(%r15), %r11
     movq -17976(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 320(%r11)
     movq -728(%r15), %r11
     movq -17984(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 328(%r11)
     movq -728(%r15), %r11
     movq -17992(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 336(%r11)
     movq -728(%r15), %r11
     movq -18000(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 344(%r11)
+    movq -728(%r15), %r11
+    movq %r14, 352(%r11)
+    movq -728(%r15), %r11
+    movq %r13, 360(%r11)
     movq -728(%r15), %r11
     movq -18008(%rbp), %rax
     movq %rax, 368(%r11)
@@ -9329,9 +9322,9 @@ block_4098:
     movq $1, -17296(%rbp)
     movq $1, -17304(%rbp)
     movq $1, -17312(%rbp)
-    movq $1, %r13
     movq $1, -17320(%rbp)
     movq $1, -17328(%rbp)
+    movq $1, %r14
     movq $1, -17336(%rbp)
     movq $1, -17344(%rbp)
     movq $1, -17352(%rbp)
@@ -9343,12 +9336,13 @@ block_4098:
     movq $1, -17400(%rbp)
     movq $1, -17408(%rbp)
     movq $1, -17416(%rbp)
+    movq $1, %r13
     movq $1, -17424(%rbp)
-    movq $1, %r12
     movq $1, -17432(%rbp)
     movq $1, -17440(%rbp)
     movq $1, -17448(%rbp)
     movq $1, -17456(%rbp)
+    movq $1, %r12
     movq $1, -17464(%rbp)
     movq $1, -17472(%rbp)
     movq $1, -17480(%rbp)
@@ -9359,7 +9353,6 @@ block_4098:
     movq $1, -17520(%rbp)
     movq $1, -17528(%rbp)
     movq $1, -17536(%rbp)
-    movq $1, %r14
     movq $1, -17544(%rbp)
     movq $1, -17552(%rbp)
     movq $1, -17560(%rbp)
@@ -9377,10 +9370,9 @@ block_4098:
     movq $1, -17656(%rbp)
     movq $1, -17664(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4096
     jmp block_4097
 
@@ -9404,75 +9396,75 @@ block_4100:
     movq -18056(%rbp), %rax
     movq %rax, 16(%r11)
     movq -736(%r15), %r11
-    movq %r14, 24(%r11)
-    movq -736(%r15), %r11
     movq -18064(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
     movq -736(%r15), %r11
     movq -18072(%rbp), %rax
-    movq %rax, 40(%r11)
-    movq -736(%r15), %r11
-    movq %r12, 48(%r11)
+    movq %rax, 32(%r11)
     movq -736(%r15), %r11
     movq -18080(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 40(%r11)
     movq -736(%r15), %r11
     movq -18088(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 48(%r11)
     movq -736(%r15), %r11
     movq -18096(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 56(%r11)
     movq -736(%r15), %r11
     movq -18104(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 64(%r11)
     movq -736(%r15), %r11
     movq -18112(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 72(%r11)
     movq -736(%r15), %r11
     movq -18120(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 80(%r11)
     movq -736(%r15), %r11
     movq -18128(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 88(%r11)
     movq -736(%r15), %r11
     movq -18136(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 96(%r11)
+    movq -736(%r15), %r11
+    movq %r13, 104(%r11)
     movq -736(%r15), %r11
     movq -18144(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
     movq -736(%r15), %r11
     movq -18152(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -736(%r15), %r11
     movq -18160(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -736(%r15), %r11
     movq -18168(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -736(%r15), %r11
     movq -18176(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -736(%r15), %r11
     movq -18184(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -736(%r15), %r11
     movq -18192(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -736(%r15), %r11
     movq -18200(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -736(%r15), %r11
     movq -18208(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -736(%r15), %r11
     movq -18216(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -736(%r15), %r11
     movq -18224(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
     movq -736(%r15), %r11
     movq -18232(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
+    movq -736(%r15), %r11
+    movq %r14, 208(%r11)
     movq -736(%r15), %r11
     movq -18240(%rbp), %rax
     movq %rax, 216(%r11)
@@ -9492,55 +9484,55 @@ block_4100:
     movq -18280(%rbp), %rax
     movq %rax, 256(%r11)
     movq -736(%r15), %r11
-    movq -18288(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %r12, 264(%r11)
     movq -736(%r15), %r11
-    movq -18296(%rbp), %rax
+    movq -18288(%rbp), %rax
     movq %rax, 272(%r11)
     movq -736(%r15), %r11
-    movq -18304(%rbp), %rax
+    movq -18296(%rbp), %rax
     movq %rax, 280(%r11)
     movq -736(%r15), %r11
-    movq -18312(%rbp), %rax
+    movq -18304(%rbp), %rax
     movq %rax, 288(%r11)
     movq -736(%r15), %r11
-    movq -18320(%rbp), %rax
+    movq -18312(%rbp), %rax
     movq %rax, 296(%r11)
     movq -736(%r15), %r11
-    movq -18328(%rbp), %rax
+    movq -18320(%rbp), %rax
     movq %rax, 304(%r11)
     movq -736(%r15), %r11
-    movq -18336(%rbp), %rax
+    movq -18328(%rbp), %rax
     movq %rax, 312(%r11)
     movq -736(%r15), %r11
-    movq -18344(%rbp), %rax
+    movq -18336(%rbp), %rax
     movq %rax, 320(%r11)
     movq -736(%r15), %r11
-    movq -18352(%rbp), %rax
+    movq -18344(%rbp), %rax
     movq %rax, 328(%r11)
     movq -736(%r15), %r11
-    movq -18360(%rbp), %rax
+    movq -18352(%rbp), %rax
     movq %rax, 336(%r11)
     movq -736(%r15), %r11
-    movq -18368(%rbp), %rax
+    movq -18360(%rbp), %rax
     movq %rax, 344(%r11)
     movq -736(%r15), %r11
-    movq -18376(%rbp), %rax
+    movq -18368(%rbp), %rax
     movq %rax, 352(%r11)
     movq -736(%r15), %r11
-    movq -18384(%rbp), %rax
+    movq -18376(%rbp), %rax
     movq %rax, 360(%r11)
     movq -736(%r15), %r11
-    movq -18392(%rbp), %rax
+    movq -18384(%rbp), %rax
     movq %rax, 368(%r11)
     movq -736(%r15), %r11
-    movq -18400(%rbp), %rax
+    movq -18392(%rbp), %rax
     movq %rax, 376(%r11)
     movq -736(%r15), %r11
-    movq -18408(%rbp), %rax
+    movq -18400(%rbp), %rax
     movq %rax, 384(%r11)
     movq -736(%r15), %r11
-    movq %r13, 392(%r11)
+    movq -18408(%rbp), %rax
+    movq %rax, 392(%r11)
     movq -736(%r15), %r11
     movq -18416(%rbp), %rax
     movq %rax, 400(%r11)
@@ -9552,11 +9544,11 @@ block_4100:
     movq $1, -17696(%rbp)
     movq $1, -17704(%rbp)
     movq $1, -17712(%rbp)
-    movq $1, %r13
     movq $1, -17720(%rbp)
     movq $1, -17728(%rbp)
     movq $1, -17736(%rbp)
     movq $1, -17744(%rbp)
+    movq $1, %r12
     movq $1, -17752(%rbp)
     movq $1, -17760(%rbp)
     movq $1, -17768(%rbp)
@@ -9572,7 +9564,6 @@ block_4100:
     movq $1, -17848(%rbp)
     movq $1, -17856(%rbp)
     movq $1, -17864(%rbp)
-    movq $1, %r12
     movq $1, -17872(%rbp)
     movq $1, -17880(%rbp)
     movq $1, -17888(%rbp)
@@ -9581,7 +9572,6 @@ block_4100:
     movq $1, -17912(%rbp)
     movq $1, -17920(%rbp)
     movq $1, -17928(%rbp)
-    movq $1, %r14
     movq $1, -17936(%rbp)
     movq $1, -17944(%rbp)
     movq $1, -17952(%rbp)
@@ -9591,16 +9581,17 @@ block_4100:
     movq $1, -17984(%rbp)
     movq $1, -17992(%rbp)
     movq $1, -18000(%rbp)
+    movq $1, %r14
+    movq $1, %r13
     movq $1, -18008(%rbp)
     movq $1, -18016(%rbp)
     movq $1, -18024(%rbp)
     movq $1, -18032(%rbp)
     movq $1, -18040(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4098
     jmp block_4099
 
@@ -9663,98 +9654,98 @@ block_4102:
     movq -18536(%rbp), %rax
     movq %rax, 120(%r11)
     movq -744(%r15), %r11
-    movq -18544(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %r13, 128(%r11)
     movq -744(%r15), %r11
-    movq -18552(%rbp), %rax
+    movq -18544(%rbp), %rax
     movq %rax, 136(%r11)
     movq -744(%r15), %r11
-    movq -18560(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %r12, 144(%r11)
     movq -744(%r15), %r11
-    movq -18568(%rbp), %rax
+    movq -18552(%rbp), %rax
     movq %rax, 152(%r11)
     movq -744(%r15), %r11
-    movq -18576(%rbp), %rax
+    movq -18560(%rbp), %rax
     movq %rax, 160(%r11)
     movq -744(%r15), %r11
-    movq -18584(%rbp), %rax
+    movq -18568(%rbp), %rax
     movq %rax, 168(%r11)
     movq -744(%r15), %r11
-    movq -18592(%rbp), %rax
+    movq -18576(%rbp), %rax
     movq %rax, 176(%r11)
     movq -744(%r15), %r11
-    movq %r14, 184(%r11)
+    movq -18584(%rbp), %rax
+    movq %rax, 184(%r11)
     movq -744(%r15), %r11
-    movq -18600(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %r14, 192(%r11)
     movq -744(%r15), %r11
-    movq -18608(%rbp), %rax
+    movq -18592(%rbp), %rax
     movq %rax, 200(%r11)
     movq -744(%r15), %r11
-    movq -18616(%rbp), %rax
+    movq -18600(%rbp), %rax
     movq %rax, 208(%r11)
     movq -744(%r15), %r11
-    movq -18624(%rbp), %rax
+    movq -18608(%rbp), %rax
     movq %rax, 216(%r11)
     movq -744(%r15), %r11
-    movq -18632(%rbp), %rax
+    movq -18616(%rbp), %rax
     movq %rax, 224(%r11)
     movq -744(%r15), %r11
-    movq -18640(%rbp), %rax
+    movq -18624(%rbp), %rax
     movq %rax, 232(%r11)
     movq -744(%r15), %r11
-    movq -18648(%rbp), %rax
+    movq -18632(%rbp), %rax
     movq %rax, 240(%r11)
     movq -744(%r15), %r11
-    movq -18656(%rbp), %rax
+    movq -18640(%rbp), %rax
     movq %rax, 248(%r11)
     movq -744(%r15), %r11
-    movq -18664(%rbp), %rax
+    movq -18648(%rbp), %rax
     movq %rax, 256(%r11)
     movq -744(%r15), %r11
-    movq -18672(%rbp), %rax
+    movq -18656(%rbp), %rax
     movq %rax, 264(%r11)
     movq -744(%r15), %r11
-    movq -18680(%rbp), %rax
+    movq -18664(%rbp), %rax
     movq %rax, 272(%r11)
     movq -744(%r15), %r11
-    movq -18688(%rbp), %rax
+    movq -18672(%rbp), %rax
     movq %rax, 280(%r11)
     movq -744(%r15), %r11
-    movq -18696(%rbp), %rax
+    movq -18680(%rbp), %rax
     movq %rax, 288(%r11)
     movq -744(%r15), %r11
-    movq -18704(%rbp), %rax
+    movq -18688(%rbp), %rax
     movq %rax, 296(%r11)
     movq -744(%r15), %r11
-    movq -18712(%rbp), %rax
+    movq -18696(%rbp), %rax
     movq %rax, 304(%r11)
     movq -744(%r15), %r11
-    movq -18720(%rbp), %rax
+    movq -18704(%rbp), %rax
     movq %rax, 312(%r11)
     movq -744(%r15), %r11
-    movq -18728(%rbp), %rax
+    movq -18712(%rbp), %rax
     movq %rax, 320(%r11)
     movq -744(%r15), %r11
-    movq -18736(%rbp), %rax
+    movq -18720(%rbp), %rax
     movq %rax, 328(%r11)
     movq -744(%r15), %r11
-    movq -18744(%rbp), %rax
+    movq -18728(%rbp), %rax
     movq %rax, 336(%r11)
     movq -744(%r15), %r11
-    movq %r13, 344(%r11)
+    movq -18736(%rbp), %rax
+    movq %rax, 344(%r11)
     movq -744(%r15), %r11
-    movq -18752(%rbp), %rax
+    movq -18744(%rbp), %rax
     movq %rax, 352(%r11)
     movq -744(%r15), %r11
-    movq -18760(%rbp), %rax
+    movq -18752(%rbp), %rax
     movq %rax, 360(%r11)
     movq -744(%r15), %r11
-    movq -18768(%rbp), %rax
+    movq -18760(%rbp), %rax
     movq %rax, 368(%r11)
     movq -744(%r15), %r11
-    movq %r12, 376(%r11)
+    movq -18768(%rbp), %rax
+    movq %rax, 376(%r11)
     movq -744(%r15), %r11
     movq -18776(%rbp), %rax
     movq %rax, 384(%r11)
@@ -9768,10 +9759,8 @@ block_4102:
     movq %rax, -992(%r15)
     movq $1, -18048(%rbp)
     movq $1, -18056(%rbp)
-    movq $1, %r14
     movq $1, -18064(%rbp)
     movq $1, -18072(%rbp)
-    movq $1, %r12
     movq $1, -18080(%rbp)
     movq $1, -18088(%rbp)
     movq $1, -18096(%rbp)
@@ -9780,6 +9769,7 @@ block_4102:
     movq $1, -18120(%rbp)
     movq $1, -18128(%rbp)
     movq $1, -18136(%rbp)
+    movq $1, %r13
     movq $1, -18144(%rbp)
     movq $1, -18152(%rbp)
     movq $1, -18160(%rbp)
@@ -9792,12 +9782,14 @@ block_4102:
     movq $1, -18216(%rbp)
     movq $1, -18224(%rbp)
     movq $1, -18232(%rbp)
+    movq $1, %r14
     movq $1, -18240(%rbp)
     movq $1, -18248(%rbp)
     movq $1, -18256(%rbp)
     movq $1, -18264(%rbp)
     movq $1, -18272(%rbp)
     movq $1, -18280(%rbp)
+    movq $1, %r12
     movq $1, -18288(%rbp)
     movq $1, -18296(%rbp)
     movq $1, -18304(%rbp)
@@ -9814,12 +9806,12 @@ block_4102:
     movq $1, -18392(%rbp)
     movq $1, -18400(%rbp)
     movq $1, -18408(%rbp)
-    movq $1, %r13
     movq $1, -18416(%rbp)
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4100
     jmp block_4101
 
@@ -9837,28 +9829,28 @@ block_4104:
     movq $101, 0(%r11)
     movq %r11, -752(%r15)
     movq -752(%r15), %r11
-    movq -18800(%rbp), %rax
-    movq %rax, 8(%r11)
+    movq %r14, 8(%r11)
     movq -752(%r15), %r11
-    movq -18808(%rbp), %rax
+    movq -18800(%rbp), %rax
     movq %rax, 16(%r11)
     movq -752(%r15), %r11
-    movq -18816(%rbp), %rax
+    movq -18808(%rbp), %rax
     movq %rax, 24(%r11)
     movq -752(%r15), %r11
-    movq -18824(%rbp), %rax
+    movq -18816(%rbp), %rax
     movq %rax, 32(%r11)
     movq -752(%r15), %r11
-    movq -18832(%rbp), %rax
+    movq -18824(%rbp), %rax
     movq %rax, 40(%r11)
     movq -752(%r15), %r11
-    movq -18840(%rbp), %rax
+    movq -18832(%rbp), %rax
     movq %rax, 48(%r11)
     movq -752(%r15), %r11
-    movq -18848(%rbp), %rax
+    movq -18840(%rbp), %rax
     movq %rax, 56(%r11)
     movq -752(%r15), %r11
-    movq %r12, 64(%r11)
+    movq -18848(%rbp), %rax
+    movq %rax, 64(%r11)
     movq -752(%r15), %r11
     movq -18856(%rbp), %rax
     movq %rax, 72(%r11)
@@ -9893,87 +9885,87 @@ block_4104:
     movq -18936(%rbp), %rax
     movq %rax, 152(%r11)
     movq -752(%r15), %r11
-    movq -18944(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %r13, 160(%r11)
     movq -752(%r15), %r11
-    movq -18952(%rbp), %rax
+    movq -18944(%rbp), %rax
     movq %rax, 168(%r11)
     movq -752(%r15), %r11
-    movq -18960(%rbp), %rax
+    movq -18952(%rbp), %rax
     movq %rax, 176(%r11)
     movq -752(%r15), %r11
-    movq -18968(%rbp), %rax
+    movq -18960(%rbp), %rax
     movq %rax, 184(%r11)
     movq -752(%r15), %r11
-    movq -18976(%rbp), %rax
+    movq -18968(%rbp), %rax
     movq %rax, 192(%r11)
     movq -752(%r15), %r11
-    movq -18984(%rbp), %rax
+    movq -18976(%rbp), %rax
     movq %rax, 200(%r11)
     movq -752(%r15), %r11
-    movq -18992(%rbp), %rax
+    movq -18984(%rbp), %rax
     movq %rax, 208(%r11)
     movq -752(%r15), %r11
-    movq -19000(%rbp), %rax
+    movq -18992(%rbp), %rax
     movq %rax, 216(%r11)
     movq -752(%r15), %r11
-    movq -19008(%rbp), %rax
+    movq -19000(%rbp), %rax
     movq %rax, 224(%r11)
     movq -752(%r15), %r11
-    movq -19016(%rbp), %rax
+    movq -19008(%rbp), %rax
     movq %rax, 232(%r11)
     movq -752(%r15), %r11
-    movq -19024(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %r12, 240(%r11)
     movq -752(%r15), %r11
-    movq -19032(%rbp), %rax
+    movq -19016(%rbp), %rax
     movq %rax, 248(%r11)
     movq -752(%r15), %r11
-    movq -19040(%rbp), %rax
+    movq -19024(%rbp), %rax
     movq %rax, 256(%r11)
     movq -752(%r15), %r11
-    movq -19048(%rbp), %rax
+    movq -19032(%rbp), %rax
     movq %rax, 264(%r11)
     movq -752(%r15), %r11
-    movq -19056(%rbp), %rax
+    movq -19040(%rbp), %rax
     movq %rax, 272(%r11)
     movq -752(%r15), %r11
-    movq -19064(%rbp), %rax
+    movq -19048(%rbp), %rax
     movq %rax, 280(%r11)
     movq -752(%r15), %r11
-    movq -19072(%rbp), %rax
+    movq -19056(%rbp), %rax
     movq %rax, 288(%r11)
     movq -752(%r15), %r11
-    movq -19080(%rbp), %rax
+    movq -19064(%rbp), %rax
     movq %rax, 296(%r11)
     movq -752(%r15), %r11
-    movq -19088(%rbp), %rax
+    movq -19072(%rbp), %rax
     movq %rax, 304(%r11)
     movq -752(%r15), %r11
-    movq -19096(%rbp), %rax
+    movq -19080(%rbp), %rax
     movq %rax, 312(%r11)
     movq -752(%r15), %r11
-    movq %r14, 320(%r11)
+    movq -19088(%rbp), %rax
+    movq %rax, 320(%r11)
     movq -752(%r15), %r11
-    movq -19104(%rbp), %rax
+    movq -19096(%rbp), %rax
     movq %rax, 328(%r11)
     movq -752(%r15), %r11
-    movq -19112(%rbp), %rax
+    movq -19104(%rbp), %rax
     movq %rax, 336(%r11)
     movq -752(%r15), %r11
-    movq -19120(%rbp), %rax
+    movq -19112(%rbp), %rax
     movq %rax, 344(%r11)
     movq -752(%r15), %r11
-    movq -19128(%rbp), %rax
+    movq -19120(%rbp), %rax
     movq %rax, 352(%r11)
     movq -752(%r15), %r11
-    movq -19136(%rbp), %rax
+    movq -19128(%rbp), %rax
     movq %rax, 360(%r11)
     movq -752(%r15), %r11
-    movq -19144(%rbp), %rax
+    movq -19136(%rbp), %rax
     movq %rax, 368(%r11)
     movq -752(%r15), %r11
-    movq %r13, 376(%r11)
+    movq -19144(%rbp), %rax
+    movq %rax, 376(%r11)
     movq -752(%r15), %r11
     movq -19152(%rbp), %rax
     movq %rax, 384(%r11)
@@ -10000,14 +9992,16 @@ block_4104:
     movq $1, -18520(%rbp)
     movq $1, -18528(%rbp)
     movq $1, -18536(%rbp)
+    movq $1, %r13
     movq $1, -18544(%rbp)
+    movq $1, %r12
     movq $1, -18552(%rbp)
     movq $1, -18560(%rbp)
     movq $1, -18568(%rbp)
     movq $1, -18576(%rbp)
     movq $1, -18584(%rbp)
-    movq $1, -18592(%rbp)
     movq $1, %r14
+    movq $1, -18592(%rbp)
     movq $1, -18600(%rbp)
     movq $1, -18608(%rbp)
     movq $1, -18616(%rbp)
@@ -10027,11 +10021,9 @@ block_4104:
     movq $1, -18728(%rbp)
     movq $1, -18736(%rbp)
     movq $1, -18744(%rbp)
-    movq $1, %r13
     movq $1, -18752(%rbp)
     movq $1, -18760(%rbp)
     movq $1, -18768(%rbp)
-    movq $1, %r12
     movq $1, -18776(%rbp)
     movq $1, -18784(%rbp)
     movq $1, -18792(%rbp)
@@ -10057,34 +10049,34 @@ block_4106:
     movq $101, 0(%r11)
     movq %r11, -760(%r15)
     movq -760(%r15), %r11
-    movq -19176(%rbp), %rax
-    movq %rax, 8(%r11)
+    movq %r13, 8(%r11)
     movq -760(%r15), %r11
-    movq -19184(%rbp), %rax
+    movq -19176(%rbp), %rax
     movq %rax, 16(%r11)
     movq -760(%r15), %r11
-    movq -19192(%rbp), %rax
+    movq -19184(%rbp), %rax
     movq %rax, 24(%r11)
     movq -760(%r15), %r11
-    movq -19200(%rbp), %rax
+    movq -19192(%rbp), %rax
     movq %rax, 32(%r11)
     movq -760(%r15), %r11
-    movq -19208(%rbp), %rax
+    movq -19200(%rbp), %rax
     movq %rax, 40(%r11)
     movq -760(%r15), %r11
-    movq -19216(%rbp), %rax
+    movq -19208(%rbp), %rax
     movq %rax, 48(%r11)
     movq -760(%r15), %r11
-    movq -19224(%rbp), %rax
+    movq -19216(%rbp), %rax
     movq %rax, 56(%r11)
     movq -760(%r15), %r11
-    movq -19232(%rbp), %rax
+    movq -19224(%rbp), %rax
     movq %rax, 64(%r11)
     movq -760(%r15), %r11
-    movq -19240(%rbp), %rax
+    movq -19232(%rbp), %rax
     movq %rax, 72(%r11)
     movq -760(%r15), %r11
-    movq %r14, 80(%r11)
+    movq -19240(%rbp), %rax
+    movq %rax, 80(%r11)
     movq -760(%r15), %r11
     movq -19248(%rbp), %rax
     movq %rax, 88(%r11)
@@ -10110,28 +10102,28 @@ block_4106:
     movq -19304(%rbp), %rax
     movq %rax, 144(%r11)
     movq -760(%r15), %r11
-    movq -19312(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %r14, 152(%r11)
     movq -760(%r15), %r11
-    movq -19320(%rbp), %rax
+    movq -19312(%rbp), %rax
     movq %rax, 160(%r11)
     movq -760(%r15), %r11
-    movq -19328(%rbp), %rax
+    movq -19320(%rbp), %rax
     movq %rax, 168(%r11)
     movq -760(%r15), %r11
-    movq -19336(%rbp), %rax
+    movq -19328(%rbp), %rax
     movq %rax, 176(%r11)
     movq -760(%r15), %r11
-    movq -19344(%rbp), %rax
+    movq -19336(%rbp), %rax
     movq %rax, 184(%r11)
     movq -760(%r15), %r11
-    movq -19352(%rbp), %rax
+    movq -19344(%rbp), %rax
     movq %rax, 192(%r11)
     movq -760(%r15), %r11
-    movq -19360(%rbp), %rax
+    movq -19352(%rbp), %rax
     movq %rax, 200(%r11)
     movq -760(%r15), %r11
-    movq %r12, 208(%r11)
+    movq -19360(%rbp), %rax
+    movq %rax, 208(%r11)
     movq -760(%r15), %r11
     movq -19368(%rbp), %rax
     movq %rax, 216(%r11)
@@ -10139,72 +10131,73 @@ block_4106:
     movq -19376(%rbp), %rax
     movq %rax, 224(%r11)
     movq -760(%r15), %r11
-    movq %r13, 232(%r11)
-    movq -760(%r15), %r11
     movq -19384(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 232(%r11)
     movq -760(%r15), %r11
     movq -19392(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 240(%r11)
     movq -760(%r15), %r11
     movq -19400(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 248(%r11)
     movq -760(%r15), %r11
     movq -19408(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 256(%r11)
     movq -760(%r15), %r11
     movq -19416(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -760(%r15), %r11
     movq -19424(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -760(%r15), %r11
     movq -19432(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -760(%r15), %r11
     movq -19440(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -760(%r15), %r11
     movq -19448(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -760(%r15), %r11
     movq -19456(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -760(%r15), %r11
     movq -19464(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -760(%r15), %r11
     movq -19472(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -760(%r15), %r11
     movq -19480(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -760(%r15), %r11
     movq -19488(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -760(%r15), %r11
     movq -19496(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
     movq -760(%r15), %r11
     movq -19504(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
     movq -760(%r15), %r11
     movq -19512(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 360(%r11)
     movq -760(%r15), %r11
     movq -19520(%rbp), %rax
-    movq %rax, 376(%r11)
+    movq %rax, 368(%r11)
     movq -760(%r15), %r11
     movq -19528(%rbp), %rax
-    movq %rax, 384(%r11)
+    movq %rax, 376(%r11)
     movq -760(%r15), %r11
     movq -19536(%rbp), %rax
-    movq %rax, 392(%r11)
+    movq %rax, 384(%r11)
     movq -760(%r15), %r11
     movq -19544(%rbp), %rax
-    movq %rax, 400(%r11)
+    movq %rax, 392(%r11)
+    movq -760(%r15), %r11
+    movq %r12, 400(%r11)
     movq -760(%r15), %rax
     movq %rax, -976(%r15)
+    movq $1, %r14
     movq $1, -18800(%rbp)
     movq $1, -18808(%rbp)
     movq $1, -18816(%rbp)
@@ -10212,7 +10205,6 @@ block_4106:
     movq $1, -18832(%rbp)
     movq $1, -18840(%rbp)
     movq $1, -18848(%rbp)
-    movq $1, %r12
     movq $1, -18856(%rbp)
     movq $1, -18864(%rbp)
     movq $1, -18872(%rbp)
@@ -10224,6 +10216,7 @@ block_4106:
     movq $1, -18920(%rbp)
     movq $1, -18928(%rbp)
     movq $1, -18936(%rbp)
+    movq $1, %r13
     movq $1, -18944(%rbp)
     movq $1, -18952(%rbp)
     movq $1, -18960(%rbp)
@@ -10233,6 +10226,7 @@ block_4106:
     movq $1, -18992(%rbp)
     movq $1, -19000(%rbp)
     movq $1, -19008(%rbp)
+    movq $1, %r12
     movq $1, -19016(%rbp)
     movq $1, -19024(%rbp)
     movq $1, -19032(%rbp)
@@ -10244,14 +10238,12 @@ block_4106:
     movq $1, -19080(%rbp)
     movq $1, -19088(%rbp)
     movq $1, -19096(%rbp)
-    movq $1, %r14
     movq $1, -19104(%rbp)
     movq $1, -19112(%rbp)
     movq $1, -19120(%rbp)
     movq $1, -19128(%rbp)
     movq $1, -19136(%rbp)
     movq $1, -19144(%rbp)
-    movq $1, %r13
     movq $1, -19152(%rbp)
     movq $1, -19160(%rbp)
     movq $1, -19168(%rbp)
@@ -10282,19 +10274,19 @@ block_4108:
     movq -19560(%rbp), %rax
     movq %rax, 16(%r11)
     movq -768(%r15), %r11
-    movq %r14, 24(%r11)
-    movq -768(%r15), %r11
     movq -19568(%rbp), %rax
-    movq %rax, 32(%r11)
+    movq %rax, 24(%r11)
     movq -768(%r15), %r11
     movq -19576(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %rax, 32(%r11)
     movq -768(%r15), %r11
     movq -19584(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -768(%r15), %r11
     movq -19592(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
+    movq -768(%r15), %r11
+    movq %r14, 56(%r11)
     movq -768(%r15), %r11
     movq -19600(%rbp), %rax
     movq %rax, 64(%r11)
@@ -10347,37 +10339,37 @@ block_4108:
     movq -19728(%rbp), %rax
     movq %rax, 192(%r11)
     movq -768(%r15), %r11
-    movq %r13, 200(%r11)
-    movq -768(%r15), %r11
     movq -19736(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
     movq -768(%r15), %r11
     movq -19744(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 208(%r11)
     movq -768(%r15), %r11
     movq -19752(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -768(%r15), %r11
     movq -19760(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
     movq -768(%r15), %r11
     movq -19768(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 232(%r11)
     movq -768(%r15), %r11
     movq -19776(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 240(%r11)
     movq -768(%r15), %r11
     movq -19784(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 248(%r11)
     movq -768(%r15), %r11
     movq -19792(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 256(%r11)
     movq -768(%r15), %r11
     movq -19800(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -768(%r15), %r11
     movq -19808(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
+    movq -768(%r15), %r11
+    movq %r13, 280(%r11)
     movq -768(%r15), %r11
     movq -19816(%rbp), %rax
     movq %rax, 288(%r11)
@@ -10409,21 +10401,22 @@ block_4108:
     movq -19888(%rbp), %rax
     movq %rax, 360(%r11)
     movq -768(%r15), %r11
-    movq -19896(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %r12, 368(%r11)
     movq -768(%r15), %r11
-    movq -19904(%rbp), %rax
+    movq -19896(%rbp), %rax
     movq %rax, 376(%r11)
     movq -768(%r15), %r11
-    movq -19912(%rbp), %rax
+    movq -19904(%rbp), %rax
     movq %rax, 384(%r11)
     movq -768(%r15), %r11
-    movq -19920(%rbp), %rax
+    movq -19912(%rbp), %rax
     movq %rax, 392(%r11)
     movq -768(%r15), %r11
-    movq %r12, 400(%r11)
+    movq -19920(%rbp), %rax
+    movq %rax, 400(%r11)
     movq -768(%r15), %rax
     movq %rax, -968(%r15)
+    movq $1, %r13
     movq $1, -19176(%rbp)
     movq $1, -19184(%rbp)
     movq $1, -19192(%rbp)
@@ -10433,7 +10426,6 @@ block_4108:
     movq $1, -19224(%rbp)
     movq $1, -19232(%rbp)
     movq $1, -19240(%rbp)
-    movq $1, %r14
     movq $1, -19248(%rbp)
     movq $1, -19256(%rbp)
     movq $1, -19264(%rbp)
@@ -10442,6 +10434,7 @@ block_4108:
     movq $1, -19288(%rbp)
     movq $1, -19296(%rbp)
     movq $1, -19304(%rbp)
+    movq $1, %r14
     movq $1, -19312(%rbp)
     movq $1, -19320(%rbp)
     movq $1, -19328(%rbp)
@@ -10449,10 +10442,8 @@ block_4108:
     movq $1, -19344(%rbp)
     movq $1, -19352(%rbp)
     movq $1, -19360(%rbp)
-    movq $1, %r12
     movq $1, -19368(%rbp)
     movq $1, -19376(%rbp)
-    movq $1, %r13
     movq $1, -19384(%rbp)
     movq $1, -19392(%rbp)
     movq $1, -19400(%rbp)
@@ -10474,10 +10465,12 @@ block_4108:
     movq $1, -19528(%rbp)
     movq $1, -19536(%rbp)
     movq $1, -19544(%rbp)
+    movq $1, %r12
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4106
     jmp block_4107
 
@@ -10525,36 +10518,36 @@ block_4110:
     movq -20000(%rbp), %rax
     movq %rax, 80(%r11)
     movq -776(%r15), %r11
-    movq %r14, 88(%r11)
-    movq -776(%r15), %r11
     movq -20008(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -776(%r15), %r11
     movq -20016(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
+    movq -776(%r15), %r11
+    movq %r13, 104(%r11)
     movq -776(%r15), %r11
     movq -20024(%rbp), %rax
     movq %rax, 112(%r11)
     movq -776(%r15), %r11
-    movq -20032(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %r12, 120(%r11)
     movq -776(%r15), %r11
-    movq -20040(%rbp), %rax
+    movq -20032(%rbp), %rax
     movq %rax, 128(%r11)
     movq -776(%r15), %r11
-    movq -20048(%rbp), %rax
+    movq -20040(%rbp), %rax
     movq %rax, 136(%r11)
     movq -776(%r15), %r11
-    movq -20056(%rbp), %rax
+    movq -20048(%rbp), %rax
     movq %rax, 144(%r11)
     movq -776(%r15), %r11
-    movq -20064(%rbp), %rax
+    movq -20056(%rbp), %rax
     movq %rax, 152(%r11)
     movq -776(%r15), %r11
-    movq -20072(%rbp), %rax
+    movq -20064(%rbp), %rax
     movq %rax, 160(%r11)
     movq -776(%r15), %r11
-    movq %r13, 168(%r11)
+    movq -20072(%rbp), %rax
+    movq %rax, 168(%r11)
     movq -776(%r15), %r11
     movq -20080(%rbp), %rax
     movq %rax, 176(%r11)
@@ -10622,16 +10615,16 @@ block_4110:
     movq -20248(%rbp), %rax
     movq %rax, 344(%r11)
     movq -776(%r15), %r11
-    movq %r12, 352(%r11)
-    movq -776(%r15), %r11
     movq -20256(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
     movq -776(%r15), %r11
     movq -20264(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 360(%r11)
     movq -776(%r15), %r11
     movq -20272(%rbp), %rax
-    movq %rax, 376(%r11)
+    movq %rax, 368(%r11)
+    movq -776(%r15), %r11
+    movq %r14, 376(%r11)
     movq -776(%r15), %r11
     movq -20280(%rbp), %rax
     movq %rax, 384(%r11)
@@ -10645,11 +10638,11 @@ block_4110:
     movq %rax, -960(%r15)
     movq $1, -19552(%rbp)
     movq $1, -19560(%rbp)
-    movq $1, %r14
     movq $1, -19568(%rbp)
     movq $1, -19576(%rbp)
     movq $1, -19584(%rbp)
     movq $1, -19592(%rbp)
+    movq $1, %r14
     movq $1, -19600(%rbp)
     movq $1, -19608(%rbp)
     movq $1, -19616(%rbp)
@@ -10667,7 +10660,6 @@ block_4110:
     movq $1, -19712(%rbp)
     movq $1, -19720(%rbp)
     movq $1, -19728(%rbp)
-    movq $1, %r13
     movq $1, -19736(%rbp)
     movq $1, -19744(%rbp)
     movq $1, -19752(%rbp)
@@ -10678,6 +10670,7 @@ block_4110:
     movq $1, -19792(%rbp)
     movq $1, -19800(%rbp)
     movq $1, -19808(%rbp)
+    movq $1, %r13
     movq $1, -19816(%rbp)
     movq $1, -19824(%rbp)
     movq $1, -19832(%rbp)
@@ -10688,15 +10681,16 @@ block_4110:
     movq $1, -19872(%rbp)
     movq $1, -19880(%rbp)
     movq $1, -19888(%rbp)
+    movq $1, %r12
     movq $1, -19896(%rbp)
     movq $1, -19904(%rbp)
     movq $1, -19912(%rbp)
     movq $1, -19920(%rbp)
-    movq $1, %r12
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4108
     jmp block_4109
 
@@ -10744,63 +10738,63 @@ block_4112:
     movq -20376(%rbp), %rax
     movq %rax, 80(%r11)
     movq -784(%r15), %r11
-    movq %r13, 88(%r11)
-    movq -784(%r15), %r11
     movq -20384(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -784(%r15), %r11
     movq -20392(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
     movq -784(%r15), %r11
     movq -20400(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -784(%r15), %r11
     movq -20408(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
     movq -784(%r15), %r11
     movq -20416(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
+    movq -784(%r15), %r11
+    movq %r14, 128(%r11)
+    movq -784(%r15), %r11
+    movq %r12, 136(%r11)
     movq -784(%r15), %r11
     movq -20424(%rbp), %rax
-    movq %rax, 136(%r11)
-    movq -784(%r15), %r11
-    movq -20432(%rbp), %rax
     movq %rax, 144(%r11)
     movq -784(%r15), %r11
-    movq -20440(%rbp), %rax
+    movq -20432(%rbp), %rax
     movq %rax, 152(%r11)
     movq -784(%r15), %r11
-    movq -20448(%rbp), %rax
+    movq -20440(%rbp), %rax
     movq %rax, 160(%r11)
     movq -784(%r15), %r11
-    movq -20456(%rbp), %rax
+    movq -20448(%rbp), %rax
     movq %rax, 168(%r11)
     movq -784(%r15), %r11
-    movq -20464(%rbp), %rax
+    movq -20456(%rbp), %rax
     movq %rax, 176(%r11)
     movq -784(%r15), %r11
-    movq -20472(%rbp), %rax
+    movq -20464(%rbp), %rax
     movq %rax, 184(%r11)
     movq -784(%r15), %r11
-    movq -20480(%rbp), %rax
+    movq -20472(%rbp), %rax
     movq %rax, 192(%r11)
     movq -784(%r15), %r11
-    movq -20488(%rbp), %rax
+    movq -20480(%rbp), %rax
     movq %rax, 200(%r11)
     movq -784(%r15), %r11
-    movq -20496(%rbp), %rax
+    movq -20488(%rbp), %rax
     movq %rax, 208(%r11)
     movq -784(%r15), %r11
-    movq -20504(%rbp), %rax
+    movq -20496(%rbp), %rax
     movq %rax, 216(%r11)
     movq -784(%r15), %r11
-    movq -20512(%rbp), %rax
+    movq -20504(%rbp), %rax
     movq %rax, 224(%r11)
     movq -784(%r15), %r11
-    movq -20520(%rbp), %rax
+    movq -20512(%rbp), %rax
     movq %rax, 232(%r11)
     movq -784(%r15), %r11
-    movq %r14, 240(%r11)
+    movq -20520(%rbp), %rax
+    movq %rax, 240(%r11)
     movq -784(%r15), %r11
     movq -20528(%rbp), %rax
     movq %rax, 248(%r11)
@@ -10811,40 +10805,40 @@ block_4112:
     movq -20544(%rbp), %rax
     movq %rax, 264(%r11)
     movq -784(%r15), %r11
-    movq -20552(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %r13, 272(%r11)
     movq -784(%r15), %r11
-    movq -20560(%rbp), %rax
+    movq -20552(%rbp), %rax
     movq %rax, 280(%r11)
     movq -784(%r15), %r11
-    movq -20568(%rbp), %rax
+    movq -20560(%rbp), %rax
     movq %rax, 288(%r11)
     movq -784(%r15), %r11
-    movq -20576(%rbp), %rax
+    movq -20568(%rbp), %rax
     movq %rax, 296(%r11)
     movq -784(%r15), %r11
-    movq -20584(%rbp), %rax
+    movq -20576(%rbp), %rax
     movq %rax, 304(%r11)
     movq -784(%r15), %r11
-    movq -20592(%rbp), %rax
+    movq -20584(%rbp), %rax
     movq %rax, 312(%r11)
     movq -784(%r15), %r11
-    movq -20600(%rbp), %rax
+    movq -20592(%rbp), %rax
     movq %rax, 320(%r11)
     movq -784(%r15), %r11
-    movq -20608(%rbp), %rax
+    movq -20600(%rbp), %rax
     movq %rax, 328(%r11)
     movq -784(%r15), %r11
-    movq -20616(%rbp), %rax
+    movq -20608(%rbp), %rax
     movq %rax, 336(%r11)
     movq -784(%r15), %r11
-    movq -20624(%rbp), %rax
+    movq -20616(%rbp), %rax
     movq %rax, 344(%r11)
     movq -784(%r15), %r11
-    movq -20632(%rbp), %rax
+    movq -20624(%rbp), %rax
     movq %rax, 352(%r11)
     movq -784(%r15), %r11
-    movq %r12, 360(%r11)
+    movq -20632(%rbp), %rax
+    movq %rax, 360(%r11)
     movq -784(%r15), %r11
     movq -20640(%rbp), %rax
     movq %rax, 368(%r11)
@@ -10872,17 +10866,17 @@ block_4112:
     movq $1, -19984(%rbp)
     movq $1, -19992(%rbp)
     movq $1, -20000(%rbp)
-    movq $1, %r14
     movq $1, -20008(%rbp)
     movq $1, -20016(%rbp)
+    movq $1, %r13
     movq $1, -20024(%rbp)
+    movq $1, %r12
     movq $1, -20032(%rbp)
     movq $1, -20040(%rbp)
     movq $1, -20048(%rbp)
     movq $1, -20056(%rbp)
     movq $1, -20064(%rbp)
     movq $1, -20072(%rbp)
-    movq $1, %r13
     movq $1, -20080(%rbp)
     movq $1, -20088(%rbp)
     movq $1, -20096(%rbp)
@@ -10905,10 +10899,10 @@ block_4112:
     movq $1, -20232(%rbp)
     movq $1, -20240(%rbp)
     movq $1, -20248(%rbp)
-    movq $1, %r12
     movq $1, -20256(%rbp)
     movq $1, -20264(%rbp)
     movq $1, -20272(%rbp)
+    movq $1, %r14
     movq $1, -20280(%rbp)
     movq $1, -20288(%rbp)
     movq $1, -20296(%rbp)
@@ -10945,42 +10939,42 @@ block_4114:
     movq -20704(%rbp), %rax
     movq %rax, 32(%r11)
     movq -792(%r15), %r11
-    movq -20712(%rbp), %rax
-    movq %rax, 40(%r11)
+    movq %r12, 40(%r11)
     movq -792(%r15), %r11
-    movq -20720(%rbp), %rax
+    movq -20712(%rbp), %rax
     movq %rax, 48(%r11)
     movq -792(%r15), %r11
-    movq -20728(%rbp), %rax
+    movq -20720(%rbp), %rax
     movq %rax, 56(%r11)
     movq -792(%r15), %r11
-    movq -20736(%rbp), %rax
+    movq -20728(%rbp), %rax
     movq %rax, 64(%r11)
     movq -792(%r15), %r11
-    movq -20744(%rbp), %rax
+    movq -20736(%rbp), %rax
     movq %rax, 72(%r11)
     movq -792(%r15), %r11
-    movq -20752(%rbp), %rax
+    movq -20744(%rbp), %rax
     movq %rax, 80(%r11)
     movq -792(%r15), %r11
-    movq -20760(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %r14, 88(%r11)
     movq -792(%r15), %r11
-    movq -20768(%rbp), %rax
+    movq -20752(%rbp), %rax
     movq %rax, 96(%r11)
     movq -792(%r15), %r11
-    movq -20776(%rbp), %rax
+    movq -20760(%rbp), %rax
     movq %rax, 104(%r11)
     movq -792(%r15), %r11
-    movq -20784(%rbp), %rax
+    movq -20768(%rbp), %rax
     movq %rax, 112(%r11)
     movq -792(%r15), %r11
-    movq -20792(%rbp), %rax
+    movq -20776(%rbp), %rax
     movq %rax, 120(%r11)
     movq -792(%r15), %r11
-    movq %r14, 128(%r11)
+    movq -20784(%rbp), %rax
+    movq %rax, 128(%r11)
     movq -792(%r15), %r11
-    movq %r13, 136(%r11)
+    movq -20792(%rbp), %rax
+    movq %rax, 136(%r11)
     movq -792(%r15), %r11
     movq -20800(%rbp), %rax
     movq %rax, 144(%r11)
@@ -10994,16 +10988,16 @@ block_4114:
     movq -20824(%rbp), %rax
     movq %rax, 168(%r11)
     movq -792(%r15), %r11
-    movq %r12, 176(%r11)
-    movq -792(%r15), %r11
     movq -20832(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -792(%r15), %r11
     movq -20840(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -792(%r15), %r11
     movq -20848(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
+    movq -792(%r15), %r11
+    movq %r13, 200(%r11)
     movq -792(%r15), %r11
     movq -20856(%rbp), %rax
     movq %rax, 208(%r11)
@@ -11091,12 +11085,13 @@ block_4114:
     movq $1, -20360(%rbp)
     movq $1, -20368(%rbp)
     movq $1, -20376(%rbp)
-    movq $1, %r13
     movq $1, -20384(%rbp)
     movq $1, -20392(%rbp)
     movq $1, -20400(%rbp)
     movq $1, -20408(%rbp)
     movq $1, -20416(%rbp)
+    movq $1, %r14
+    movq $1, %r12
     movq $1, -20424(%rbp)
     movq $1, -20432(%rbp)
     movq $1, -20440(%rbp)
@@ -11110,10 +11105,10 @@ block_4114:
     movq $1, -20504(%rbp)
     movq $1, -20512(%rbp)
     movq $1, -20520(%rbp)
-    movq $1, %r14
     movq $1, -20528(%rbp)
     movq $1, -20536(%rbp)
     movq $1, -20544(%rbp)
+    movq $1, %r13
     movq $1, -20552(%rbp)
     movq $1, -20560(%rbp)
     movq $1, -20568(%rbp)
@@ -11125,16 +11120,16 @@ block_4114:
     movq $1, -20616(%rbp)
     movq $1, -20624(%rbp)
     movq $1, -20632(%rbp)
-    movq $1, %r12
     movq $1, -20640(%rbp)
     movq $1, -20648(%rbp)
     movq $1, -20656(%rbp)
     movq $1, -20664(%rbp)
     movq $1, -20672(%rbp)
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4112
     jmp block_4113
 
@@ -11164,22 +11159,22 @@ block_4116:
     movq -21080(%rbp), %rax
     movq %rax, 32(%r11)
     movq -800(%r15), %r11
-    movq %r13, 40(%r11)
-    movq -800(%r15), %r11
     movq -21088(%rbp), %rax
-    movq %rax, 48(%r11)
+    movq %rax, 40(%r11)
     movq -800(%r15), %r11
     movq -21096(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %rax, 48(%r11)
     movq -800(%r15), %r11
     movq -21104(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -800(%r15), %r11
     movq -21112(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
     movq -800(%r15), %r11
     movq -21120(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
+    movq -800(%r15), %r11
+    movq %r13, 80(%r11)
     movq -800(%r15), %r11
     movq -21128(%rbp), %rax
     movq %rax, 88(%r11)
@@ -11187,36 +11182,36 @@ block_4116:
     movq -21136(%rbp), %rax
     movq %rax, 96(%r11)
     movq -800(%r15), %r11
-    movq -21144(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %r14, 104(%r11)
     movq -800(%r15), %r11
-    movq -21152(%rbp), %rax
+    movq -21144(%rbp), %rax
     movq %rax, 112(%r11)
     movq -800(%r15), %r11
-    movq -21160(%rbp), %rax
+    movq -21152(%rbp), %rax
     movq %rax, 120(%r11)
     movq -800(%r15), %r11
-    movq -21168(%rbp), %rax
+    movq -21160(%rbp), %rax
     movq %rax, 128(%r11)
     movq -800(%r15), %r11
-    movq -21176(%rbp), %rax
+    movq -21168(%rbp), %rax
     movq %rax, 136(%r11)
     movq -800(%r15), %r11
-    movq -21184(%rbp), %rax
+    movq -21176(%rbp), %rax
     movq %rax, 144(%r11)
     movq -800(%r15), %r11
-    movq %r14, 152(%r11)
+    movq -21184(%rbp), %rax
+    movq %rax, 152(%r11)
+    movq -800(%r15), %r11
+    movq %r12, 160(%r11)
     movq -800(%r15), %r11
     movq -21192(%rbp), %rax
-    movq %rax, 160(%r11)
-    movq -800(%r15), %r11
-    movq -21200(%rbp), %rax
     movq %rax, 168(%r11)
     movq -800(%r15), %r11
-    movq -21208(%rbp), %rax
+    movq -21200(%rbp), %rax
     movq %rax, 176(%r11)
     movq -800(%r15), %r11
-    movq %r12, 184(%r11)
+    movq -21208(%rbp), %rax
+    movq %rax, 184(%r11)
     movq -800(%r15), %r11
     movq -21216(%rbp), %rax
     movq %rax, 192(%r11)
@@ -11304,27 +11299,27 @@ block_4116:
     movq $1, -20688(%rbp)
     movq $1, -20696(%rbp)
     movq $1, -20704(%rbp)
+    movq $1, %r12
     movq $1, -20712(%rbp)
     movq $1, -20720(%rbp)
     movq $1, -20728(%rbp)
     movq $1, -20736(%rbp)
     movq $1, -20744(%rbp)
+    movq $1, %r14
     movq $1, -20752(%rbp)
     movq $1, -20760(%rbp)
     movq $1, -20768(%rbp)
     movq $1, -20776(%rbp)
     movq $1, -20784(%rbp)
     movq $1, -20792(%rbp)
-    movq $1, %r14
-    movq $1, %r13
     movq $1, -20800(%rbp)
     movq $1, -20808(%rbp)
     movq $1, -20816(%rbp)
     movq $1, -20824(%rbp)
-    movq $1, %r12
     movq $1, -20832(%rbp)
     movq $1, -20840(%rbp)
     movq $1, -20848(%rbp)
+    movq $1, %r13
     movq $1, -20856(%rbp)
     movq $1, -20864(%rbp)
     movq $1, -20872(%rbp)
@@ -11351,10 +11346,9 @@ block_4116:
     movq $1, -21040(%rbp)
     movq $1, -21048(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4114
     jmp block_4115
 
@@ -11408,84 +11402,84 @@ block_4118:
     movq -21520(%rbp), %rax
     movq %rax, 96(%r11)
     movq -808(%r15), %r11
-    movq %r13, 104(%r11)
-    movq -808(%r15), %r11
     movq -21528(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -808(%r15), %r11
     movq -21536(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
     movq -808(%r15), %r11
     movq -21544(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -808(%r15), %r11
     movq -21552(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -808(%r15), %r11
     movq -21560(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -808(%r15), %r11
     movq -21568(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -808(%r15), %r11
     movq -21576(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -808(%r15), %r11
     movq -21584(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -808(%r15), %r11
     movq -21592(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -808(%r15), %r11
     movq -21600(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -808(%r15), %r11
     movq -21608(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -808(%r15), %r11
     movq -21616(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
     movq -808(%r15), %r11
     movq -21624(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
     movq -808(%r15), %r11
     movq -21632(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 208(%r11)
     movq -808(%r15), %r11
     movq -21640(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -808(%r15), %r11
     movq -21648(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
+    movq -808(%r15), %r11
+    movq %r14, 232(%r11)
     movq -808(%r15), %r11
     movq -21656(%rbp), %rax
     movq %rax, 240(%r11)
     movq -808(%r15), %r11
-    movq %r14, 248(%r11)
-    movq -808(%r15), %r11
     movq -21664(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 248(%r11)
     movq -808(%r15), %r11
     movq -21672(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 256(%r11)
     movq -808(%r15), %r11
     movq -21680(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -808(%r15), %r11
     movq -21688(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -808(%r15), %r11
     movq -21696(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -808(%r15), %r11
     movq -21704(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -808(%r15), %r11
     movq -21712(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -808(%r15), %r11
     movq -21720(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
+    movq -808(%r15), %r11
+    movq %r12, 312(%r11)
     movq -808(%r15), %r11
     movq -21728(%rbp), %rax
     movq %rax, 320(%r11)
@@ -11517,32 +11511,32 @@ block_4118:
     movq -21800(%rbp), %rax
     movq %rax, 392(%r11)
     movq -808(%r15), %r11
-    movq %r12, 400(%r11)
+    movq %r13, 400(%r11)
     movq -808(%r15), %rax
     movq %rax, -928(%r15)
     movq $1, -21056(%rbp)
     movq $1, -21064(%rbp)
     movq $1, -21072(%rbp)
     movq $1, -21080(%rbp)
-    movq $1, %r13
     movq $1, -21088(%rbp)
     movq $1, -21096(%rbp)
     movq $1, -21104(%rbp)
     movq $1, -21112(%rbp)
     movq $1, -21120(%rbp)
+    movq $1, %r13
     movq $1, -21128(%rbp)
     movq $1, -21136(%rbp)
+    movq $1, %r14
     movq $1, -21144(%rbp)
     movq $1, -21152(%rbp)
     movq $1, -21160(%rbp)
     movq $1, -21168(%rbp)
     movq $1, -21176(%rbp)
     movq $1, -21184(%rbp)
-    movq $1, %r14
+    movq $1, %r12
     movq $1, -21192(%rbp)
     movq $1, -21200(%rbp)
     movq $1, -21208(%rbp)
-    movq $1, %r12
     movq $1, -21216(%rbp)
     movq $1, -21224(%rbp)
     movq $1, -21232(%rbp)
@@ -11610,64 +11604,64 @@ block_4120:
     movq -21848(%rbp), %rax
     movq %rax, 48(%r11)
     movq -816(%r15), %r11
-    movq %r14, 56(%r11)
-    movq -816(%r15), %r11
     movq -21856(%rbp), %rax
-    movq %rax, 64(%r11)
+    movq %rax, 56(%r11)
     movq -816(%r15), %r11
     movq -21864(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %rax, 64(%r11)
     movq -816(%r15), %r11
     movq -21872(%rbp), %rax
-    movq %rax, 80(%r11)
+    movq %rax, 72(%r11)
     movq -816(%r15), %r11
     movq -21880(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 80(%r11)
     movq -816(%r15), %r11
     movq -21888(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 88(%r11)
     movq -816(%r15), %r11
     movq -21896(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 96(%r11)
     movq -816(%r15), %r11
     movq -21904(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 104(%r11)
     movq -816(%r15), %r11
     movq -21912(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
     movq -816(%r15), %r11
     movq -21920(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -816(%r15), %r11
     movq -21928(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -816(%r15), %r11
     movq -21936(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -816(%r15), %r11
     movq -21944(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -816(%r15), %r11
     movq -21952(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -816(%r15), %r11
     movq -21960(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -816(%r15), %r11
     movq -21968(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -816(%r15), %r11
     movq -21976(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -816(%r15), %r11
     movq -21984(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -816(%r15), %r11
     movq -21992(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
     movq -816(%r15), %r11
     movq -22000(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
+    movq -816(%r15), %r11
+    movq %r13, 208(%r11)
     movq -816(%r15), %r11
     movq -22008(%rbp), %rax
     movq %rax, 216(%r11)
@@ -11684,54 +11678,54 @@ block_4120:
     movq -22040(%rbp), %rax
     movq %rax, 248(%r11)
     movq -816(%r15), %r11
-    movq %r13, 256(%r11)
-    movq -816(%r15), %r11
     movq -22048(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 256(%r11)
     movq -816(%r15), %r11
     movq -22056(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -816(%r15), %r11
     movq -22064(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -816(%r15), %r11
-    movq %r12, 288(%r11)
+    movq %r14, 280(%r11)
     movq -816(%r15), %r11
     movq -22072(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -816(%r15), %r11
     movq -22080(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -816(%r15), %r11
     movq -22088(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -816(%r15), %r11
     movq -22096(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -816(%r15), %r11
     movq -22104(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -816(%r15), %r11
     movq -22112(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -816(%r15), %r11
     movq -22120(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -816(%r15), %r11
     movq -22128(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
     movq -816(%r15), %r11
     movq -22136(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
     movq -816(%r15), %r11
     movq -22144(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 360(%r11)
     movq -816(%r15), %r11
     movq -22152(%rbp), %rax
-    movq %rax, 376(%r11)
+    movq %rax, 368(%r11)
     movq -816(%r15), %r11
     movq -22160(%rbp), %rax
-    movq %rax, 384(%r11)
+    movq %rax, 376(%r11)
+    movq -816(%r15), %r11
+    movq %r12, 384(%r11)
     movq -816(%r15), %r11
     movq -22168(%rbp), %rax
     movq %rax, 392(%r11)
@@ -11752,7 +11746,6 @@ block_4120:
     movq $1, -21504(%rbp)
     movq $1, -21512(%rbp)
     movq $1, -21520(%rbp)
-    movq $1, %r13
     movq $1, -21528(%rbp)
     movq $1, -21536(%rbp)
     movq $1, -21544(%rbp)
@@ -11769,8 +11762,8 @@ block_4120:
     movq $1, -21632(%rbp)
     movq $1, -21640(%rbp)
     movq $1, -21648(%rbp)
-    movq $1, -21656(%rbp)
     movq $1, %r14
+    movq $1, -21656(%rbp)
     movq $1, -21664(%rbp)
     movq $1, -21672(%rbp)
     movq $1, -21680(%rbp)
@@ -11779,6 +11772,7 @@ block_4120:
     movq $1, -21704(%rbp)
     movq $1, -21712(%rbp)
     movq $1, -21720(%rbp)
+    movq $1, %r12
     movq $1, -21728(%rbp)
     movq $1, -21736(%rbp)
     movq $1, -21744(%rbp)
@@ -11789,7 +11783,7 @@ block_4120:
     movq $1, -21784(%rbp)
     movq $1, -21792(%rbp)
     movq $1, -21800(%rbp)
-    movq $1, %r12
+    movq $1, %r13
     movq free_ptr(%rip), %rbx
     movq %rbx, %rcx
     addq $408, %rcx
@@ -11836,119 +11830,119 @@ block_4122:
     movq -22240(%rbp), %rax
     movq %rax, 64(%r11)
     movq -824(%r15), %r11
-    movq -22248(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %r13, 72(%r11)
     movq -824(%r15), %r11
-    movq -22256(%rbp), %rax
+    movq -22248(%rbp), %rax
     movq %rax, 80(%r11)
     movq -824(%r15), %r11
-    movq -22264(%rbp), %rax
+    movq -22256(%rbp), %rax
     movq %rax, 88(%r11)
     movq -824(%r15), %r11
-    movq -22272(%rbp), %rax
+    movq -22264(%rbp), %rax
     movq %rax, 96(%r11)
     movq -824(%r15), %r11
-    movq %r14, 104(%r11)
+    movq -22272(%rbp), %rax
+    movq %rax, 104(%r11)
     movq -824(%r15), %r11
     movq -22280(%rbp), %rax
     movq %rax, 112(%r11)
     movq -824(%r15), %r11
-    movq %r13, 120(%r11)
-    movq -824(%r15), %r11
     movq -22288(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -824(%r15), %r11
     movq -22296(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -824(%r15), %r11
     movq -22304(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -824(%r15), %r11
     movq -22312(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -824(%r15), %r11
     movq -22320(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
     movq -824(%r15), %r11
     movq -22328(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %rax, 160(%r11)
     movq -824(%r15), %r11
     movq -22336(%rbp), %rax
-    movq %rax, 176(%r11)
+    movq %rax, 168(%r11)
     movq -824(%r15), %r11
     movq -22344(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 176(%r11)
     movq -824(%r15), %r11
     movq -22352(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 184(%r11)
     movq -824(%r15), %r11
     movq -22360(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 192(%r11)
     movq -824(%r15), %r11
     movq -22368(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 200(%r11)
     movq -824(%r15), %r11
     movq -22376(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 208(%r11)
     movq -824(%r15), %r11
     movq -22384(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 216(%r11)
     movq -824(%r15), %r11
     movq -22392(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 224(%r11)
     movq -824(%r15), %r11
     movq -22400(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 232(%r11)
     movq -824(%r15), %r11
     movq -22408(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 240(%r11)
     movq -824(%r15), %r11
     movq -22416(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 248(%r11)
     movq -824(%r15), %r11
     movq -22424(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 256(%r11)
     movq -824(%r15), %r11
     movq -22432(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 264(%r11)
     movq -824(%r15), %r11
     movq -22440(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
+    movq -824(%r15), %r11
+    movq %r14, 280(%r11)
+    movq -824(%r15), %r11
+    movq %r12, 288(%r11)
     movq -824(%r15), %r11
     movq -22448(%rbp), %rax
-    movq %rax, 288(%r11)
-    movq -824(%r15), %r11
-    movq -22456(%rbp), %rax
     movq %rax, 296(%r11)
     movq -824(%r15), %r11
-    movq -22464(%rbp), %rax
+    movq -22456(%rbp), %rax
     movq %rax, 304(%r11)
     movq -824(%r15), %r11
-    movq -22472(%rbp), %rax
+    movq -22464(%rbp), %rax
     movq %rax, 312(%r11)
     movq -824(%r15), %r11
-    movq -22480(%rbp), %rax
+    movq -22472(%rbp), %rax
     movq %rax, 320(%r11)
     movq -824(%r15), %r11
-    movq -22488(%rbp), %rax
+    movq -22480(%rbp), %rax
     movq %rax, 328(%r11)
     movq -824(%r15), %r11
-    movq -22496(%rbp), %rax
+    movq -22488(%rbp), %rax
     movq %rax, 336(%r11)
     movq -824(%r15), %r11
-    movq -22504(%rbp), %rax
+    movq -22496(%rbp), %rax
     movq %rax, 344(%r11)
     movq -824(%r15), %r11
-    movq -22512(%rbp), %rax
+    movq -22504(%rbp), %rax
     movq %rax, 352(%r11)
     movq -824(%r15), %r11
-    movq -22520(%rbp), %rax
+    movq -22512(%rbp), %rax
     movq %rax, 360(%r11)
     movq -824(%r15), %r11
-    movq -22528(%rbp), %rax
+    movq -22520(%rbp), %rax
     movq %rax, 368(%r11)
     movq -824(%r15), %r11
-    movq %r12, 376(%r11)
+    movq -22528(%rbp), %rax
+    movq %rax, 376(%r11)
     movq -824(%r15), %r11
     movq -22536(%rbp), %rax
     movq %rax, 384(%r11)
@@ -11966,7 +11960,6 @@ block_4122:
     movq $1, -21832(%rbp)
     movq $1, -21840(%rbp)
     movq $1, -21848(%rbp)
-    movq $1, %r14
     movq $1, -21856(%rbp)
     movq $1, -21864(%rbp)
     movq $1, -21872(%rbp)
@@ -11986,16 +11979,16 @@ block_4122:
     movq $1, -21984(%rbp)
     movq $1, -21992(%rbp)
     movq $1, -22000(%rbp)
+    movq $1, %r13
     movq $1, -22008(%rbp)
     movq $1, -22016(%rbp)
     movq $1, -22024(%rbp)
     movq $1, -22032(%rbp)
     movq $1, -22040(%rbp)
-    movq $1, %r13
     movq $1, -22048(%rbp)
     movq $1, -22056(%rbp)
     movq $1, -22064(%rbp)
-    movq $1, %r12
+    movq $1, %r14
     movq $1, -22072(%rbp)
     movq $1, -22080(%rbp)
     movq $1, -22088(%rbp)
@@ -12008,6 +12001,7 @@ block_4122:
     movq $1, -22144(%rbp)
     movq $1, -22152(%rbp)
     movq $1, -22160(%rbp)
+    movq $1, %r12
     movq $1, -22168(%rbp)
     movq $1, -22176(%rbp)
     movq free_ptr(%rip), %rbx
@@ -12070,25 +12064,25 @@ block_4124:
     movq -22656(%rbp), %rax
     movq %rax, 104(%r11)
     movq -832(%r15), %r11
-    movq %r13, 112(%r11)
-    movq -832(%r15), %r11
     movq -22664(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 112(%r11)
     movq -832(%r15), %r11
     movq -22672(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 120(%r11)
     movq -832(%r15), %r11
     movq -22680(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 128(%r11)
     movq -832(%r15), %r11
     movq -22688(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 136(%r11)
     movq -832(%r15), %r11
     movq -22696(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 144(%r11)
     movq -832(%r15), %r11
     movq -22704(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 152(%r11)
+    movq -832(%r15), %r11
+    movq %r12, 160(%r11)
     movq -832(%r15), %r11
     movq -22712(%rbp), %rax
     movq %rax, 168(%r11)
@@ -12102,19 +12096,19 @@ block_4124:
     movq -22736(%rbp), %rax
     movq %rax, 192(%r11)
     movq -832(%r15), %r11
-    movq -22744(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %r14, 200(%r11)
     movq -832(%r15), %r11
-    movq -22752(%rbp), %rax
+    movq -22744(%rbp), %rax
     movq %rax, 208(%r11)
     movq -832(%r15), %r11
-    movq -22760(%rbp), %rax
+    movq -22752(%rbp), %rax
     movq %rax, 216(%r11)
     movq -832(%r15), %r11
-    movq -22768(%rbp), %rax
+    movq -22760(%rbp), %rax
     movq %rax, 224(%r11)
     movq -832(%r15), %r11
-    movq %r14, 232(%r11)
+    movq -22768(%rbp), %rax
+    movq %rax, 232(%r11)
     movq -832(%r15), %r11
     movq -22776(%rbp), %rax
     movq %rax, 240(%r11)
@@ -12131,31 +12125,31 @@ block_4124:
     movq -22808(%rbp), %rax
     movq %rax, 272(%r11)
     movq -832(%r15), %r11
-    movq %r12, 280(%r11)
-    movq -832(%r15), %r11
     movq -22816(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -832(%r15), %r11
     movq -22824(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -832(%r15), %r11
     movq -22832(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -832(%r15), %r11
     movq -22840(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -832(%r15), %r11
     movq -22848(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -832(%r15), %r11
     movq -22856(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -832(%r15), %r11
     movq -22864(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -832(%r15), %r11
     movq -22872(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
+    movq -832(%r15), %r11
+    movq %r13, 344(%r11)
     movq -832(%r15), %r11
     movq -22880(%rbp), %rax
     movq %rax, 352(%r11)
@@ -12187,13 +12181,12 @@ block_4124:
     movq $1, -22224(%rbp)
     movq $1, -22232(%rbp)
     movq $1, -22240(%rbp)
+    movq $1, %r13
     movq $1, -22248(%rbp)
     movq $1, -22256(%rbp)
     movq $1, -22264(%rbp)
     movq $1, -22272(%rbp)
-    movq $1, %r14
     movq $1, -22280(%rbp)
-    movq $1, %r13
     movq $1, -22288(%rbp)
     movq $1, -22296(%rbp)
     movq $1, -22304(%rbp)
@@ -12214,6 +12207,8 @@ block_4124:
     movq $1, -22424(%rbp)
     movq $1, -22432(%rbp)
     movq $1, -22440(%rbp)
+    movq $1, %r14
+    movq $1, %r12
     movq $1, -22448(%rbp)
     movq $1, -22456(%rbp)
     movq $1, -22464(%rbp)
@@ -12225,7 +12220,6 @@ block_4124:
     movq $1, -22512(%rbp)
     movq $1, -22520(%rbp)
     movq $1, -22528(%rbp)
-    movq $1, %r12
     movq $1, -22536(%rbp)
     movq $1, -22544(%rbp)
     movq $1, -22552(%rbp)
@@ -12274,110 +12268,110 @@ block_4126:
     movq -22992(%rbp), %rax
     movq %rax, 64(%r11)
     movq -840(%r15), %r11
-    movq %r13, 72(%r11)
-    movq -840(%r15), %r11
-    movq %r12, 80(%r11)
-    movq -840(%r15), %r11
     movq -23000(%rbp), %rax
-    movq %rax, 88(%r11)
+    movq %rax, 72(%r11)
     movq -840(%r15), %r11
     movq -23008(%rbp), %rax
-    movq %rax, 96(%r11)
+    movq %rax, 80(%r11)
     movq -840(%r15), %r11
     movq -23016(%rbp), %rax
-    movq %rax, 104(%r11)
+    movq %rax, 88(%r11)
     movq -840(%r15), %r11
     movq -23024(%rbp), %rax
-    movq %rax, 112(%r11)
+    movq %rax, 96(%r11)
     movq -840(%r15), %r11
     movq -23032(%rbp), %rax
-    movq %rax, 120(%r11)
+    movq %rax, 104(%r11)
     movq -840(%r15), %r11
     movq -23040(%rbp), %rax
-    movq %rax, 128(%r11)
+    movq %rax, 112(%r11)
     movq -840(%r15), %r11
     movq -23048(%rbp), %rax
-    movq %rax, 136(%r11)
+    movq %rax, 120(%r11)
     movq -840(%r15), %r11
     movq -23056(%rbp), %rax
-    movq %rax, 144(%r11)
+    movq %rax, 128(%r11)
     movq -840(%r15), %r11
     movq -23064(%rbp), %rax
-    movq %rax, 152(%r11)
+    movq %rax, 136(%r11)
     movq -840(%r15), %r11
     movq -23072(%rbp), %rax
-    movq %rax, 160(%r11)
+    movq %rax, 144(%r11)
     movq -840(%r15), %r11
     movq -23080(%rbp), %rax
-    movq %rax, 168(%r11)
-    movq -840(%r15), %r11
-    movq %r14, 176(%r11)
+    movq %rax, 152(%r11)
     movq -840(%r15), %r11
     movq -23088(%rbp), %rax
-    movq %rax, 184(%r11)
+    movq %rax, 160(%r11)
     movq -840(%r15), %r11
     movq -23096(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %rax, 168(%r11)
     movq -840(%r15), %r11
     movq -23104(%rbp), %rax
-    movq %rax, 200(%r11)
+    movq %rax, 176(%r11)
     movq -840(%r15), %r11
     movq -23112(%rbp), %rax
-    movq %rax, 208(%r11)
+    movq %rax, 184(%r11)
     movq -840(%r15), %r11
     movq -23120(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %rax, 192(%r11)
     movq -840(%r15), %r11
     movq -23128(%rbp), %rax
-    movq %rax, 224(%r11)
+    movq %rax, 200(%r11)
     movq -840(%r15), %r11
     movq -23136(%rbp), %rax
-    movq %rax, 232(%r11)
+    movq %rax, 208(%r11)
     movq -840(%r15), %r11
     movq -23144(%rbp), %rax
-    movq %rax, 240(%r11)
+    movq %rax, 216(%r11)
     movq -840(%r15), %r11
     movq -23152(%rbp), %rax
-    movq %rax, 248(%r11)
+    movq %rax, 224(%r11)
+    movq -840(%r15), %r11
+    movq %r12, 232(%r11)
     movq -840(%r15), %r11
     movq -23160(%rbp), %rax
-    movq %rax, 256(%r11)
+    movq %rax, 240(%r11)
     movq -840(%r15), %r11
     movq -23168(%rbp), %rax
-    movq %rax, 264(%r11)
+    movq %rax, 248(%r11)
     movq -840(%r15), %r11
     movq -23176(%rbp), %rax
-    movq %rax, 272(%r11)
+    movq %rax, 256(%r11)
+    movq -840(%r15), %r11
+    movq %r13, 264(%r11)
     movq -840(%r15), %r11
     movq -23184(%rbp), %rax
-    movq %rax, 280(%r11)
+    movq %rax, 272(%r11)
     movq -840(%r15), %r11
     movq -23192(%rbp), %rax
-    movq %rax, 288(%r11)
+    movq %rax, 280(%r11)
     movq -840(%r15), %r11
     movq -23200(%rbp), %rax
-    movq %rax, 296(%r11)
+    movq %rax, 288(%r11)
     movq -840(%r15), %r11
     movq -23208(%rbp), %rax
-    movq %rax, 304(%r11)
+    movq %rax, 296(%r11)
     movq -840(%r15), %r11
     movq -23216(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -840(%r15), %r11
     movq -23224(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -840(%r15), %r11
     movq -23232(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -840(%r15), %r11
     movq -23240(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -840(%r15), %r11
     movq -23248(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -840(%r15), %r11
     movq -23256(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
+    movq -840(%r15), %r11
+    movq %r14, 352(%r11)
     movq -840(%r15), %r11
     movq -23264(%rbp), %rax
     movq %rax, 360(%r11)
@@ -12411,28 +12405,27 @@ block_4126:
     movq $1, -22640(%rbp)
     movq $1, -22648(%rbp)
     movq $1, -22656(%rbp)
-    movq $1, %r13
     movq $1, -22664(%rbp)
     movq $1, -22672(%rbp)
     movq $1, -22680(%rbp)
     movq $1, -22688(%rbp)
     movq $1, -22696(%rbp)
     movq $1, -22704(%rbp)
+    movq $1, %r12
     movq $1, -22712(%rbp)
     movq $1, -22720(%rbp)
     movq $1, -22728(%rbp)
     movq $1, -22736(%rbp)
+    movq $1, %r14
     movq $1, -22744(%rbp)
     movq $1, -22752(%rbp)
     movq $1, -22760(%rbp)
     movq $1, -22768(%rbp)
-    movq $1, %r14
     movq $1, -22776(%rbp)
     movq $1, -22784(%rbp)
     movq $1, -22792(%rbp)
     movq $1, -22800(%rbp)
     movq $1, -22808(%rbp)
-    movq $1, %r12
     movq $1, -22816(%rbp)
     movq $1, -22824(%rbp)
     movq $1, -22832(%rbp)
@@ -12441,6 +12434,7 @@ block_4126:
     movq $1, -22856(%rbp)
     movq $1, -22864(%rbp)
     movq $1, -22872(%rbp)
+    movq $1, %r13
     movq $1, -22880(%rbp)
     movq $1, -22888(%rbp)
     movq $1, -22896(%rbp)
@@ -12449,10 +12443,9 @@ block_4126:
     movq $1, -22920(%rbp)
     movq $1, -22928(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4124
     jmp block_4125
 
@@ -12470,22 +12463,22 @@ block_4128:
     movq $101, 0(%r11)
     movq %r11, -848(%r15)
     movq -848(%r15), %r11
-    movq -23312(%rbp), %rax
-    movq %rax, 8(%r11)
+    movq %r14, 8(%r11)
     movq -848(%r15), %r11
-    movq -23320(%rbp), %rax
+    movq -23312(%rbp), %rax
     movq %rax, 16(%r11)
     movq -848(%r15), %r11
-    movq -23328(%rbp), %rax
+    movq -23320(%rbp), %rax
     movq %rax, 24(%r11)
     movq -848(%r15), %r11
-    movq -23336(%rbp), %rax
+    movq -23328(%rbp), %rax
     movq %rax, 32(%r11)
     movq -848(%r15), %r11
-    movq -23344(%rbp), %rax
+    movq -23336(%rbp), %rax
     movq %rax, 40(%r11)
     movq -848(%r15), %r11
-    movq %r13, 48(%r11)
+    movq -23344(%rbp), %rax
+    movq %rax, 48(%r11)
     movq -848(%r15), %r11
     movq -23352(%rbp), %rax
     movq %rax, 56(%r11)
@@ -12579,34 +12572,34 @@ block_4128:
     movq -23584(%rbp), %rax
     movq %rax, 296(%r11)
     movq -848(%r15), %r11
-    movq %r14, 304(%r11)
-    movq -848(%r15), %r11
     movq -23592(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %rax, 304(%r11)
     movq -848(%r15), %r11
     movq -23600(%rbp), %rax
-    movq %rax, 320(%r11)
+    movq %rax, 312(%r11)
     movq -848(%r15), %r11
     movq -23608(%rbp), %rax
-    movq %rax, 328(%r11)
+    movq %rax, 320(%r11)
     movq -848(%r15), %r11
     movq -23616(%rbp), %rax
-    movq %rax, 336(%r11)
+    movq %rax, 328(%r11)
     movq -848(%r15), %r11
     movq -23624(%rbp), %rax
-    movq %rax, 344(%r11)
+    movq %rax, 336(%r11)
     movq -848(%r15), %r11
     movq -23632(%rbp), %rax
-    movq %rax, 352(%r11)
+    movq %rax, 344(%r11)
     movq -848(%r15), %r11
     movq -23640(%rbp), %rax
-    movq %rax, 360(%r11)
+    movq %rax, 352(%r11)
     movq -848(%r15), %r11
     movq -23648(%rbp), %rax
-    movq %rax, 368(%r11)
+    movq %rax, 360(%r11)
     movq -848(%r15), %r11
     movq -23656(%rbp), %rax
-    movq %rax, 376(%r11)
+    movq %rax, 368(%r11)
+    movq -848(%r15), %r11
+    movq %r13, 376(%r11)
     movq -848(%r15), %r11
     movq -23664(%rbp), %rax
     movq %rax, 384(%r11)
@@ -12626,8 +12619,6 @@ block_4128:
     movq $1, -22976(%rbp)
     movq $1, -22984(%rbp)
     movq $1, -22992(%rbp)
-    movq $1, %r13
-    movq $1, %r12
     movq $1, -23000(%rbp)
     movq $1, -23008(%rbp)
     movq $1, -23016(%rbp)
@@ -12639,7 +12630,6 @@ block_4128:
     movq $1, -23064(%rbp)
     movq $1, -23072(%rbp)
     movq $1, -23080(%rbp)
-    movq $1, %r14
     movq $1, -23088(%rbp)
     movq $1, -23096(%rbp)
     movq $1, -23104(%rbp)
@@ -12649,9 +12639,11 @@ block_4128:
     movq $1, -23136(%rbp)
     movq $1, -23144(%rbp)
     movq $1, -23152(%rbp)
+    movq $1, %r12
     movq $1, -23160(%rbp)
     movq $1, -23168(%rbp)
     movq $1, -23176(%rbp)
+    movq $1, %r13
     movq $1, -23184(%rbp)
     movq $1, -23192(%rbp)
     movq $1, -23200(%rbp)
@@ -12662,6 +12654,7 @@ block_4128:
     movq $1, -23240(%rbp)
     movq $1, -23248(%rbp)
     movq $1, -23256(%rbp)
+    movq $1, %r14
     movq $1, -23264(%rbp)
     movq $1, -23272(%rbp)
     movq $1, -23280(%rbp)
@@ -12669,9 +12662,10 @@ block_4128:
     movq $1, -23296(%rbp)
     movq $1, -23304(%rbp)
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4126
     jmp block_4127
 
@@ -12707,25 +12701,25 @@ block_4130:
     movq -23728(%rbp), %rax
     movq %rax, 48(%r11)
     movq -856(%r15), %r11
-    movq -23736(%rbp), %rax
-    movq %rax, 56(%r11)
+    movq %r12, 56(%r11)
     movq -856(%r15), %r11
-    movq -23744(%rbp), %rax
+    movq -23736(%rbp), %rax
     movq %rax, 64(%r11)
     movq -856(%r15), %r11
-    movq -23752(%rbp), %rax
+    movq -23744(%rbp), %rax
     movq %rax, 72(%r11)
     movq -856(%r15), %r11
-    movq -23760(%rbp), %rax
+    movq -23752(%rbp), %rax
     movq %rax, 80(%r11)
     movq -856(%r15), %r11
-    movq -23768(%rbp), %rax
+    movq -23760(%rbp), %rax
     movq %rax, 88(%r11)
     movq -856(%r15), %r11
-    movq -23776(%rbp), %rax
+    movq -23768(%rbp), %rax
     movq %rax, 96(%r11)
     movq -856(%r15), %r11
-    movq %r14, 104(%r11)
+    movq -23776(%rbp), %rax
+    movq %rax, 104(%r11)
     movq -856(%r15), %r11
     movq -23784(%rbp), %rax
     movq %rax, 112(%r11)
@@ -12757,92 +12751,92 @@ block_4130:
     movq -23856(%rbp), %rax
     movq %rax, 184(%r11)
     movq -856(%r15), %r11
-    movq -23864(%rbp), %rax
-    movq %rax, 192(%r11)
+    movq %r13, 192(%r11)
     movq -856(%r15), %r11
-    movq -23872(%rbp), %rax
+    movq -23864(%rbp), %rax
     movq %rax, 200(%r11)
     movq -856(%r15), %r11
-    movq -23880(%rbp), %rax
+    movq -23872(%rbp), %rax
     movq %rax, 208(%r11)
     movq -856(%r15), %r11
-    movq -23888(%rbp), %rax
+    movq -23880(%rbp), %rax
     movq %rax, 216(%r11)
     movq -856(%r15), %r11
-    movq -23896(%rbp), %rax
+    movq -23888(%rbp), %rax
     movq %rax, 224(%r11)
     movq -856(%r15), %r11
-    movq -23904(%rbp), %rax
+    movq -23896(%rbp), %rax
     movq %rax, 232(%r11)
     movq -856(%r15), %r11
-    movq -23912(%rbp), %rax
+    movq -23904(%rbp), %rax
     movq %rax, 240(%r11)
     movq -856(%r15), %r11
-    movq -23920(%rbp), %rax
+    movq -23912(%rbp), %rax
     movq %rax, 248(%r11)
     movq -856(%r15), %r11
-    movq -23928(%rbp), %rax
+    movq -23920(%rbp), %rax
     movq %rax, 256(%r11)
     movq -856(%r15), %r11
-    movq -23936(%rbp), %rax
+    movq -23928(%rbp), %rax
     movq %rax, 264(%r11)
     movq -856(%r15), %r11
-    movq -23944(%rbp), %rax
+    movq -23936(%rbp), %rax
     movq %rax, 272(%r11)
     movq -856(%r15), %r11
-    movq -23952(%rbp), %rax
+    movq -23944(%rbp), %rax
     movq %rax, 280(%r11)
     movq -856(%r15), %r11
-    movq -23960(%rbp), %rax
+    movq -23952(%rbp), %rax
     movq %rax, 288(%r11)
     movq -856(%r15), %r11
-    movq -23968(%rbp), %rax
+    movq -23960(%rbp), %rax
     movq %rax, 296(%r11)
     movq -856(%r15), %r11
-    movq -23976(%rbp), %rax
+    movq -23968(%rbp), %rax
     movq %rax, 304(%r11)
     movq -856(%r15), %r11
-    movq -23984(%rbp), %rax
-    movq %rax, 312(%r11)
+    movq %r14, 312(%r11)
     movq -856(%r15), %r11
-    movq -23992(%rbp), %rax
+    movq -23976(%rbp), %rax
     movq %rax, 320(%r11)
     movq -856(%r15), %r11
-    movq -24000(%rbp), %rax
+    movq -23984(%rbp), %rax
     movq %rax, 328(%r11)
     movq -856(%r15), %r11
-    movq -24008(%rbp), %rax
+    movq -23992(%rbp), %rax
     movq %rax, 336(%r11)
     movq -856(%r15), %r11
-    movq -24016(%rbp), %rax
+    movq -24000(%rbp), %rax
     movq %rax, 344(%r11)
     movq -856(%r15), %r11
-    movq %r12, 352(%r11)
+    movq -24008(%rbp), %rax
+    movq %rax, 352(%r11)
     movq -856(%r15), %r11
-    movq -24024(%rbp), %rax
+    movq -24016(%rbp), %rax
     movq %rax, 360(%r11)
     movq -856(%r15), %r11
-    movq -24032(%rbp), %rax
+    movq -24024(%rbp), %rax
     movq %rax, 368(%r11)
     movq -856(%r15), %r11
-    movq -24040(%rbp), %rax
+    movq -24032(%rbp), %rax
     movq %rax, 376(%r11)
     movq -856(%r15), %r11
-    movq -24048(%rbp), %rax
+    movq -24040(%rbp), %rax
     movq %rax, 384(%r11)
     movq -856(%r15), %r11
-    movq %r13, 392(%r11)
+    movq -24048(%rbp), %rax
+    movq %rax, 392(%r11)
     movq -856(%r15), %r11
     movq -24056(%rbp), %rax
     movq %rax, 400(%r11)
     movq -856(%r15), %rax
     movq %rax, -880(%r15)
+    movq $1, %r14
     movq $1, -23312(%rbp)
     movq $1, -23320(%rbp)
     movq $1, -23328(%rbp)
     movq $1, -23336(%rbp)
     movq $1, -23344(%rbp)
-    movq $1, %r13
     movq $1, -23352(%rbp)
     movq $1, -23360(%rbp)
     movq $1, -23368(%rbp)
@@ -12874,7 +12868,6 @@ block_4130:
     movq $1, -23568(%rbp)
     movq $1, -23576(%rbp)
     movq $1, -23584(%rbp)
-    movq $1, %r14
     movq $1, -23592(%rbp)
     movq $1, -23600(%rbp)
     movq $1, -23608(%rbp)
@@ -12884,13 +12877,15 @@ block_4130:
     movq $1, -23640(%rbp)
     movq $1, -23648(%rbp)
     movq $1, -23656(%rbp)
+    movq $1, %r13
     movq $1, -23664(%rbp)
     movq $1, -23672(%rbp)
     movq $1, -23680(%rbp)
     movq free_ptr(%rip), %rbx
-    addq $408, %rbx
-    movq fromspace_end(%rip), %rcx
-    cmpq %rcx, %rbx
+    movq %rbx, %rcx
+    addq $408, %rcx
+    movq fromspace_end(%rip), %rbx
+    cmpq %rbx, %rcx
     jl block_4128
     jmp block_4129
 
@@ -12932,28 +12927,28 @@ block_4132:
     movq -24120(%rbp), %rax
     movq %rax, 64(%r11)
     movq -864(%r15), %r11
-    movq -24128(%rbp), %rax
-    movq %rax, 72(%r11)
+    movq %r13, 72(%r11)
     movq -864(%r15), %r11
-    movq -24136(%rbp), %rax
+    movq -24128(%rbp), %rax
     movq %rax, 80(%r11)
     movq -864(%r15), %r11
-    movq -24144(%rbp), %rax
+    movq -24136(%rbp), %rax
     movq %rax, 88(%r11)
     movq -864(%r15), %r11
-    movq -24152(%rbp), %rax
+    movq -24144(%rbp), %rax
     movq %rax, 96(%r11)
     movq -864(%r15), %r11
-    movq -24160(%rbp), %rax
+    movq -24152(%rbp), %rax
     movq %rax, 104(%r11)
     movq -864(%r15), %r11
-    movq -24168(%rbp), %rax
+    movq -24160(%rbp), %rax
     movq %rax, 112(%r11)
     movq -864(%r15), %r11
-    movq -24176(%rbp), %rax
+    movq -24168(%rbp), %rax
     movq %rax, 120(%r11)
     movq -864(%r15), %r11
-    movq %r12, 128(%r11)
+    movq -24176(%rbp), %rax
+    movq %rax, 128(%r11)
     movq -864(%r15), %r11
     movq -24184(%rbp), %rax
     movq %rax, 136(%r11)
@@ -12967,87 +12962,87 @@ block_4132:
     movq -24208(%rbp), %rax
     movq %rax, 160(%r11)
     movq -864(%r15), %r11
-    movq -24216(%rbp), %rax
-    movq %rax, 168(%r11)
+    movq %r14, 168(%r11)
     movq -864(%r15), %r11
-    movq -24224(%rbp), %rax
+    movq -24216(%rbp), %rax
     movq %rax, 176(%r11)
     movq -864(%r15), %r11
-    movq -24232(%rbp), %rax
+    movq -24224(%rbp), %rax
     movq %rax, 184(%r11)
     movq -864(%r15), %r11
-    movq -24240(%rbp), %rax
+    movq -24232(%rbp), %rax
     movq %rax, 192(%r11)
     movq -864(%r15), %r11
-    movq -24248(%rbp), %rax
+    movq -24240(%rbp), %rax
     movq %rax, 200(%r11)
     movq -864(%r15), %r11
-    movq -24256(%rbp), %rax
+    movq -24248(%rbp), %rax
     movq %rax, 208(%r11)
     movq -864(%r15), %r11
-    movq -24264(%rbp), %rax
-    movq %rax, 216(%r11)
+    movq %r12, 216(%r11)
     movq -864(%r15), %r11
-    movq -24272(%rbp), %rax
+    movq -24256(%rbp), %rax
     movq %rax, 224(%r11)
     movq -864(%r15), %r11
-    movq -24280(%rbp), %rax
+    movq -24264(%rbp), %rax
     movq %rax, 232(%r11)
     movq -864(%r15), %r11
-    movq -24288(%rbp), %rax
+    movq -24272(%rbp), %rax
     movq %rax, 240(%r11)
     movq -864(%r15), %r11
-    movq -24296(%rbp), %rax
+    movq -24280(%rbp), %rax
     movq %rax, 248(%r11)
     movq -864(%r15), %r11
-    movq -24304(%rbp), %rax
+    movq -24288(%rbp), %rax
     movq %rax, 256(%r11)
     movq -864(%r15), %r11
-    movq -24312(%rbp), %rax
+    movq -24296(%rbp), %rax
     movq %rax, 264(%r11)
     movq -864(%r15), %r11
-    movq -24320(%rbp), %rax
+    movq -24304(%rbp), %rax
     movq %rax, 272(%r11)
     movq -864(%r15), %r11
-    movq -24328(%rbp), %rax
+    movq -24312(%rbp), %rax
     movq %rax, 280(%r11)
     movq -864(%r15), %r11
-    movq -24336(%rbp), %rax
+    movq -24320(%rbp), %rax
     movq %rax, 288(%r11)
     movq -864(%r15), %r11
-    movq %r13, 296(%r11)
+    movq -24328(%rbp), %rax
+    movq %rax, 296(%r11)
     movq -864(%r15), %r11
-    movq -24344(%rbp), %rax
+    movq -24336(%rbp), %rax
     movq %rax, 304(%r11)
     movq -864(%r15), %r11
-    movq -24352(%rbp), %rax
+    movq -24344(%rbp), %rax
     movq %rax, 312(%r11)
     movq -864(%r15), %r11
-    movq -24360(%rbp), %rax
+    movq -24352(%rbp), %rax
     movq %rax, 320(%r11)
     movq -864(%r15), %r11
-    movq -24368(%rbp), %rax
+    movq -24360(%rbp), %rax
     movq %rax, 328(%r11)
     movq -864(%r15), %r11
-    movq -24376(%rbp), %rax
+    movq -24368(%rbp), %rax
     movq %rax, 336(%r11)
     movq -864(%r15), %r11
-    movq -24384(%rbp), %rax
+    movq -24376(%rbp), %rax
     movq %rax, 344(%r11)
     movq -864(%r15), %r11
-    movq -24392(%rbp), %rax
+    movq -24384(%rbp), %rax
     movq %rax, 352(%r11)
     movq -864(%r15), %r11
-    movq -24400(%rbp), %rax
+    movq -24392(%rbp), %rax
     movq %rax, 360(%r11)
     movq -864(%r15), %r11
-    movq -24408(%rbp), %rax
+    movq -24400(%rbp), %rax
     movq %rax, 368(%r11)
     movq -864(%r15), %r11
-    movq -24416(%rbp), %rax
+    movq -24408(%rbp), %rax
     movq %rax, 376(%r11)
     movq -864(%r15), %r11
-    movq %r14, 384(%r11)
+    movq -24416(%rbp), %rax
+    movq %rax, 384(%r11)
     movq -864(%r15), %r11
     movq -24424(%rbp), %rax
     movq %rax, 392(%r11)
@@ -13062,13 +13057,13 @@ block_4132:
     movq $1, -23712(%rbp)
     movq $1, -23720(%rbp)
     movq $1, -23728(%rbp)
+    movq $1, %r12
     movq $1, -23736(%rbp)
     movq $1, -23744(%rbp)
     movq $1, -23752(%rbp)
     movq $1, -23760(%rbp)
     movq $1, -23768(%rbp)
     movq $1, -23776(%rbp)
-    movq $1, %r14
     movq $1, -23784(%rbp)
     movq $1, -23792(%rbp)
     movq $1, -23800(%rbp)
@@ -13079,6 +13074,7 @@ block_4132:
     movq $1, -23840(%rbp)
     movq $1, -23848(%rbp)
     movq $1, -23856(%rbp)
+    movq $1, %r13
     movq $1, -23864(%rbp)
     movq $1, -23872(%rbp)
     movq $1, -23880(%rbp)
@@ -13093,24 +13089,22 @@ block_4132:
     movq $1, -23952(%rbp)
     movq $1, -23960(%rbp)
     movq $1, -23968(%rbp)
+    movq $1, %r14
     movq $1, -23976(%rbp)
     movq $1, -23984(%rbp)
     movq $1, -23992(%rbp)
     movq $1, -24000(%rbp)
     movq $1, -24008(%rbp)
     movq $1, -24016(%rbp)
-    movq $1, %r12
     movq $1, -24024(%rbp)
     movq $1, -24032(%rbp)
     movq $1, -24040(%rbp)
     movq $1, -24048(%rbp)
-    movq $1, %r13
     movq $1, -24056(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4130
     jmp block_4131
 
@@ -13131,6 +13125,7 @@ start:
     movq $1, -24104(%rbp)
     movq $1, -24112(%rbp)
     movq $1, -24120(%rbp)
+    movq $1, %r13
     movq $1, -24128(%rbp)
     movq $1, -24136(%rbp)
     movq $1, -24144(%rbp)
@@ -13138,16 +13133,17 @@ start:
     movq $1, -24160(%rbp)
     movq $1, -24168(%rbp)
     movq $1, -24176(%rbp)
-    movq $1, %r12
     movq $1, -24184(%rbp)
     movq $1, -24192(%rbp)
     movq $1, -24200(%rbp)
     movq $1, -24208(%rbp)
+    movq $1, %r14
     movq $1, -24216(%rbp)
     movq $1, -24224(%rbp)
     movq $1, -24232(%rbp)
     movq $1, -24240(%rbp)
     movq $1, -24248(%rbp)
+    movq $1, %r12
     movq $1, -24256(%rbp)
     movq $1, -24264(%rbp)
     movq $1, -24272(%rbp)
@@ -13159,7 +13155,6 @@ start:
     movq $1, -24320(%rbp)
     movq $1, -24328(%rbp)
     movq $1, -24336(%rbp)
-    movq $1, %r13
     movq $1, -24344(%rbp)
     movq $1, -24352(%rbp)
     movq $1, -24360(%rbp)
@@ -13170,14 +13165,12 @@ start:
     movq $1, -24400(%rbp)
     movq $1, -24408(%rbp)
     movq $1, -24416(%rbp)
-    movq $1, %r14
     movq $1, -24424(%rbp)
     movq $1, -24432(%rbp)
     movq free_ptr(%rip), %rbx
-    movq %rbx, %rcx
-    addq $408, %rcx
-    movq fromspace_end(%rip), %rbx
-    cmpq %rbx, %rcx
+    addq $408, %rbx
+    movq fromspace_end(%rip), %rcx
+    cmpq %rcx, %rbx
     jl block_4132
     jmp block_4133
 
@@ -13187,10 +13180,10 @@ main:
     pushq %rbp
     movq %rsp, %rbp
     subq $24464, %rsp
-    movq %r13, -24440(%rbp)
-    movq %r12, -24448(%rbp)
+    movq %r12, -24440(%rbp)
+    movq %r14, -24448(%rbp)
     movq %rbx, -24456(%rbp)
-    movq %r14, -24464(%rbp)
+    movq %r13, -24464(%rbp)
     movq $16384, %rdi
     movq $16384, %rsi
     callq initialize
@@ -13368,10 +13361,10 @@ main:
 
 	.align 16
 conclusion:
-    movq -24440(%rbp), %r13
-    movq -24448(%rbp), %r12
+    movq -24440(%rbp), %r12
+    movq -24448(%rbp), %r14
     movq -24456(%rbp), %rbx
-    movq -24464(%rbp), %r14
+    movq -24464(%rbp), %r13
     addq $24464, %rsp
     subq $1344, %r15
     popq %rbp

@@ -1243,6 +1243,8 @@ class Compiler:
     def compile(self, s: str, logging=False) -> X86Program:
         compiler_passes = {
             'shrink': self.shrink,
+            'reveal_functions': self.reveal_functions,
+            'limit_functions': self.limit_functions,
             'expose allocation': self.expose_allocation,
             'remove complex operands': self.remove_complex_operands,
             'explicate control': self.explicate_control,
