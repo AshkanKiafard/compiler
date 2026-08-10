@@ -1,93 +1,226 @@
-# compilerbau-sose24-gruppe-2
+# Typed Python Subset Compiler
 
+This repository is a small, standalone compiler for a typed subset of Python.
+It parses source with Python's standard `ast` module, lowers it through typed
+intermediate forms, allocates x86-64 registers, and emits GNU/AT&T assembly for
+64-bit Linux using the System V AMD64 ABI.
 
+It is the cleaned, self-contained form of the latest implementation that was
+previously under `compiler_fun/to_publish`. Older compiler stages, experiments,
+generated binaries, IDE files, duplicate code, and vendored packages have been
+removed.
 
-## Getting started
+## Supported language
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Programs use Python syntax, but only this subset is accepted:
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+- Signed 64-bit integer and Boolean literals, variables, and assignment.
+- Integer `+`, `-`, unary `-`, and signed comparisons.
+- `not`, binary `and`/`or`, `==`, `!=`, `<`, `<=`, `>`, and `>=`.
+- `if`/`else`, conditional expressions, and `while` without `else`.
+- `input_int()` and single-integer `print(value)`.
+- Mutable, fixed heterogeneous tuples of at most 57 fields, including nested
+  tuples, `len`, and non-negative literal indexing/assignment.
+- Typed top-level functions, forward calls, recursion, optimized tail calls,
+  named function values, and higher-order calls using `Callable` annotations.
+- Up to 62 function parameters. With more than six, the compiler passes the
+  first five normally and packs parameter six onward into a tuple in the sixth
+  argument register.
+- `int`, `bool`, `tuple[...]`, `Callable[[...], ...]`, and `None` return
+  annotations. A `-> None` function is a procedure and cannot return a value.
 
-## Add your files
+Every function parameter and return type must be annotated. Function
+definitions must appear before top-level executable statements. The names
+`input_int`, `print`, and `len` are reserved for builtins.
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
+Integers use two's-complement 64-bit operations: input, output, and comparisons
+are signed, and arithmetic wraps at 64 bits. Integer literals themselves must
+fit the signed 64-bit range. Tuple `is`, `==`, and `!=` compare tuple identity,
+not tuple contents. `print` deliberately adds no language-level newline.
 
+Unsupported Python includes lists, dictionaries, classes, imports,
+lambdas/closures, nested functions, multiplication/division, `for`,
+`while ... else`, `break`, `continue`, chained comparisons, Boolean operations
+with more than two operands in one expression, negative/dynamic indexes,
+keyword/default/variadic arguments, and arbitrary library calls. `None` is a
+return annotation, not a runtime value.
+
+## Compilation pipeline
+
+`Compiler.compile(source)` performs these stages:
+
+1. Parse with `ast.parse`, validate the subset, and desugar short-circuit
+   Boolean operations.
+2. Type-check source and create collision-proof internal function symbols.
+3. Lower high-arity signatures/calls to the six-register System V convention.
+4. Expose tuple allocation, heap checks, and garbage-collector calls.
+5. Remove complex operands and lower structured control flow to basic blocks.
+6. Select GNU/AT&T x86-64 instructions.
+7. Compute liveness and interference, then allocate registers.
+8. Spill ordinary values to stack frames and live tuple pointers to `%r15`'s
+   shadow root stack.
+9. Patch instructions that x86-64 cannot encode directly, then add prologues,
+   epilogues, and tail jumps.
+
+The C runtime provides signed integer I/O, an initially 16 KiB heap that grows
+as needed, and Cheney semispace collection that preserves nested and aliased
+tuple references. The generated process reserves an 8 MiB shadow root stack.
+
+## Repository structure
+
+```text
+.
+|-- compiler.py                    compiler passes and register allocator
+|-- type_checker.py                source and control-IR type checking
+|-- ir.py                          types and intermediate-representation nodes
+|-- x86.py                         x86 nodes and GNU assembly rendering
+|-- graph.py                       graph and dataflow support
+|-- runtime.c                      integer I/O and tuple garbage collector
+|-- main.py                        editable compile -> build -> run example
+|-- requirements.txt                Python dependency manifest (stdlib only)
+|-- tests/
+|   |-- test_compiler.py
+|   |-- test_type_checker.py
+|   |-- test_semantic_regressions.py
+|   `-- test_backend_regressions.py
+|-- .gitignore
+`-- README.md
 ```
-cd existing_repo
-git remote add origin https://cumbernauld.tifm.cs.uni-kassel.de/labor-compilerbau-sose24/compilerbau-sose24-gruppe-2.git
-git branch -M main
-git push -uf origin main
+
+There are no third-party Python dependencies. For conventional environment
+setup, the empty dependency manifest can still be installed safely:
+
+```bash
+python -m pip install -r requirements.txt
 ```
 
-## Integrate with your tools
+## Requirements and setup
 
-- [ ] [Set up project integrations](https://cumbernauld.tifm.cs.uni-kassel.de/labor-compilerbau-sose24/compilerbau-sose24-gruppe-2/-/settings/integrations)
+- Python 3.10 or newer.
+- An x86-64 Linux environment.
+- GCC, GNU assembler/binutils, and standard C development files.
 
-## Collaborate with your team
+On Debian or Ubuntu:
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
+```bash
+sudo apt update
+sudo apt install python3 build-essential
+```
 
-## Test and Deploy
+No Python package installation is needed. Clone or copy the repository and run
+commands from its root.
 
-Use the built-in continuous integration in GitLab.
+The emitted assembly is ELF/System V code. It is not compatible with the
+native Windows x64 ABI or native macOS toolchain.
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+### Windows with WSL2
 
-***
+Install Ubuntu under WSL2, then install `build-essential` inside it:
 
-# Editing this README
+```powershell
+wsl --install -d Ubuntu
+```
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+```bash
+sudo apt update
+sudo apt install build-essential
+```
 
-## Suggestions for a good README
+Windows Python can run `main.py`; it routes GCC and the resulting ELF program
+through WSL automatically. The default distribution is `Ubuntu`. Override it
+when needed:
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+```powershell
+$env:COMPILER_WSL_DISTRO = "Ubuntu-26.04"
+python main.py
+```
 
-## Name
-Choose a self-explaining name for your project.
+## Run and edit the example
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+Run:
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+```bash
+python main.py
+```
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+Edit the `SOURCE` triple-quoted string near the top of `main.py` to change the
+program. If it calls `input_int()`, put whitespace-separated input in
+`PROGRAM_INPUT`.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+The workflow:
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+1. compiles `SOURCE`;
+2. prints and saves assembly as `build/program.s`;
+3. compiles `runtime.c` and assembles the program;
+4. links `build/program`;
+5. runs it; and
+6. prints captured program output under a separate heading.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+Compiler, C compiler, assembler, linker, timeout, and runtime failures report
+their stage, command, and captured diagnostics. Tool stages time out after 30
+seconds and the example program after 10 seconds.
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+## Source to assembly to output
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+Source:
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+```python
+def add(left: int, right: int) -> int:
+    return left + right
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+print(add(20, 22))
+```
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+Function names are deliberately mangled to avoid collisions. A representative
+part of the generated assembly is:
 
-## License
-For open source projects, say how it is licensed.
+```asm
+.L.compiler.function.0start:
+    movq %rdi, %rcx
+    movq %rsi, %rbx
+    movq %rcx, %rax
+    addq %rbx, %rax
+    jmp .L.compiler.function.0conclusion
+```
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+Program output:
+
+```text
+42
+```
+
+## Using the compiler directly
+
+The Python API returns a printable assembly program:
+
+```python
+from compiler import Compiler
+
+source = "print(40 + 2)\n"
+assembly = str(Compiler().compile(source))
+with open("program.s", "w", encoding="utf-8") as output:
+    output.write(assembly)
+```
+
+Build manually on x86-64 Linux:
+
+```bash
+gcc -std=c11 -O2 -m64 -c runtime.c -o runtime.o
+gcc -m64 -c program.s -o program.o
+gcc -m64 program.o runtime.o -o program
+./program
+```
+
+## Tests
+
+Run the complete suite:
+
+```bash
+python -m unittest discover -v
+```
+
+It covers the source type system, arithmetic/control flow, tuples and
+collection, recursion/tail calls, higher-order and high-arity functions,
+evaluation order, compiler reuse, diagnostics, ABI preservation, and full
+source-to-native execution. Native cases are skipped with an explanatory
+message when a compatible Linux/WSL x86-64 GCC toolchain is unavailable.
